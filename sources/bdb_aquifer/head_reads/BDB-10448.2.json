@@ -1,0 +1,72 @@
+{
+ "read": "BDB-10448.2",
+ "entry": "BDB-10448",
+ "page": 1062,
+ "leaf": 1085,
+ "image": "972dc306b24ae0dc7c1f8d858b29473ae3860212f963a2a1a98a78ce91fcd9c4",
+ "prompt": "eecee016d630bc6dab7863d276d561d4b25f3ea0ea6fccfdbd2f7a9a9dede886",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword תִּהוֺם, beginning on printed page 1062. The page image is attached and is also at ./pages/p1062.jpg. The page has two columns. The entry's digitised text begins «† תִּהוֺם» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed תהם and before the entry headed תַּחְפֻּכָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-10448.json and also print it as your final message:\n{\"key\": \"BDB-10448\", \"found\": true | false, \"page\": 1062, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-10448",
+  "found": true,
+  "page": 1062,
+  "column": "right",
+  "opening": "† תְּהוֹם **n.f.** ^{Gn 7, 11+7 t.} **et m.** ^{Jb. 28, 14+5 t.} (Albr ^{ZAW xvi (1896), 62} Kö ^{ii. 2. 167} Ency. Bib. ^{DEEP}) deep, sea, abyss (almost alw. poet.);—abs.",
+  "mark": "n.f. et m.",
+  "after": [
+   {
+    "word": "Jb. 28, 14+5 t.",
+    "weight": "superscript"
+   },
+   {
+    "word": "Albr",
+    "weight": "roman"
+   },
+   {
+    "word": "ZAW xvi (1896), 62",
+    "weight": "superscript"
+   },
+   {
+    "word": "Kö",
+    "weight": "roman"
+   },
+   {
+    "word": "ii. 2. 167",
+    "weight": "superscript"
+   },
+   {
+    "word": "Ency.",
+    "weight": "roman"
+   },
+   {
+    "word": "Bib.",
+    "weight": "roman"
+   },
+   {
+    "word": "DEEP",
+    "weight": "superscript"
+   },
+   {
+    "word": "deep",
+    "weight": "medium"
+   },
+   {
+    "word": "sea",
+    "weight": "medium"
+   },
+   {
+    "word": "abyss",
+    "weight": "medium"
+   },
+   {
+    "word": "almost",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The print places the feminine citation between n.f. and et m. The count starts with the masculine citation following m. and treats each superscript run as one item. The three glosses are visibly heavier than the running text and lighter than the mark."
+ }
+}

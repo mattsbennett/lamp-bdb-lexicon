@@ -1,0 +1,72 @@
+{
+ "read": "BDB-7089.1",
+ "entry": "BDB-7089",
+ "page": 751,
+ "leaf": 774,
+ "image": "760d5e900e028b7a81336cdfd0fd648b1ece13705baf339d5da6536d859ce79f",
+ "prompt": "95ea742ca9275a82120e821615d06d9e81090442f5182c44c31ac8bf72e6d49a",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword עֹלָה, beginning on printed page 751. The page image is attached and is also at ./pages/p751.jpg. The page has two columns. The entry's digitised text begins «† II. [עֹלָה]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed עֹלָה and before the entry headed עִלּי. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7089.json and also print it as your final message:\n{\"key\": \"BDB-7089\", \"found\": true | false, \"page\": 751, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-7089",
+  "found": true,
+  "page": 751,
+  "column": "left",
+  "opening": "† II. [עֹלָה] **n.f.** ascent, stairway, עלותו Ez 40^{26} Kt, עֹלוֹתָיו Qr; rd. prob. מַעֲלָתוֹ (𝔊 Co SS לוֹ,",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "ascent",
+    "weight": "medium"
+   },
+   {
+    "word": "stairway",
+    "weight": "medium"
+   },
+   {
+    "word": "עלותו",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ez",
+    "weight": "roman"
+   },
+   {
+    "word": "40",
+    "weight": "roman"
+   },
+   {
+    "word": "26",
+    "weight": "superscript"
+   },
+   {
+    "word": "Kt",
+    "weight": "roman"
+   },
+   {
+    "word": "עֹלוֹתָיו",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Qr",
+    "weight": "roman"
+   },
+   {
+    "word": "rd.",
+    "weight": "roman"
+   },
+   {
+    "word": "prob.",
+    "weight": "roman"
+   },
+   {
+    "word": "מַעֲלָתוֹ",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Both gloss words have thicker strokes than the running text and thinner strokes than n.f. The opening ends at the 15th space-delimited item. The weight list counts the raised verse number separately."
+ }
+}

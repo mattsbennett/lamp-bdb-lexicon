@@ -1,0 +1,89 @@
+{
+ "read": "BDB-6434.2",
+ "entry": "BDB-6434",
+ "page": 686,
+ "leaf": 709,
+ "image": "99f8c846a54bf2b2a9c543723249274c69dea1711cd6735e15b95648af6101ce",
+ "prompt": "57f0129571fc454fbf77b576b63caebf237b115826ed3d7d6e1d3d90feececc9",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword סָבִיב, beginning on printed page 686. The page image is attached and is also at ./pages/p686.jpg. The page has two columns. The entry's digitised text begins «† סָבִיב:336» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed סִבָּה and before the entry headed מֵסַב. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-6434.json and also print it as your final message:\n{\"key\": \"BDB-6434\", \"found\": true | false, \"page\": 686, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.1-terra medium",
+ "date": "2026-12-10",
+ "result": {
+  "key": "BDB-6434",
+  "found": true,
+  "page": 686,
+  "column": "right",
+  "opening": "סָבִיב₃₃₆ **subst.**, used mostly as **adv.** and **prep.**, **circuit, round about**:—cstr. [Hebrew] † Am 3^{11}; pl. cstr.",
+  "mark": "subst.",
+  "after": [
+   {
+    "word": "used",
+    "weight": "roman"
+   },
+   {
+    "word": "mostly",
+    "weight": "roman"
+   },
+   {
+    "word": "as",
+    "weight": "roman"
+   },
+   {
+    "word": "adv.",
+    "weight": "heavy"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   },
+   {
+    "word": "prep.,",
+    "weight": "heavy"
+   },
+   {
+    "word": "circuit,",
+    "weight": "medium"
+   },
+   {
+    "word": "round",
+    "weight": "medium"
+   },
+   {
+    "word": "about:",
+    "weight": "medium"
+   },
+   {
+    "word": "cstr.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "†",
+    "weight": "roman"
+   },
+   {
+    "word": "Am 3^{11};",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "cstr.",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "adv.",
+   "prep.,",
+   "circuit, round about:"
+  ],
+  "confidence": "high",
+  "notes": "The printed 336 is a small low-set reference number. The dagger before Am is counted separately; Am 3¹¹ is counted as one citation. The colon after about is printed in the running weight."
+ }
+}

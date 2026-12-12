@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1613.1",
+ "entry": "BDB-1613",
+ "page": 149,
+ "leaf": 172,
+ "image": "d9b97bf6617d40443e8fbd60e714747a1b8b9f857e88a111e7a1e2fecb4e04ab",
+ "prompt": "fa325994cd0001bbc4cd5752320254f429a16cb5ad7ae9ac68581fa54794ff7e",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword גִּבְעֹנִי, beginning on printed page 149. The page image is attached and is also at ./pages/p149.jpg. The page has two columns. The entry's digitised text begins «† גִּבְעֹנִי» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed גִּבעוֺן and before the entry headed גִּבְעֹל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1613.json and also print it as your final message:\n{\"key\": \"BDB-1613\", \"found\": true | false, \"page\": 149, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1613",
+  "found": true,
+  "page": 149,
+  "column": "right",
+  "opening": "† גִּבְעֹנִי **adj.gent.**—alw. c. art. הַגִּבְעֹנִי Ne 3^{7}, הַגִּבְעוֹנִי 1 Ch 12^{4}, הַגִּבְעֹנִים 2 S 21^{1.2.2.3.4.9}.",
+  "mark": "adj.gent.",
+  "after": [
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "alw.",
+    "weight": "roman"
+   },
+   {
+    "word": "c.",
+    "weight": "roman"
+   },
+   {
+    "word": "art.",
+    "weight": "roman"
+   },
+   {
+    "word": "הַגִּבְעֹנִי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ne 3",
+    "weight": "roman"
+   },
+   {
+    "word": "7",
+    "weight": "superscript"
+   },
+   {
+    "word": "הַגִּבְעוֹנִי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "1 Ch 12",
+    "weight": "roman"
+   },
+   {
+    "word": "4",
+    "weight": "superscript"
+   },
+   {
+    "word": "הַגִּבְעֹנִים",
+    "weight": "hebrew"
+   },
+   {
+    "word": "2 S 21",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The transcription reaches the end of the entry. The list counts each citation's baseline text and superscript run separately."
+ }
+}

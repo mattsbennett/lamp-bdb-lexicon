@@ -1,0 +1,87 @@
+{
+ "read": "BDB-9466.2",
+ "entry": "BDB-9466",
+ "page": 970,
+ "leaf": 993,
+ "image": "9eb3b2d2153df1ac441fef73b7fab79783bf1db68aa0124d72163e8414dbbd3d",
+ "prompt": "3f8ee377c6b6bf728b6d80b1cf01b13f26745438a62b7323a56afe4cf4bec763",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword שָמַח, beginning on printed page 970. The page image is attached and is also at ./pages/p970.jpg. The page has two columns. The entry's digitised text begins «שָמַח, שָמֵָח:154» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed שְמָאלִי and before the entry headed שָמֵחַ. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-9466.json and also print it as your final message:\n{\"key\": \"BDB-9466\", \"found\": true | false, \"page\": 970, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-10",
+ "result": {
+  "key": "BDB-9466",
+  "found": true,
+  "page": 970,
+  "column": "left",
+  "opening": "**שָׁמַח, שָׁמֵ֑חַ**₁₅₄ **vb.** rejoice, be glad (NH *id.*; cf. perh. As. *šamâḫu*, *flourish*, Ar. شَمَخَ *be high, proud*;",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "rejoice,",
+    "weight": "medium"
+   },
+   {
+    "word": "be",
+    "weight": "medium"
+   },
+   {
+    "word": "glad",
+    "weight": "medium"
+   },
+   {
+    "word": "(NH",
+    "weight": "roman"
+   },
+   {
+    "word": "id.;",
+    "weight": "italic"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "perh.",
+    "weight": "roman"
+   },
+   {
+    "word": "As.",
+    "weight": "roman"
+   },
+   {
+    "word": "šamâḫu,",
+    "weight": "italic"
+   },
+   {
+    "word": "flourish,",
+    "weight": "italic"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "شَمَخَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "be",
+    "weight": "italic"
+   },
+   {
+    "word": "high,",
+    "weight": "italic"
+   },
+   {
+    "word": "proud;",
+    "weight": "italic"
+   }
+  ],
+  "bold": [
+   "rejoice, be glad"
+  ],
+  "confidence": "high",
+  "notes": "The frequency 154 is printed below the baseline. The second headword has a stress mark below the mem, represented here with ֑. The Arabic word is set in Arabic type and has no matching category in the supplied weight labels."
+ }
+}

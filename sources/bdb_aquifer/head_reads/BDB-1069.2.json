@@ -1,0 +1,40 @@
+{
+ "read": "BDB-1069.2",
+ "entry": "BDB-1069",
+ "page": 100,
+ "leaf": 123,
+ "image": "8a3c593cbbfe33eb2264ed361a6f1b7556185c9c072af0893bc13944b90fead7",
+ "prompt": "96a8e26313a66d657881d6c551a3a66be0aa1b22509a22736d186d5eed342f80",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword בּוּל, beginning on printed page 100. The page image is attached and is also at ./pages/p100.jpg. The page has two columns. The entry's digitised text begins «II. בּוּל» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed בּוּל and before the entry headed בּוּנָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1069.json and also print it as your final message:\n{\"key\": \"BDB-1069\", \"found\": true | false, \"page\": 100, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1069",
+  "found": true,
+  "page": 100,
+  "column": "right",
+  "opening": "II. בּוּל **n.m.** *product, produce*, v. יבול.",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "product",
+    "weight": "italic"
+   },
+   {
+    "word": "produce",
+    "weight": "italic"
+   },
+   {
+    "word": "v.",
+    "weight": "roman"
+   },
+   {
+    "word": "יבול",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The entry ends on the same line with the cross-reference to יבול."
+ }
+}

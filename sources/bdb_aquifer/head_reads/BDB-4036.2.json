@@ -1,0 +1,72 @@
+{
+ "read": "BDB-4036.2",
+ "entry": "BDB-4036",
+ "page": 419,
+ "leaf": 442,
+ "image": "3ac2fc22cd699cca3a815cd8d4eb6f1c08f67fc09538c77f8b02e89eb7644d32",
+ "prompt": "35f2dba1ce09dd8ea13ec3afa50845ad1b1a26bc65c9cefa3f4c801d1ed710ec",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword יָעֵן, beginning on printed page 419. The page image is attached and is also at ./pages/p419.jpg. The page has two columns. The entry's digitised text begins «† [יָעֵן]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יען and before the entry headed יַעֲנָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4036.json and also print it as your final message:\n{\"key\": \"BDB-4036\", \"found\": true | false, \"page\": 419, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-4036",
+  "found": true,
+  "page": 419,
+  "column": "left",
+  "opening": "† [יָעֵן] **n.** [**m.**] ostrich (i. e. *voracious* one ?);—only pl. abs. כי ענים בַּמִּדְבָּר La 4^{3} Kt; Qr כַּיְעֵנִים.",
+  "mark": "n. [m.]",
+  "after": [
+   {
+    "word": "ostrich",
+    "weight": "medium"
+   },
+   {
+    "word": "i.",
+    "weight": "roman"
+   },
+   {
+    "word": "e.",
+    "weight": "roman"
+   },
+   {
+    "word": "voracious",
+    "weight": "italic"
+   },
+   {
+    "word": "one",
+    "weight": "roman"
+   },
+   {
+    "word": "?",
+    "weight": "roman"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "כי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "ענים",
+    "weight": "hebrew"
+   },
+   {
+    "word": "בַּמִּדְבָּר",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The letters and periods of the grammatical mark are heavy, with roman brackets. The gloss ‘ostrich’ is medium. The word ‘one’ returns to roman type."
+ }
+}

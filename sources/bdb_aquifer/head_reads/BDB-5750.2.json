@@ -1,0 +1,72 @@
+{
+ "read": "BDB-5750.2",
+ "entry": "BDB-5750",
+ "page": 604,
+ "leaf": 627,
+ "image": "9f5e3468027933dacd538b13560d1b3e8c009d86cfc755a44b5f515cad3f5811",
+ "prompt": "d81dbfa2567517a218fc7e112e91c3a87646e7e67925c5c842d9df5b7aae4ed6",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword משֶׁ֫כֶת, beginning on printed page 604. The page image is attached and is also at ./pages/p604.jpg. The page has two columns. The entry's digitised text begins «†[משֶׁ֫כֶת]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מֶ֫שֶׁךְ and before the entry headed מִשְׁכָּב. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-5750.json and also print it as your final message:\n{\"key\": \"BDB-5750\", \"found\": true | false, \"page\": 604, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-5750",
+  "found": true,
+  "page": 604,
+  "column": "right",
+  "opening": "†[**משֶׁ֫כֶת**] **n.f.** cord;—only pl. cstr. מֹשְׁכוֹת כְּסִיל Jb 38^{31} *the cords of Orion*, i.e. prob. those",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "cord",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "cstr.",
+    "weight": "roman"
+   },
+   {
+    "word": "מֹשְׁכוֹת",
+    "weight": "hebrew"
+   },
+   {
+    "word": "כְּסִיל",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Jb 38",
+    "weight": "roman"
+   },
+   {
+    "word": "31",
+    "weight": "superscript"
+   },
+   {
+    "word": "the",
+    "weight": "italic"
+   },
+   {
+    "word": "cords",
+    "weight": "italic"
+   },
+   {
+    "word": "of",
+    "weight": "italic"
+   },
+   {
+    "word": "Orion",
+    "weight": "italic"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The strokes in “cord” are thicker than those in “only” and thinner than those in “n.f.” The citation’s book and chapter are grouped as one roman run."
+ }
+}

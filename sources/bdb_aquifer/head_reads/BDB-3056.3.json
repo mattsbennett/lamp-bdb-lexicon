@@ -1,0 +1,125 @@
+{
+ "read": "BDB-3056.3",
+ "entry": "BDB-3056",
+ "page": 317,
+ "leaf": 340,
+ "image": "2930dc4dc914fe38ccfb35f2e6ced8f8af596eff3da917b52c65b8e3f5566a84",
+ "prompt": "b2e08c17c82b4c2d78c5c5e2253d4f3eae4a801ceef880f8ee68021a17da27d3",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חֶלְבְּנָה, beginning on printed page 317. The page image is attached and is also at ./pages/p317.jpg. The page has two columns. The entry's digitised text begins «† חֶלְבְּנָה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חֶלְבּוֺן and before the entry headed אַחְלָב. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. If a note in parentheses follows the mark (an etymology or comparison, such as \"(cf. Ar. …)\"), transcribe all of it and go on through the 15th word after its closing parenthesis: the words after the note are the ones that matter most. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the last you transcribed (the same words as in your transcription, the note's included), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3056.json and also print it as your final message:\n{\"key\": \"BDB-3056\", \"found\": true | false, \"page\": 317, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v4.md",
+ "reader": "codex gpt-6.1-terra medium",
+ "date": "2026-12-11",
+ "result": {
+  "key": "BDB-3056",
+  "found": true,
+  "page": 317,
+  "column": "left",
+  "opening": "† חֶלְבְּנָה **n.f.** (Aram. [Syriac], [Hebrew], 𝔊 *χαλβάνη*, 𝔙 *galbanum*)—a kind of gum Ex 30^{34}, ingredient of the holy incense, v. Di Löw^{115}.",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "(Aram.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Syriac],",
+    "weight": "unsure"
+   },
+   {
+    "word": "[Hebrew],",
+    "weight": "hebrew"
+   },
+   {
+    "word": "𝔊",
+    "weight": "roman"
+   },
+   {
+    "word": "χαλβάνη,",
+    "weight": "italic"
+   },
+   {
+    "word": "𝔙",
+    "weight": "roman"
+   },
+   {
+    "word": "galbanum",
+    "weight": "italic"
+   },
+   {
+    "word": ")",
+    "weight": "roman"
+   },
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "a",
+    "weight": "roman"
+   },
+   {
+    "word": "kind",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "gum",
+    "weight": "roman"
+   },
+   {
+    "word": "Ex",
+    "weight": "roman"
+   },
+   {
+    "word": "30",
+    "weight": "roman"
+   },
+   {
+    "word": "34",
+    "weight": "superscript"
+   },
+   {
+    "word": "ingredient",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "the",
+    "weight": "roman"
+   },
+   {
+    "word": "holy",
+    "weight": "roman"
+   },
+   {
+    "word": "incense,",
+    "weight": "roman"
+   },
+   {
+    "word": "v.",
+    "weight": "roman"
+   },
+   {
+    "word": "Di",
+    "weight": "roman"
+   },
+   {
+    "word": "Löw",
+    "weight": "roman"
+   },
+   {
+    "word": "115",
+    "weight": "superscript"
+   }
+  ],
+  "bold": [],
+  "confidence": "medium",
+  "notes": "The entry ends before 15 words after the parenthetical note. The Syriac form is represented by a placeholder because its exact characters are uncertain."
+ }
+}

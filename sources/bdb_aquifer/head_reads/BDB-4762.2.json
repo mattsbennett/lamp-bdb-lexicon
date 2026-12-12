@@ -1,0 +1,87 @@
+{
+ "read": "BDB-4762.2",
+ "entry": "BDB-4762",
+ "page": 524,
+ "leaf": 547,
+ "image": "d97f98b599b4c8db59b665c62953767b2cfd8b8bce3a36a770d27500298b1084",
+ "prompt": "b51d24d5b98b7a177718346be9d30f354db296eac6b411481bbacb2f51718f3e",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword לֵב, beginning on printed page 524. The page image is attached and is also at ./pages/p524.jpg. The page has two columns. The entry's digitised text begins «לֵב:599» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed לֵבָב and before the entry headed לִבָּה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4762.json and also print it as your final message:\n{\"key\": \"BDB-4762\", \"found\": true | false, \"page\": 524, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-4762",
+  "found": true,
+  "page": 524,
+  "column": "left",
+  "opening": "לֵב₅₉₉ **n.m.** ^{Pr 23, 15} (†**f.** Pr 12^{25}, fr. influence of [Hebrew] v. De Now) **inner man, mind, will, heart**, abs. and",
+  "mark": "n.m. †f.",
+  "after": [
+   {
+    "word": "Pr 12^{25},",
+    "weight": "roman"
+   },
+   {
+    "word": "fr.",
+    "weight": "roman"
+   },
+   {
+    "word": "influence",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "v.",
+    "weight": "roman"
+   },
+   {
+    "word": "De",
+    "weight": "roman"
+   },
+   {
+    "word": "Now)",
+    "weight": "roman"
+   },
+   {
+    "word": "inner",
+    "weight": "medium"
+   },
+   {
+    "word": "man,",
+    "weight": "medium"
+   },
+   {
+    "word": "mind,",
+    "weight": "medium"
+   },
+   {
+    "word": "will,",
+    "weight": "medium"
+   },
+   {
+    "word": "heart,",
+    "weight": "medium"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "inner man, mind, will, heart"
+  ],
+  "confidence": "high",
+  "notes": "The two vowel dots under the lamed are faint. The print sets 599 below the baseline and raises the entire Pr 23, 15 citation between the two grammatical labels. Pr 12^{25} counts as one citation."
+ }
+}

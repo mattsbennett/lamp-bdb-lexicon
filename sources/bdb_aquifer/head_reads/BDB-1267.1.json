@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1267.1",
+ "entry": "BDB-1267",
+ "page": 118,
+ "leaf": 141,
+ "image": "59f4b57fbd1b3b5af3a44c6d44f0843bc40088c3c74f4d4164b6a332f87ea96f",
+ "prompt": "b9c16dab8d9bfa5674a5a69754a014bda220f54e56ce88201df579f71a5547f5",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword בָּלַס, beginning on printed page 118. The page image is attached and is also at ./pages/p118.jpg. The page has two columns. The entry's digitised text begins «† [בָּלַס]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed בלס and before the entry headed בָּלַע. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1267.json and also print it as your final message:\n{\"key\": \"BDB-1267\", \"found\": true | false, \"page\": 118, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1267",
+  "found": true,
+  "page": 118,
+  "column": "left",
+  "opening": "† [בָּלַס] **vb. denom.** gather figs, tend fig-trees, sycamores (𝔊 *κνίζων*, 𝔙 *vellicans*, prob. properly to *nip* the sycamore",
+  "mark": "vb. denom.",
+  "after": [
+   {
+    "word": "gather",
+    "weight": "medium"
+   },
+   {
+    "word": "figs",
+    "weight": "medium"
+   },
+   {
+    "word": "tend",
+    "weight": "roman"
+   },
+   {
+    "word": "fig-trees",
+    "weight": "roman"
+   },
+   {
+    "word": "sycamores",
+    "weight": "roman"
+   },
+   {
+    "word": "𝔊",
+    "weight": "roman"
+   },
+   {
+    "word": "κνίζων",
+    "weight": "italic"
+   },
+   {
+    "word": "𝔙",
+    "weight": "roman"
+   },
+   {
+    "word": "vellicans",
+    "weight": "italic"
+   },
+   {
+    "word": "prob.",
+    "weight": "roman"
+   },
+   {
+    "word": "properly",
+    "weight": "roman"
+   },
+   {
+    "word": "to",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The printed line breaks after ‘fig-’. The two blackletter citation signs have running-text weight."
+ }
+}

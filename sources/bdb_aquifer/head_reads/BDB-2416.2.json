@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2416.2",
+ "entry": "BDB-2416",
+ "page": 239,
+ "leaf": 262,
+ "image": "734cd83f75195699f33f3a072ba3a8369e1601aafe7cbafa6cdfab470407468e",
+ "prompt": "5b3ad6867a60f2198951a6a1b59b69f7c5b848104b258f8d3dbdeeca133752d8",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מַהֲלָל, beginning on printed page 239. The page image is attached and is also at ./pages/p239.jpg. The page has two columns. The entry's digitised text begins «† [מַהֲלָל]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יְהַלֶּלְאֵל and before the entry headed מַהֲלַלְאֵל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2416.json and also print it as your final message:\n{\"key\": \"BDB-2416\", \"found\": true | false, \"page\": 239, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2416",
+  "found": true,
+  "page": 239,
+  "column": "right",
+  "opening": "† [מַהֲלָל] **n.[m.]** praise ;—only in וְאִישׁ לְפִי מַהֲלָלוֹ Pr 27^{21} the refining pot for silver, and the",
+  "mark": "n.[m.]",
+  "after": [
+   {
+    "word": "praise",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "וְאִישׁ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "לְפִי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "מַהֲלָלוֹ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Pr 27",
+    "weight": "roman"
+   },
+   {
+    "word": "21",
+    "weight": "superscript"
+   },
+   {
+    "word": "the",
+    "weight": "roman"
+   },
+   {
+    "word": "refining",
+    "weight": "roman"
+   },
+   {
+    "word": "pot",
+    "weight": "roman"
+   },
+   {
+    "word": "for",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The gloss ‘praise’ is heavier than the running text and lighter than the part-of-speech letters. The opening counts Pr and 27^{21} as two words. The weight list groups the book and chapter and gives the raised verse number its own item."
+ }
+}

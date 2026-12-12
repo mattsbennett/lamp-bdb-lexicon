@@ -1,0 +1,72 @@
+{
+ "read": "BDB-4813.2",
+ "entry": "BDB-4813",
+ "page": 529,
+ "leaf": 552,
+ "image": "72fd0aa02f577bbfb80999ca6c3c2ca93c9aeb7da5d512506f1485427dbc0e13",
+ "prompt": "2718331dcee4c54a43c1c318e2c16c5582d102e8a46501391ad2637210f5494e",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword לָהַם, beginning on printed page 529. The page image is attached and is also at ./pages/p529.jpg. The page has two columns. The entry's digitised text begins «†[לָהַם]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed לְהָטִים and before the entry headed לָהֵן. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4813.json and also print it as your final message:\n{\"key\": \"BDB-4813\", \"found\": true | false, \"page\": 529, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-4813",
+  "found": true,
+  "page": 529,
+  "column": "right",
+  "opening": "†[**לָהַם**] **vb.** swallow greedily (=Ar. لَهِمَ; Di^{Lex. Eth. 25} comp. Eth. ለህም፡ *ox, cow*);—only **Hithp.** *Pt.*",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "swallow",
+    "weight": "medium"
+   },
+   {
+    "word": "greedily",
+    "weight": "medium"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "لَهِمَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "Di",
+    "weight": "roman"
+   },
+   {
+    "word": "Lex. Eth. 25",
+    "weight": "superscript"
+   },
+   {
+    "word": "comp.",
+    "weight": "roman"
+   },
+   {
+    "word": "Eth.",
+    "weight": "roman"
+   },
+   {
+    "word": "ለህም፡",
+    "weight": "unsure"
+   },
+   {
+    "word": "ox",
+    "weight": "italic"
+   },
+   {
+    "word": "cow",
+    "weight": "italic"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Both English gloss words are visibly heavier than Ar. and lighter than vb. The Arabic and Ethiopic faces make their weights difficult to compare with the Roman type. The equals sign and the raised citation each count as one item."
+ }
+}

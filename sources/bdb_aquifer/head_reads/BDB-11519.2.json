@@ -1,0 +1,72 @@
+{
+ "read": "BDB-11519.2",
+ "entry": "BDB-11519",
+ "page": 1118,
+ "leaf": 1141,
+ "image": "63d548e04eb2b78ecae42259b713690968ac722b5b126d4a543aad6a882ad1a7",
+ "prompt": "dd820ded089e1454074ce0ceaba138c9aab874cb67037ae0acb08ef64fae8a5f",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword תְּוַל, beginning on printed page 1118. The page image is attached and is also at ./pages/p1118.jpg. The page has two columns. The entry's digitised text begins «† [תְּוַל]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed תַּקִּיף and before the entry headed תְּקֵל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-11519.json and also print it as your final message:\n{\"key\": \"BDB-11519\", \"found\": true | false, \"page\": 1118, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-11519",
+  "found": true,
+  "page": 1118,
+  "column": "right",
+  "opening": "† [תְּקַל] **vb.** weigh (𝔗 Syr.; BH שָׁקַל, שֶׁקֶל);—**Pe‘îl** *Pf.* 2 ms. תְּקִלְתָּא (W^{CG 224}) Dn 5^{27} *thou*",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "weigh",
+    "weight": "medium"
+   },
+   {
+    "word": "𝔗",
+    "weight": "roman"
+   },
+   {
+    "word": "Syr.",
+    "weight": "roman"
+   },
+   {
+    "word": "BH",
+    "weight": "roman"
+   },
+   {
+    "word": "שָׁקַל",
+    "weight": "hebrew"
+   },
+   {
+    "word": "שֶׁקֶל",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Pe‘îl",
+    "weight": "heavy"
+   },
+   {
+    "word": "Pf.",
+    "weight": "italic"
+   },
+   {
+    "word": "2",
+    "weight": "roman"
+   },
+   {
+    "word": "ms.",
+    "weight": "roman"
+   },
+   {
+    "word": "תְּקִלְתָּא",
+    "weight": "hebrew"
+   },
+   {
+    "word": "W",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The entry between the specified neighbors is printed † [תְּקַל]. The 𝔗 siglum is in blackletter and has been classed with roman for weight. For the opening cutoff, superscripts travel with their base and Dn and 5 each count as a word."
+ }
+}

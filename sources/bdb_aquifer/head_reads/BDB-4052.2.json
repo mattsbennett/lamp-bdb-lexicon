@@ -1,0 +1,72 @@
+{
+ "read": "BDB-4052.2",
+ "entry": "BDB-4052",
+ "page": 421,
+ "leaf": 444,
+ "image": "b2c81adc3967c8fe2d22d7ec0731363e55b11e6c44cf166404847cd14774404c",
+ "prompt": "5d3021a6db667bea9103d7307453d55e6062b94ac0b503454a1e036cae2665b6",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword יַ֫עַר, beginning on printed page 421. The page image is attached and is also at ./pages/p421.jpg. The page has two columns. The entry's digitised text begins «† II. יַ֫עַר» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יער and before the entry headed יַעְרָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4052.json and also print it as your final message:\n{\"key\": \"BDB-4052\", \"found\": true | false, \"page\": 421, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-4052",
+  "found": true,
+  "page": 421,
+  "column": "left",
+  "opening": "† II. **יַ֫עַר** **n.**[**m.**] honeycomb,—abs. יַעַר 1 S 14^{25.26}; sf. יַעְרִי Ct 5^{1};—*honeycomb*, containing honey 1 S 14^{25} (where",
+  "mark": "n.[m.]",
+  "after": [
+   {
+    "word": "honeycomb",
+    "weight": "medium"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "יַעַר",
+    "weight": "hebrew"
+   },
+   {
+    "word": "1 S 14",
+    "weight": "roman"
+   },
+   {
+    "word": "25.26",
+    "weight": "superscript"
+   },
+   {
+    "word": "sf.",
+    "weight": "roman"
+   },
+   {
+    "word": "יַעְרִי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ct 5",
+    "weight": "roman"
+   },
+   {
+    "word": "1",
+    "weight": "superscript"
+   },
+   {
+    "word": "honeycomb",
+    "weight": "italic"
+   },
+   {
+    "word": "containing",
+    "weight": "roman"
+   },
+   {
+    "word": "honey",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The first honeycomb is visibly heavier than the same word in the preceding entry and lighter than the part-of-speech letters. Each citation’s book and chapter count together, its raised verse numbers count as a separate run, and adjoining punctuation stays in the transcription."
+ }
+}

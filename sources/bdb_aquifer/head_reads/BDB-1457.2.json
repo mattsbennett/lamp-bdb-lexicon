@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1457.2",
+ "entry": "BDB-1457",
+ "page": 138,
+ "leaf": 161,
+ "image": "70b71d095018327531f494a6ef76c2157dad35841f146464b064b26726043425",
+ "prompt": "8f8451fa2d7c09f536e63a2f82035e942a580fc50dc7ea4936eeb5c07faa68a0",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword בָּרִיחַ, beginning on printed page 138. The page image is attached and is also at ./pages/p138.jpg. The page has two columns. The entry's digitised text begins «† 1. [בָּרִיחַ]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed בָּרַח and before the entry headed בָּרִיח. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1457.json and also print it as your final message:\n{\"key\": \"BDB-1457\", \"found\": true | false, \"page\": 138, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1457",
+  "found": true,
+  "page": 138,
+  "column": "left",
+  "opening": "† I. [בָּרִיחַ] **adj.** fleeing (=*[Hebrew]): [Hebrew] [Hebrew] Jb 26^{13} of eclipse-dragon, [Hebrew] [Hebrew] [Hebrew] Is 27^{1} (prob. fig.",
+  "mark": "adj.",
+  "after": [
+   {
+    "word": "fleeing",
+    "weight": "medium"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "*",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Jb 26",
+    "weight": "roman"
+   },
+   {
+    "word": "^{13}",
+    "weight": "superscript"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "eclipse-dragon",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The printed entry number is Roman I. The strokes in ‘fleeing’ are heavier than those in ‘of eclipse-dragon’ and lighter than those in ‘adj.’. For the opening cutoff, each book abbreviation and its chapter with superscript verse count as two words."
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "read": "BDB-8211.1",
+ "entry": "BDB-8211",
+ "page": 855,
+ "leaf": 878,
+ "image": "f6ace9795f8b876d6a70c485f61f6748524fdd1259c435f2a857a96883ac3eab",
+ "prompt": "907bb0363b0b3080ce51b3640931fe89680cf19385bb93c2d8b0124ecced70fc",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword צַמִּים, beginning on printed page 855. The page image is attached and is also at ./pages/p855.jpg. The page has two columns. The entry's digitised text begins «† צַמִּים» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed צַמָּה and before the entry headed צָמַק. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8211.json and also print it as your final message:\n{\"key\": \"BDB-8211\", \"found\": true | false, \"page\": 855, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-8211",
+  "found": true,
+  "page": 855,
+  "column": "right",
+  "opening": "† צַמִּים **n.m.** doubtful word, usu. snare, trap (fr. ∥פַּח Jb 18^{9});—וְשָׁאַף צ׳ חֵילָם Jb 5^{5}",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "doubtful",
+    "weight": "roman"
+   },
+   {
+    "word": "word,",
+    "weight": "roman"
+   },
+   {
+    "word": "usu.",
+    "weight": "roman"
+   },
+   {
+    "word": "snare,",
+    "weight": "medium"
+   },
+   {
+    "word": "trap",
+    "weight": "medium"
+   },
+   {
+    "word": "(fr.",
+    "weight": "roman"
+   },
+   {
+    "word": "∥",
+    "weight": "roman"
+   },
+   {
+    "word": "פַּח",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Jb 18",
+    "weight": "roman"
+   },
+   {
+    "word": "^{9}",
+    "weight": "superscript"
+   },
+   {
+    "word": "וְשָׁאַף",
+    "weight": "hebrew"
+   },
+   {
+    "word": "צ׳",
+    "weight": "hebrew"
+   },
+   {
+    "word": "חֵילָם",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Jb 5",
+    "weight": "roman"
+   },
+   {
+    "word": "^{5}",
+    "weight": "superscript"
+   }
+  ],
+  "bold": [
+   "snare, trap"
+  ],
+  "confidence": "high",
+  "notes": "The citation book and chapter count together, with each raised verse number counted separately. The strokes in ‘snare’ and ‘trap’ are thicker than in the running text and thinner than in ‘n.m.’."
+ }
+}

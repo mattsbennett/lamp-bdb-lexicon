@@ -1,0 +1,72 @@
+{
+ "read": "BDB-9889.2",
+ "entry": "BDB-9889",
+ "page": 1009,
+ "leaf": 1032,
+ "image": "8293e0da0cde2f7049af511fd590e4ce618b1d320da6a891118897fddc48982f",
+ "prompt": "ec1e262a8b993e525fb781c8bac3620c3a5180a272dd86771f0e76edd50ae43e",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword שַׁי, beginning on printed page 1009. The page image is attached and is also at ./pages/p1009.jpg. The page has two columns. The entry's digitised text begins «† שַׁי» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מִשְׁטָר and before the entry headed שׁיא. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-9889.json and also print it as your final message:\n{\"key\": \"BDB-9889\", \"found\": true | false, \"page\": 1009, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-9889",
+  "found": true,
+  "page": 1009,
+  "column": "right",
+  "opening": "† שַׁי **n.m.** gift offered as homage (√ dub.; perh. in spite of שׁ = ش, Ar. شَيِئَ, vb. *wish*,",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "gift",
+    "weight": "medium"
+   },
+   {
+    "word": "offered",
+    "weight": "roman"
+   },
+   {
+    "word": "as",
+    "weight": "roman"
+   },
+   {
+    "word": "homage",
+    "weight": "roman"
+   },
+   {
+    "word": "√",
+    "weight": "roman"
+   },
+   {
+    "word": "dub.",
+    "weight": "roman"
+   },
+   {
+    "word": "perh.",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "spite",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "שׁ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The opening counts each cited letter as a word. The root sign and equals sign count only in the type-weight list."
+ }
+}

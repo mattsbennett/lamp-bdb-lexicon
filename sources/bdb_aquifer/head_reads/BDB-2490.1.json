@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2490.1",
+ "entry": "BDB-2490",
+ "page": 251,
+ "leaf": 274,
+ "image": "3d60261ccb48e4d21aadaa697dd4c8788686579bb39d71ff407c856ec0fef9d9",
+ "prompt": "78c6d3e6e2331c265efd8f9375031df85a462d837c900befb7c9befad7346e85",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword הֲרָרִי, beginning on printed page 251. The page image is attached and is also at ./pages/p251.jpg. The page has two columns. The entry's digitised text begins «† הֲרָרִי, הָרָרִי» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed הַרֲרִי and before the entry headed הָשֵׁם. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2490.json and also print it as your final message:\n{\"key\": \"BDB-2490\", \"found\": true | false, \"page\": 251, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2490",
+  "found": true,
+  "page": 251,
+  "column": "left",
+  "opening": "† הֲרָרִי, הָרָרִי **adj. gent.** (= *mountain-dweller* (Thes) ? or deriv. fr. some unknown **n.pr.loc.**);—used only in defining certain of David’s",
+  "mark": "adj. gent.",
+  "after": [
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "mountain-dweller",
+    "weight": "italic"
+   },
+   {
+    "word": "(Thes)",
+    "weight": "roman"
+   },
+   {
+    "word": "?",
+    "weight": "roman"
+   },
+   {
+    "word": "or",
+    "weight": "roman"
+   },
+   {
+    "word": "deriv.",
+    "weight": "roman"
+   },
+   {
+    "word": "fr.",
+    "weight": "roman"
+   },
+   {
+    "word": "some",
+    "weight": "roman"
+   },
+   {
+    "word": "unknown",
+    "weight": "roman"
+   },
+   {
+    "word": "n.pr.loc.",
+    "weight": "heavy"
+   },
+   {
+    "word": "used",
+    "weight": "roman"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The print breaks mountain-dweller across two lines at its hyphen. The weight list counts the equals sign and the separately spaced question mark as items and treats the dash before used as punctuation."
+ }
+}

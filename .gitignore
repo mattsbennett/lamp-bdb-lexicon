@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Built or fetched, never committed
+.cache/
+outputs/
+# BibleAquifer's text and jcuenod's page index, fetched by hash (scripts/fetch_bdb_aquifer_sources.py)
+sources/bdb_aquifer/BDBHebrewLexicon/
+sources/bdb_aquifer/BDBAramaicLexicon/
+sources/bdb_aquifer/jcuenod-BDB/
+# The reads folder keeps only the reads of the print and their records (scripts/bdb_aquifer_reads.py)
+sources/bdb_aquifer/head_reads/*
+!sources/bdb_aquifer/head_reads/BDB-*.json
+!sources/bdb_aquifer/head_reads/prompt_v*.md
+!sources/bdb_aquifer/head_reads/pages.json
+!sources/bdb_aquifer/head_reads/scans.json
+!sources/bdb_aquifer/head_reads/rejected.json
+!sources/bdb_aquifer/head_reads/calibration.json
+!sources/bdb_aquifer/head_reads/scan_checks.json
+sources/bdb_aquifer/head_reads/*/

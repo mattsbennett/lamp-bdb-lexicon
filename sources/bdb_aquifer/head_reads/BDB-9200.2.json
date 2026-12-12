@@ -1,0 +1,72 @@
+{
+ "read": "BDB-9200.2",
+ "entry": "BDB-9200",
+ "page": 947,
+ "leaf": 970,
+ "image": "50dd096e041475811c8cfe21e9a73dc36f0b9e98e74d1f9e7aaf5647ae614add",
+ "prompt": "551a5b8f39752834a2e925a5efbdaecf29b5a7848f63ad0a285651ef12b76b0b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword תַּרְעֵלָה, beginning on printed page 947. The page image is attached and is also at ./pages/p947.jpg. The page has two columns. The entry's digitised text begins «† תַּרְעֵלָה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַרְעֲלָה and before the entry headed רְעֵלָיָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-9200.json and also print it as your final message:\n{\"key\": \"BDB-9200\", \"found\": true | false, \"page\": 947, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-9200",
+  "found": true,
+  "page": 947,
+  "column": "left",
+  "opening": "† תַּרְעֵלָה **n.f.** reeling (cf. רַ֫עַל);—כּוֹס הַתּ׳ Is 51^{17.22}; יַיִן תּ׳ ψ 60^{5} drink *reeling as wine*.",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "reeling",
+    "weight": "medium"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "רַ֫עַל",
+    "weight": "hebrew"
+   },
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "כּוֹס",
+    "weight": "hebrew"
+   },
+   {
+    "word": "הַתּ׳",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Is 51",
+    "weight": "roman"
+   },
+   {
+    "word": "17.22",
+    "weight": "superscript"
+   },
+   {
+    "word": "יַיִן",
+    "weight": "hebrew"
+   },
+   {
+    "word": "תּ׳",
+    "weight": "hebrew"
+   },
+   {
+    "word": "ψ 60",
+    "weight": "roman"
+   },
+   {
+    "word": "5",
+    "weight": "superscript"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The first ‘reeling’ is heavier than ‘cf.’ and ‘drink’ and lighter than ‘n.f.’ The entry ends with ‘wine.’"
+ }
+}

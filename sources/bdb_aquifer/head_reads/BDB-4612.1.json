@@ -1,0 +1,87 @@
+{
+ "read": "BDB-4612.1",
+ "entry": "BDB-4612",
+ "page": 497,
+ "leaf": 520,
+ "image": "8aa02c7f35735a20e748dce7161f5ec7b7746a5888d2294db519c68a64a31666",
+ "prompt": "125fc3cb62328987c2d1265ca7816cf16a41696af4a5eca3808cc1809f499297",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword כִּפָּה, beginning on printed page 497. The page image is attached and is also at ./pages/p497.jpg. The page has two columns. The entry's digitised text begins «† כִּפָּה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed כַּף and before the entry headed כפר. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4612.json and also print it as your final message:\n{\"key\": \"BDB-4612\", \"found\": true | false, \"page\": 497, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-4612",
+  "found": true,
+  "page": 497,
+  "column": "left",
+  "opening": "† כִּפָּה **n.f.** **branch, frond** (prob. of palm-tree, cf. [Hebrew] **3 d**);—[Hebrew] Is 9^{13} 19^{15} fig. of nobles,",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "branch,",
+    "weight": "medium"
+   },
+   {
+    "word": "frond",
+    "weight": "medium"
+   },
+   {
+    "word": "(prob.",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "palm-tree,",
+    "weight": "roman"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "3",
+    "weight": "heavy"
+   },
+   {
+    "word": "d);—",
+    "weight": "heavy"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Is 9^{13}",
+    "weight": "roman"
+   },
+   {
+    "word": "19^{15}",
+    "weight": "roman"
+   },
+   {
+    "word": "fig.",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "nobles,",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "branch, frond"
+  ],
+  "confidence": "high",
+  "notes": "Palm-tree spans a printed line break. Each chapter–verse reference counts as one item, with the book abbreviation included in the first reference."
+ }
+}

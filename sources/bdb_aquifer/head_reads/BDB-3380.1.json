@@ -1,0 +1,72 @@
+{
+ "read": "BDB-3380.1",
+ "entry": "BDB-3380",
+ "page": 348,
+ "leaf": 371,
+ "image": "21d2765c90dbee3e194f915aaa363cf2b405109d0738822b57b014d52e018f3d",
+ "prompt": "b6b4e0ed9c90f34d43d5e5e7860a272c2a52f6e9a4ec6fe46c37734821fa080f",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חֶצְרוֺן, beginning on printed page 348. The page image is attached and is also at ./pages/p348.jpg. The page has two columns. The entry's digitised text begins «† חֶצְרוֺן, חֶצְרֹן» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חֶצְרוֺ and before the entry headed חֶצְרוֺנִי. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3380.json and also print it as your final message:\n{\"key\": \"BDB-3380\", \"found\": true | false, \"page\": 348, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-3380",
+  "found": true,
+  "page": 348,
+  "column": "left",
+  "opening": "† חֶצְרוֺן, חֶצְרֹן **n.pr.loc.** et **pers.** (cf. Sab. [Hebrew] n.pr.loc. vel. trib. Hal^{No. 661} DHM^{ZMG 1883, 15})—**1. n.pr.loc.** 𝔊 *Ασωρων*, *Ασερων*,",
+  "mark": "n.pr.loc. et pers.",
+  "after": [
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Sab.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "n.pr.loc.",
+    "weight": "roman"
+   },
+   {
+    "word": "vel.",
+    "weight": "roman"
+   },
+   {
+    "word": "trib.",
+    "weight": "roman"
+   },
+   {
+    "word": "Hal",
+    "weight": "roman"
+   },
+   {
+    "word": "No. 661",
+    "weight": "superscript"
+   },
+   {
+    "word": "DHM",
+    "weight": "roman"
+   },
+   {
+    "word": "ZMG 1883, 15",
+    "weight": "superscript"
+   },
+   {
+    "word": "—1.",
+    "weight": "heavy"
+   },
+   {
+    "word": "n.pr.loc.",
+    "weight": "heavy"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The mark has roman et between two heavy abbreviations. Each superscript run counts as one item. The dash is counted with 1., whose numeral and period are heavy."
+ }
+}

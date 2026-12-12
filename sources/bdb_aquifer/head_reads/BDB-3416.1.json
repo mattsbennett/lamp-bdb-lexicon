@@ -1,0 +1,87 @@
+{
+ "read": "BDB-3416.1",
+ "entry": "BDB-3416",
+ "page": 352,
+ "leaf": 375,
+ "image": "157e0567a0f57a68d843efe95b01b53edc85715e84aadfae8f48ad4509cb7864",
+ "prompt": "9a8e281e4df3ec1b90231b5287c4547a0a740172f96e0954645dbb69ba022dcc",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חָרַב, beginning on printed page 352. The page image is attached and is also at ./pages/p352.jpg. The page has two columns. The entry's digitised text begins «† III. [חָרַב]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חָרְבָּה and before the entry headed חֶ֫רֶב. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3416.json and also print it as your final message:\n{\"key\": \"BDB-3416\", \"found\": true | false, \"page\": 352, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-3416",
+  "found": true,
+  "page": 352,
+  "column": "left",
+  "opening": "† III. [חָרַב] **vb.** (Aram. and rare) attack, smite down (cf. Ar. حَرَبَ *plunder*, III. *wage war with*, VI.",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "(Aram.",
+    "weight": "roman"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   },
+   {
+    "word": "rare)",
+    "weight": "roman"
+   },
+   {
+    "word": "attack,",
+    "weight": "medium"
+   },
+   {
+    "word": "smite",
+    "weight": "medium"
+   },
+   {
+    "word": "down",
+    "weight": "medium"
+   },
+   {
+    "word": "(cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "حَرَبَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "plunder,",
+    "weight": "italic"
+   },
+   {
+    "word": "III.",
+    "weight": "roman"
+   },
+   {
+    "word": "wage",
+    "weight": "italic"
+   },
+   {
+    "word": "war",
+    "weight": "italic"
+   },
+   {
+    "word": "with,",
+    "weight": "italic"
+   },
+   {
+    "word": "VI.",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "attack, smite down"
+  ],
+  "confidence": "high",
+  "notes": "The three gloss words are medium weight across the line break. The ninth item is Arabic, for which the requested weight labels have no dedicated category. The two Roman numerals after the mark are set in small capitals."
+ }
+}

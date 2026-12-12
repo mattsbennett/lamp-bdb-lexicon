@@ -1,0 +1,87 @@
+{
+ "read": "BDB-3153.2",
+ "entry": "BDB-3153",
+ "page": 327,
+ "leaf": 350,
+ "image": "3bfa464e9536ded1f9401cfc5e2b94c0857e3546e3c329126b1f157e4c1498fd",
+ "prompt": "91064e4415f45a43de1108c0a00529c19d4d8a1dc492a6dea076e48dcd1baf37",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חָם, beginning on printed page 327. The page image is attached and is also at ./pages/p327.jpg. The page has two columns. The entry's digitised text begins «† II. [חָם]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חמה and before the entry headed חָמוֺת. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3153.json and also print it as your final message:\n{\"key\": \"BDB-3153\", \"found\": true | false, \"page\": 327, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-3153",
+  "found": true,
+  "page": 327,
+  "column": "left",
+  "opening": "† II. [חָם] **n.m.** **husband’s father** (NH *id.*, of husband’s or wife’s father, so Aram. חֲמָא; Ar. حَمٌ *husband’s*",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "husband’s",
+    "weight": "medium"
+   },
+   {
+    "word": "father",
+    "weight": "medium"
+   },
+   {
+    "word": "(NH",
+    "weight": "roman"
+   },
+   {
+    "word": "id.,",
+    "weight": "italic"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "husband’s",
+    "weight": "roman"
+   },
+   {
+    "word": "or",
+    "weight": "roman"
+   },
+   {
+    "word": "wife’s",
+    "weight": "roman"
+   },
+   {
+    "word": "father,",
+    "weight": "roman"
+   },
+   {
+    "word": "so",
+    "weight": "roman"
+   },
+   {
+    "word": "Aram.",
+    "weight": "roman"
+   },
+   {
+    "word": "חֲמָא;",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "حَمٌ",
+    "weight": "unsure"
+   },
+   {
+    "word": "husband’s",
+    "weight": "italic"
+   }
+  ],
+  "bold": [
+   "husband’s father"
+  ],
+  "confidence": "high",
+  "notes": "The two gloss words are visibly heavier than their running-text counterparts and lighter than n.m. The Arabic word is set in Arabic script, so its weight relative to the Latin type is marked unsure."
+ }
+}

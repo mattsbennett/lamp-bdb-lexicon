@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2652.1",
+ "entry": "BDB-2652",
+ "page": 273,
+ "leaf": 296,
+ "image": "1bb9e5658ee83eeba1baffbcd39bd06a2e925d46e0a338de63fcadfc878f5d21",
+ "prompt": "1db62ddd5fbda35ee49ebf3fe2c915819329c0984d6aaaccd44f8d877ffbf0da",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword זָמַן, beginning on printed page 273. The page image is attached and is also at ./pages/p273.jpg. The page has two columns. The entry's digitised text begins «† [זָמַן]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed זַמְזֻמִּים and before the entry headed זְמָן. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2652.json and also print it as your final message:\n{\"key\": \"BDB-2652\", \"found\": true | false, \"page\": 273, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2652",
+  "found": true,
+  "page": 273,
+  "column": "right",
+  "opening": "† [זָמַן] **vb.** (Aram. and late) only **Pu.** *Pt.* be fixed, appointed, of time (Ar. زَمِنَ *continue*, Aram.",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "Aram.",
+    "weight": "roman"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   },
+   {
+    "word": "late",
+    "weight": "roman"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "Pu.",
+    "weight": "heavy"
+   },
+   {
+    "word": "Pt.",
+    "weight": "italic"
+   },
+   {
+    "word": "be",
+    "weight": "medium"
+   },
+   {
+    "word": "fixed",
+    "weight": "medium"
+   },
+   {
+    "word": "appointed",
+    "weight": "medium"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "time",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The fifteenth word is the second occurrence of Aram. Bold markup indicates heavy type."
+ }
+}

@@ -1,0 +1,2337 @@
+{
+ "description": "The owner's checks of BDB heads against the 1906 print (archive.org hebrewenglishlex00browuoft): the bold English words right after each head's part-of-speech mark as printed (bold: null where none is). A confirmed gloss that Open Scriptures' <def> markup does not bear out stands only on such a check (scripts/bdb_aquifer_gloss.py).",
+ "checks": {
+  "BDB-90": {
+   "bold": "fly",
+   "page": 7,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-91": {
+   "bold": "strong",
+   "page": 7,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-651": {
+   "bold": "opportunity",
+   "page": 58,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-1611": {
+   "bold": "head-gear, turban",
+   "page": 149,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2037": {
+   "bold": "[move slowly]",
+   "page": 186,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2515": {
+   "bold": "wolf",
+   "page": 255,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2650": {
+   "bold": "purpose, discretion, device",
+   "page": 273,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2780": {
+   "bold": "sailor",
+   "page": 287,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2785": {
+   "bold": "meadow-saffron or crocus",
+   "page": 287,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2916": {
+   "bold": "party-wall",
+   "page": 300,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-3199": {
+   "bold": "cover or smear with asphalt",
+   "page": 330,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-3326": {
+   "bold": "delight, pleasure",
+   "page": 343,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-3509": {
+   "bold": "itch",
+   "page": 360,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: only \"itch\" is bold; \"an eruptive disease\" before it is roman (Open Scriptures marks both) (owner 2026-12-11: its gloss is \"itch\")",
+   "ruling": true
+  },
+  "BDB-3650": {
+   "bold": "over-spread, over-lay, coat, besmear",
+   "page": 376,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-3735": {
+   "bold": "stream",
+   "page": 384,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures marks \"stream of the Nile, stream, canal\"; \"of the Nile\" is roman, then \"stream, canal\" bold again"
+  },
+  "BDB-4547": {
+   "bold": "merchant(s)",
+   "page": 488,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-4715": {
+   "bold": "Mikhtām",
+   "page": 508,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-4795": {
+   "bold": null,
+   "page": 528,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: no bold gloss"
+  },
+  "BDB-4839": {
+   "bold": "Lot",
+   "page": 532,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-5568": {
+   "bold": "greave(s)",
+   "page": 595,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-6232": {
+   "bold": "apple-tree, apple",
+   "page": 656,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-6660": {
+   "bold": "threshold, sill",
+   "page": 706,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures spells it \"threshhold\""
+  },
+  "BDB-6753": {
+   "bold": "‘Abarîm",
+   "page": 720,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-7122": {
+   "bold": "act or play the child",
+   "page": 760,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a gloss changed by prompt v3"
+  },
+  "BDB-7259": {
+   "bold": "practise soothsaying",
+   "page": 778,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-7501": {
+   "bold": "oppression, distress",
+   "page": 799,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-7726": {
+   "bold": "shudder",
+   "page": 814,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-8432": {
+   "bold": "be dark",
+   "page": 871,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures marks the parenthesised words too; they are not bold"
+  },
+  "BDB-8482": {
+   "bold": "adversary",
+   "page": 879,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-8604": {
+   "bold": "be decayed",
+   "page": 888,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures marks the parenthesised words too; they are not bold"
+  },
+  "BDB-8651": {
+   "bold": "arrow-snake",
+   "page": 891,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-8896": {
+   "bold": "box, chest",
+   "page": 919,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures has \"cheat\""
+  },
+  "BDB-9086": {
+   "bold": "mount and ride, ride",
+   "page": 938,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-9098": {
+   "bold": "tenderness, delicacy",
+   "page": 940,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: Open Scriptures' paired entry has \"tender, delicate, soft\" (the adjective's)"
+  },
+  "BDB-9574": {
+   "bold": "burst or break out",
+   "page": 979,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-9914": {
+   "bold": "put, set",
+   "page": 1011,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-10448": {
+   "bold": "deep, sea, abyss",
+   "page": 1062,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "Open Scriptures dispute: bold after the frequency note; the reads weigh it so, the gate gives none"
+  },
+  "BDB-10585": {
+   "bold": "tip",
+   "page": 1072,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-10718": {
+   "bold": "god, God",
+   "page": 1080,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-11056": {
+   "bold": "kôr",
+   "page": 1096,
+   "column": "right",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-11165": {
+   "bold": "row or layer, course",
+   "page": 1102,
+   "column": "left",
+   "checked": "2026-12-08",
+   "why": "a new-shape head (trial T2)"
+  },
+  "BDB-2197": {
+   "bold": "crush, pulverise, thresh; be fine",
+   "page": 200,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2229": {
+   "bold": "a flowing; free run, liberty",
+   "page": 204,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2259": {
+   "bold": "murmuring (Che), whisper, musing",
+   "page": 211,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2292": {
+   "bold": "swell (?), honour, adorn",
+   "page": 213,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2419": {
+   "bold": "smite, hammer, strike down",
+   "page": 240,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2424": {
+   "bold": "of place, hither",
+   "page": 240,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2442": {
+   "bold": "flood",
+   "page": 243,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2537": {
+   "bold": "elevation, height, lofty abode",
+   "page": 259,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2598": {
+   "bold": "insolent, presumptuous",
+   "page": 267,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2632": {
+   "bold": "recorder",
+   "page": 272,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2689": {
+   "bold": "be out of humour, vexed; be enraged",
+   "page": 277,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2747": {
+   "bold": "drop, dripping",
+   "page": 284,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2748": {
+   "bold": "to toss",
+   "page": 284,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2766": {
+   "bold": "hiding, hiding-place, or < veil, envelope",
+   "page": 285,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2818": {
+   "bold": "make pilgrimage, keep a pilgrim-feast",
+   "page": 290,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2833": {
+   "bold": "a girding, cincture",
+   "page": 292,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2859": {
+   "bold": "(newness), new moon, month",
+   "page": 294,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2876": {
+   "bold": "tent-village",
+   "page": 295,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2918": {
+   "bold": "bosom",
+   "page": 300,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2924": {
+   "bold": "white",
+   "page": 301,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2966": {
+   "bold": "thunder-bolt, lightning-flash",
+   "page": 304,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3032": {
+   "bold": "(dark) dull",
+   "page": 314,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3112": {
+   "bold": "equip for war",
+   "page": 323,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3710": {
+   "bold": "smear or plaster (over), stick, glue",
+   "page": 381,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute, the reads split (owner: \"smear, plaster, stick, glue are all bold, so I think the longer reading is correct\")",
+   "split": true
+  },
+  "BDB-2375": {
+   "bold": "shout at",
+   "page": 223,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute, the reads split (owner: \"shout at\")",
+   "split": true
+  },
+  "BDB-3110": {
+   "bold": "what is stripped off a person",
+   "page": 322,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 3 dispute (owner: \"what is stripped off a\" bold, not person; the gloss runs on through \"person\", owner 2026-12-09)"
+  },
+  "BDB-3339": {
+   "bold": "a (shrewd) device, plot",
+   "page": 344,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3400": {
+   "bold": "searching, thing (to be) searched out",
+   "page": 350,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3429": {
+   "bold": "burn, be kindled, of anger",
+   "page": 354,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3430": {
+   "bold": "(burning of) anger",
+   "page": 354,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3550": {
+   "bold": "be, grow dark",
+   "page": 364,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3725": {
+   "bold": "prey, food; leaf",
+   "page": 383,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3916": {
+   "bold": "enrol oneself or be enrolled by genealogy",
+   "page": 405,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3979": {
+   "bold": "suppress (?), oppress, maltreat",
+   "page": 413,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3989": {
+   "bold": "foundation = city founded",
+   "page": 414,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-4001": {
+   "bold": "one who reproves, fault-finder",
+   "page": 416,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-4082": {
+   "bold": "outgoing, extremity, source (?), escape",
+   "page": 426,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-3800": {
+   "bold": "cast a lot",
+   "page": 391,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 4 dispute (owner: \"cast a lot seems like a correct gloss\"; checked many times): bold \"cast a\", run on through \"lot\""
+  },
+  "BDB-38": {
+   "bold": "Abiezrite",
+   "page": 4,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-194": {
+   "bold": "brand, fire-brand",
+   "page": 15,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-274": {
+   "bold": "Jairite",
+   "page": 22,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-352": {
+   "bold": "grasp, take hold, take possession",
+   "page": 28,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-439": {
+   "bold": "pupil of eye",
+   "page": 36,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-552": {
+   "bold": "dumb",
+   "page": 48,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-622": {
+   "bold": "utterance, speech, word",
+   "page": 57,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-975": {
+   "bold": "in",
+   "page": 88,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1076": {
+   "bold": "down-treading = ruin, downfall",
+   "page": 101,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1099": {
+   "bold": "spoiling, robbery; spoil, booty",
+   "page": 103,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1145": {
+   "bold": "of entreaty",
+   "page": 106,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1163": {
+   "bold": "the Bethelite",
+   "page": 111,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1212": {
+   "bold": "between",
+   "page": 113,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1413": {
+   "bold": "valley (cleft), plain",
+   "page": 132,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1426": {
+   "bold": "punishment after examination (inquisition)",
+   "page": 134,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1460": {
+   "bold": "(flight) fugitive",
+   "page": 138,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1558": {
+   "bold": "kin (?), redemption",
+   "page": 145,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1594": {
+   "bold": "the twisted",
+   "page": 148,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1647": {
+   "bold": "bank of river",
+   "page": 152,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1676": {
+   "bold": "wall up or off, build a wall",
+   "page": 154,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1746": {
+   "bold": "a cutting, hewing",
+   "page": 159,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1847": {
+   "bold": "sit, sit up, possibly also recline",
+   "page": 167,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1856": {
+   "bold": "dealing, recompence, benefit",
+   "page": 168,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1858": {
+   "bold": "dealing, recompence",
+   "page": 168,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1977": {
+   "bold": "faintness, failure",
+   "page": 178,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1983": {
+   "bold": "fly swiftly, dart through the air",
+   "page": 178,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2035": {
+   "bold": "breast, better teat, nipple",
+   "page": 186,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2130": {
+   "bold": "(crushing), crashing, dashing",
+   "page": 194,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-2162": {
+   "bold": "cessation, pause, quiet, rest",
+   "page": 198,
+   "column": "right",
+   "checked": "2026-12-09",
+   "why": "a shard 2 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-1002": {
+   "bold": "stinking or worthless things, wild grapes",
+   "page": 93,
+   "column": "left",
+   "checked": "2026-12-09",
+   "why": "a shard 1 dispute (owner: our reads correct; the gloss in a chain, as BDB-3710)"
+  },
+  "BDB-5157": {
+   "bold": "constellations, perhaps signs of the zodiac",
+   "page": 561,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5171": {
+   "bold": "strike, only = clap",
+   "page": 561,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5325": {
+   "bold": "tear away",
+   "page": 571,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5444": {
+   "bold": "melt, dissolve, be liquefied",
+   "page": 587,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5649": {
+   "bold": "make smooth, bare, bald; scour, polish",
+   "page": 598,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5811": {
+   "bold": "sweetness = sweet things",
+   "page": 609,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5868": {
+   "bold": "spring of water",
+   "page": 616,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5883": {
+   "bold": "touch (strings), play",
+   "page": 618,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5885": {
+   "bold": "(mocking, derisive) song",
+   "page": 618,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-5968": {
+   "bold": "a quieting, soothing, tranquillizing",
+   "page": 629,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-6021": {
+   "bold": "dedicate, consecrate",
+   "page": 634,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-6100": {
+   "bold": "twig, tendril of vine",
+   "page": 644,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 split (owner: \"the longer option of the split looks correct\")",
+   "split": true
+  },
+  "BDB-6143": {
+   "bold": "act or treat as foreign, or strange; disguise, misconstrue",
+   "page": 649,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-6189": {
+   "bold": "furnish with sandals, shoe",
+   "page": 653,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-6241": {
+   "bold": "a ruin",
+   "page": 658,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-6278": {
+   "bold": "eminence, enduring, everlastingness, perpetuity",
+   "page": 664,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 6 dispute or head with no witness (owner: our reads correct)"
+  },
+  "BDB-4105": {
+   "bold": "a burning mass",
+   "page": 428,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4239": {
+   "bold": "deliverance, rescue, salvation, also safety, welfare",
+   "page": 447,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4273": {
+   "bold": "peg, pin",
+   "page": 450,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4334": {
+   "bold": "(tread), wash",
+   "page": 460,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4365": {
+   "bold": "(dimming), lessening, alleviation",
+   "page": 462,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4523": {
+   "bold": "(idol-) priest",
+   "page": 485,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4611": {
+   "bold": "hollow, or flat of the hand, palm, sole of foot, pan",
+   "page": 496,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4642": {
+   "bold": "cistern (or well)",
+   "page": 500,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4664": {
+   "bold": "the Carmelite",
+   "page": 502,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4670": {
+   "bold": "cotton (or fine linen)",
+   "page": 502,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4728": {
+   "bold": "the crushed",
+   "page": 510,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4790": {
+   "bold": "put on (a garment), wear, clothe, be clothed",
+   "page": 527,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4843": {
+   "bold": "shaft",
+   "page": 533,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4923": {
+   "bold": "mocking, derision, (barbarous) stammering",
+   "page": 541,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4929": {
+   "bold": "swallow (greedily)",
+   "page": 542,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-4948": {
+   "bold": "pick",
+   "page": 544,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-5038": {
+   "bold": "measure, also cloth garment",
+   "page": 551,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-5099": {
+   "bold": "pole, bar of yoke",
+   "page": 557,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 5 dispute or head with no witness (owner: shard 5 reads look correct)"
+  },
+  "BDB-7218": {
+   "bold": "daintiness, exquisite delight",
+   "page": 772,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7227": {
+   "bold": "now",
+   "page": 773,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7264": {
+   "bold": "branch(es), bough(s)",
+   "page": 778,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7278": {
+   "bold": "press, crush, by treading, tread down",
+   "page": 779,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7332": {
+   "bold": "shut",
+   "page": 783,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7390": {
+   "bold": "be sweet, pleasing",
+   "page": 787,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7401": {
+   "bold": "become evening; grow dark (?)",
+   "page": 788,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7420": {
+   "bold": "value (for taxation), tax",
+   "page": 790,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7451": {
+   "bold": "awe-inspiring, terror-striking",
+   "page": 792,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7484": {
+   "bold": "take the tenth of, tithe",
+   "page": 797,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7507": {
+   "bold": "rich",
+   "page": 799,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7628": {
+   "bold": "dread, religious awe",
+   "page": 808,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7644": {
+   "bold": "topaz or chrysolite",
+   "page": 809,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7776": {
+   "bold": "work, recompence",
+   "page": 821,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7870": {
+   "bold": "long hair of head, locks",
+   "page": 828,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-7945": {
+   "bold": "drawn sword",
+   "page": 836,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 dispute or head with no witness (owner: shard 8 reads look good)"
+  },
+  "BDB-6312": {
+   "bold": "be empty(?), clean",
+   "page": 667,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6321": {
+   "bold": "be [severed",
+   "page": 668,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6368": {
+   "bold": "a vein (or nerve) in the thigh",
+   "page": 674,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6442": {
+   "bold": "bear",
+   "page": 687,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6493": {
+   "bold": "Syenites",
+   "page": 692,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6507": {
+   "bold": "a turning aside, defection, apostasy, withdrawal",
+   "page": 694,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6581": {
+   "bold": "lift up",
+   "page": 699,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6646": {
+   "bold": "prob. outpouring (of blood), bloodshed",
+   "page": 705,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6661": {
+   "bold": "stand at, or guard, the threshold",
+   "page": 706,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6679": {
+   "bold": "stone, put to death by stoning",
+   "page": 709,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6759": {
+   "bold": "ford, pass, passage",
+   "page": 721,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6766": {
+   "bold": "(sensuous) love",
+   "page": 721,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6822": {
+   "bold": "dainty (food), delight",
+   "page": 726,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6864": {
+   "bold": "ruin",
+   "page": 730,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-6896": {
+   "bold": "flying creatures, fowl, insects",
+   "page": 733,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-7023": {
+   "bold": "eye (enviously), look (askance) at",
+   "page": 745,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-7156": {
+   "bold": "standing-ground, foot-hold",
+   "page": 765,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-7164": {
+   "bold": "labourer, sufferer",
+   "page": 766,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 dispute or head with no witness (owner: shard 7 reads look good)"
+  },
+  "BDB-8076": {
+   "bold": "flow, overflow, [float]",
+   "page": 847,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8149": {
+   "bold": "pivot (of door), hinge",
+   "page": 852,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8320": {
+   "bold": "nail (of finger), stylus-point",
+   "page": 862,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8374": {
+   "bold": "vexer, rival-wife",
+   "page": 865,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8510": {
+   "bold": "lay bait or lure",
+   "page": 881,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8522": {
+   "bold": "little (finger)",
+   "page": 882,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8528": {
+   "bold": "smoke, odour of (burning) sacrifice, incense",
+   "page": 882,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8572": {
+   "bold": "caldron",
+   "page": 886,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8592": {
+   "bold": "slinger",
+   "page": 887,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8672": {
+   "bold": "place of corner-structure, (inner) corner-buttress",
+   "page": 893,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8730": {
+   "bold": "make bald, or a baldness",
+   "page": 901,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8740": {
+   "bold": "spread or lay something over",
+   "page": 901,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8751": {
+   "bold": "torn piece of garment, rag",
+   "page": 902,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8829": {
+   "bold": "head",
+   "page": 910,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8855": {
+   "bold": "chain, ornament for neck",
+   "page": 914,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8882": {
+   "bold": "(place of) lying down, resting- or dwelling-place",
+   "page": 918,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-8890": {
+   "bold": "heap, mound",
+   "page": 918,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 dispute or head with no witness (owner: shard 9 reads look good)"
+  },
+  "BDB-6735": {
+   "bold": "pledge, article pledged as security",
+   "page": 716,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 7 split (owner: \"longer option on all splits\")",
+   "split": true
+  },
+  "BDB-7406": {
+   "bold": "long for",
+   "page": 788,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 8 split (owner: \"longer option on all splits\")",
+   "split": true
+  },
+  "BDB-7707": {
+   "bold": "escape (Hup Bae) or place of escape",
+   "page": 812,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 split (owner: \"longer option on all splits\")",
+   "split": true
+  },
+  "BDB-7915": {
+   "bold": "stepping-region of body, hip or buttock",
+   "page": 832,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 8 split (owner: \"longer option on all splits\")",
+   "split": true
+  },
+  "BDB-8569": {
+   "bold": "parched grain",
+   "page": 885,
+   "column": "right",
+   "checked": "2026-12-10",
+   "why": "a shard 9 split (owner: \"longer option on all splits\")",
+   "split": true
+  },
+  "BDB-8628": {
+   "bold": "nest",
+   "page": 890,
+   "column": "left",
+   "checked": "2026-12-10",
+   "why": "a shard 9 head whose reads split on the weight of \"nest\" (owner: \"890 - nest is bold\")",
+   "split": true
+  },
+  "BDB-8924": {
+   "bold": "dominion",
+   "page": 922,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-8937": {
+   "bold": "boisterous, raging, behaviour",
+   "page": 923,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-8976": {
+   "bold": "uplifting, arising",
+   "page": 928,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9099": {
+   "bold": "weakness",
+   "page": 940,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9103": {
+   "bold": "slander, > tale-bearer, informer",
+   "page": 940,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9185": {
+   "bold": "fellow (-woman)",
+   "page": 946,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9272": {
+   "bold": "glowing stone (or coal)",
+   "page": 954,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9287": {
+   "bold": "spice-mixture, perfume",
+   "page": 955,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9298": {
+   "bold": "extended surface, (solid) expanse",
+   "page": 956,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9302": {
+   "bold": "a thin cake, (RV) wafer",
+   "page": 956,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9368": {
+   "bold": "one of a flock, a sheep (or goat)",
+   "page": 961,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9369": {
+   "bold": "witness",
+   "page": 962,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9375": {
+   "bold": "swerver, revolter (?), deeds that swerve",
+   "page": 962,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9379": {
+   "bold": "branch or brushwood",
+   "page": 962,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9476": {
+   "bold": "a kind of lizard",
+   "page": 971,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9561": {
+   "bold": "choice species of vine",
+   "page": 977,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9578": {
+   "bold": "draw (water)",
+   "page": 980,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9584": {
+   "bold": "devastating storm",
+   "page": 981,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9605": {
+   "bold": "crush, trample upon",
+   "page": 983,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9659": {
+   "bold": "period of seven (days, years), heptad, week",
+   "page": 988,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9667": {
+   "bold": "chequered (or plaited) work",
+   "page": 990,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9668": {
+   "bold": "chequered (or plaited) work",
+   "page": 990,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9778": {
+   "bold": "go or rove about",
+   "page": 1001,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9816": {
+   "bold": "a head of cattle",
+   "page": 1004,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9866": {
+   "bold": "look early, diligently",
+   "page": 1007,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9922": {
+   "bold": "place of lying, couch; act of lying",
+   "page": 1012,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9942": {
+   "bold": "inhabitant, neighbour",
+   "page": 1015,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9987": {
+   "bold": "domineer, be master",
+   "page": 1020,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10071": {
+   "bold": "a letting drop of exactions, a (temporary) remitting",
+   "page": 1030,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10145": {
+   "bold": "place of confinement, gaol, prison; late, guard, watch, observance",
+   "page": 1038,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10151": {
+   "bold": "thorn(s), adamant, flint",
+   "page": 1038,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10179": {
+   "bold": "sharp (cutting) word, taunt",
+   "page": 1042,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10227": {
+   "bold": "horror = horrible thing",
+   "page": 1045,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10233": {
+   "bold": "bareness, smooth or bare (treeless) height",
+   "page": 1046,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10238": {
+   "bold": "ash-heap(?), refuse-heap, dung-hill",
+   "page": 1046,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10357": {
+   "bold": "hissing, perhaps also whistling, piping",
+   "page": 1057,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10394": {
+   "bold": "seat (of body), buttocks",
+   "page": 1059,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10400": {
+   "bold": "transplanted shoot, slip",
+   "page": 1060,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10410": {
+   "bold": "loathe, abhor",
+   "page": 1060,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10418": {
+   "bold": "fig-tree, (then) fig",
+   "page": 1061,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10637": {
+   "bold": "a blast-(wind-) instrument",
+   "page": 1075,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10679": {
+   "bold": "fruit",
+   "page": 1078,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10683": {
+   "bold": "stone",
+   "page": 1078,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10701": {
+   "bold": "one, a",
+   "page": 1079,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10707": {
+   "bold": "another",
+   "page": 1079,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10785": {
+   "bold": "in, with, through",
+   "page": 1083,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10841": {
+   "bold": "cut, (divide,) determine",
+   "page": 1086,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10850": {
+   "bold": "wheel",
+   "page": 1086,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10859": {
+   "bold": "bear",
+   "page": 1087,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-10920": {
+   "bold": "and",
+   "page": 1090,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11025": {
+   "bold": "be (good,) pleasing",
+   "page": 1095,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11049": {
+   "bold": "like, as, about",
+   "page": 1096,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11083": {
+   "bold": "to, for, in regard to, at, mark of accus",
+   "page": 1098,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11132": {
+   "bold": "from, out of, by, by reason of, at, more than",
+   "page": 1100,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11179": {
+   "bold": "soothing, tranquillizing",
+   "page": 1102,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11210": {
+   "bold": "bag-pipe, or < double pipe or Pan’s pipe",
+   "page": 1104,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11243": {
+   "bold": "waking",
+   "page": 1105,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11269": {
+   "bold": "(she-) goat",
+   "page": 1107,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11339": {
+   "bold": "before",
+   "page": 1110,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-11442": {
+   "bold": "lower leg",
+   "page": 1114,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 12 dispute or head with no witness (owner: \"other shard reads look good from all shards in the tables\")"
+  },
+  "BDB-9100": {
+   "bold": "prob. go about, from one to another",
+   "page": 940,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 split (owner: \"longer reads for splits, except synon\": the longer)",
+   "split": true
+  },
+  "BDB-9108": {
+   "bold": "collect, gather property",
+   "page": 940,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 split (owner: \"longer reads for splits, except synon\": the longer)",
+   "split": true
+  },
+  "BDB-9219": {
+   "bold": "trickle, drip",
+   "page": 950,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a shard 10 split (owner: \"longer reads for splits, except synon\": the shorter: \"synon\" is not gloss)",
+   "split": true
+  },
+  "BDB-9644": {
+   "bold": "ear of grain",
+   "page": 987,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 10 split (owner: \"longer reads for splits, except synon\": the longer)",
+   "split": true
+  },
+  "BDB-10625": {
+   "bold": "sound the timbrel, beat",
+   "page": 1074,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 11 split (owner: \"longer reads for splits, except synon\": the longer)",
+   "split": true
+  },
+  "BDB-7513": {
+   "bold": "think",
+   "page": 799,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 8 head with no witness (owner: \"think is bold\")"
+  },
+  "BDB-2434": {
+   "bold": "rain-storm (?), rushing or roaring sound (?)",
+   "page": 242,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a shard 3 dispute, Open Scriptures marks \"rain-storm\" only (owner: \"the longer read for 2434\")"
+  },
+  "BDB-156": {
+   "bold": "wide, great, (thence) high, noble",
+   "page": 12,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-311": {
+   "bold": "ah! alas!",
+   "page": 25,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-548": {
+   "bold": "alas ! woe !",
+   "page": 47,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-601": {
+   "bold": "verily, truly",
+   "page": 53,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-667": {
+   "bold": "be angry",
+   "page": 60,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-733": {
+   "bold": "late",
+   "page": 66,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-895": {
+   "bold": "buttress",
+   "page": 78,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-944": {
+   "bold": "raisin-cake",
+   "page": 84,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2164": {
+   "bold": "whisper",
+   "page": 199,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2175": {
+   "bold": "juice",
+   "page": 199,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2639": {
+   "bold": "tendrils",
+   "page": 272,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2653": {
+   "bold": "appointed time, time",
+   "page": 273,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2671": {
+   "bold": "kind, sort",
+   "page": 275,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2708": {
+   "bold": "raise up",
+   "page": 279,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2844": {
+   "bold": "joy",
+   "page": 292,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-2946": {
+   "bold": "see, behold",
+   "page": 302,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-3214": {
+   "bold": "fifty",
+   "page": 332,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-3349": {
+   "bold": "division, middle",
+   "page": 345,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-3416": {
+   "bold": "attack, smite down",
+   "page": 352,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-3802": {
+   "bold": "beloved",
+   "page": 391,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-4338": {
+   "bold": "already",
+   "page": 460,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-4806": {
+   "bold": "study",
+   "page": 529,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-4829": {
+   "bold": "turn aside, depart",
+   "page": 531,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-4999": {
+   "bold": "prick, pain",
+   "page": 549,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-6015": {
+   "bold": "spring, leap",
+   "page": 633,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-6072": {
+   "bold": "go down, descend",
+   "page": 639,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-7486": {
+   "bold": "twenty",
+   "page": 797,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9055": {
+   "bold": "wring out",
+   "page": 936,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9248": {
+   "bold": "befouled",
+   "page": 952,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9289": {
+   "bold": "ointment-maker, perfumer",
+   "page": 955,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9413": {
+   "bold": "age",
+   "page": 966,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9699": {
+   "bold": "consort",
+   "page": 993,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9814": {
+   "bold": "watcher",
+   "page": 1004,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9982": {
+   "bold": "1. outstretching; 2. place of letting loose",
+   "page": 1020,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-9983": {
+   "bold": "1. outstretching; 2. sending",
+   "page": 1020,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10127": {
+   "bold": "whisper, derision",
+   "page": 1036,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10333": {
+   "bold": "1. burning heat ; 2. parched ground",
+   "page": 1055,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10356": {
+   "bold": "hissing",
+   "page": 1056,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10365": {
+   "bold": "chain",
+   "page": 1057,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10575": {
+   "bold": "column",
+   "page": 1071,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10617": {
+   "bold": "unsavouriness, unseemliness",
+   "page": 1074,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10851": {
+   "bold": "roll",
+   "page": 1086,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10880": {
+   "bold": "district, province",
+   "page": 1088,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-10981": {
+   "bold": "power",
+   "page": 1093,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-11293": {
+   "bold": "governor",
+   "page": 1108,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-11432": {
+   "bold": "consort",
+   "page": 1114,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a head with no Open Scriptures witness (owner: \"the others look good\")"
+  },
+  "BDB-66": {
+   "bold": "meadow (?)",
+   "page": 5,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-157": {
+   "bold": "1. glory, magnificence; 2. mantle, cloak",
+   "page": 12,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-1353": {
+   "bold": "mistress",
+   "page": 128,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-1623": {
+   "bold": "1. lady, queen; 2. queen-mother",
+   "page": 150,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-1624": {
+   "bold": "1. lady, queen; 2. mistress",
+   "page": 150,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-1877": {
+   "bold": "1. chests (?); 2. treasury",
+   "page": 170,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-4093": {
+   "bold": "1. pipe; 2. a casting",
+   "page": 427,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-4321": {
+   "bold": "1. heaviness, weight; 2. mass, abundance; 3. vehemence",
+   "page": 458,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-6043": {
+   "bold": "1. comfort; 2. compassion",
+   "page": 637,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-6262": {
+   "bold": "1. haft, hilt; 2. prefect, deputy",
+   "page": 662,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-7186": {
+   "bold": "1. load. 2. carry a load",
+   "page": 770,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-7346": {
+   "bold": "1. insidious, deceitful; 2. foot-tracked",
+   "page": 784,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-7884": {
+   "bold": "1. parting of ways; 2. plunder",
+   "page": 830,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-8280": {
+   "bold": "1. watch-tower; 2. outlook-point",
+   "page": 859,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-8397": {
+   "bold": "something in front",
+   "page": 867,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-8959": {
+   "bold": "1. space, interval; 2. respite, relief",
+   "page": 926,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-9089": {
+   "bold": "1. charioteer; 2. horseman",
+   "page": 939,
+   "column": "left",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  },
+  "BDB-9292": {
+   "bold": "1. ointment-pot; 2. spice-seasoning (?)",
+   "page": 955,
+   "column": "right",
+   "checked": "2026-12-11",
+   "why": "a numbered head's list (owner: \"look good\")"
+  }
+ }
+}

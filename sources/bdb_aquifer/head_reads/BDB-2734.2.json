@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2734.2",
+ "entry": "BDB-2734",
+ "page": 281,
+ "leaf": 304,
+ "image": "46a7642f5d385815d0f9653d580303d1c52a2f2719c5b4468df9b6fd18a61981",
+ "prompt": "a415eea54abce0bcaeaf942392cae0caea1688ba67619ac2664ebfab499f531b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword זִרְמָה, beginning on printed page 281. The page image is attached and is also at ./pages/p281.jpg. The page has two columns. The entry's digitised text begins «† זִרְמָה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed זֶ֫רֶם and before the entry headed זָרַע. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2734.json and also print it as your final message:\n{\"key\": \"BDB-2734\", \"found\": true | false, \"page\": 281, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2734",
+  "found": true,
+  "page": 281,
+  "column": "left",
+  "opening": "† זִרְמָה **n.f.** issue (of *semen virile*), in fig. of the paramours of Jerusalem וְזִרְמַת סוּסִים זִרְמָתָם Ez 23^{20}.",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "issue",
+    "weight": "medium"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "semen",
+    "weight": "italic"
+   },
+   {
+    "word": "virile",
+    "weight": "italic"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "fig.",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "the",
+    "weight": "roman"
+   },
+   {
+    "word": "paramours",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "Jerusalem",
+    "weight": "roman"
+   },
+   {
+    "word": "וְזִרְמַת",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The strokes in issue are heavier than the surrounding roman and lighter than n.f. The closing Ezekiel citation is counted as one unit."
+ }
+}

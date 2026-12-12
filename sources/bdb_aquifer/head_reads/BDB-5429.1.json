@@ -1,0 +1,72 @@
+{
+ "read": "BDB-5429.1",
+ "entry": "BDB-5429",
+ "page": 586,
+ "leaf": 609,
+ "image": "1b80762e05bfdadd04d43960571df01b49a270bad4f785780d37008d170600aa",
+ "prompt": "4a1e34312e56d081ec9c26956c6f48fc293fab7256440841382df00c9c7bb575",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מָנַע, beginning on printed page 586. The page image is attached and is also at ./pages/p586.jpg. The page has two columns. The entry's digitised text begins «†מָנַע» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מְנֻסָה and before the entry headed יִמְנָע. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-5429.json and also print it as your final message:\n{\"key\": \"BDB-5429\", \"found\": true | false, \"page\": 586, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-5429",
+  "found": true,
+  "page": 586,
+  "column": "left",
+  "opening": "†**מָנַע** **vb.** withhold, hold back (NH *id.*; Zinj. מנע DHM^{Sendsch. 60}; Ar. مَنَعَ; Sab. מנע Levy-Os^{ZMG xix. 1865, 268};",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "withhold,",
+    "weight": "medium"
+   },
+   {
+    "word": "hold",
+    "weight": "medium"
+   },
+   {
+    "word": "back",
+    "weight": "medium"
+   },
+   {
+    "word": "NH",
+    "weight": "roman"
+   },
+   {
+    "word": "id.",
+    "weight": "italic"
+   },
+   {
+    "word": "Zinj.",
+    "weight": "roman"
+   },
+   {
+    "word": "מנע",
+    "weight": "hebrew"
+   },
+   {
+    "word": "DHM",
+    "weight": "roman"
+   },
+   {
+    "word": "Sendsch. 60",
+    "weight": "superscript"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "مَنَعَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "Sab.",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Each superscript citation counts as one item, with punctuation grouped with adjacent text. The Arabic word has no nearby Arabic type for weight comparison."
+ }
+}

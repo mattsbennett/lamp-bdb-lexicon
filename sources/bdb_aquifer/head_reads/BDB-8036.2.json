@@ -1,0 +1,72 @@
+{
+ "read": "BDB-8036.2",
+ "entry": "BDB-8036",
+ "page": 844,
+ "leaf": 867,
+ "image": "60f02bb759b8b4edcffd9234fdf7e0158a3d1fb83ac796ca695f120652e5a8fb",
+ "prompt": "893d62c4b9b952243dc686ae37ef58c0477e5eee722982d7337050232dc16936",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword צֹ֫הַר, beginning on printed page 844. The page image is attached and is also at ./pages/p844.jpg. The page has two columns. The entry's digitised text begins «†II. צֹ֫הַר» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed צֹ֫הַר and before the entry headed יִצְהָר. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8036.json and also print it as your final message:\n{\"key\": \"BDB-8036\", \"found\": true | false, \"page\": 844, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-8036",
+  "found": true,
+  "page": 844,
+  "column": "left",
+  "opening": "†II. צֹ֫הַר **n.f.** prob. roof (cf. Ar. As. TelAm. *back*; > Thes Di al. *light*, window);—צ׳ תַּעֲשֶׂה לַתֵּבָה",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "prob.",
+    "weight": "roman"
+   },
+   {
+    "word": "roof",
+    "weight": "medium"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "As.",
+    "weight": "roman"
+   },
+   {
+    "word": "TelAm.",
+    "weight": "roman"
+   },
+   {
+    "word": "back",
+    "weight": "italic"
+   },
+   {
+    "word": ">",
+    "weight": "roman"
+   },
+   {
+    "word": "Thes",
+    "weight": "roman"
+   },
+   {
+    "word": "Di",
+    "weight": "roman"
+   },
+   {
+    "word": "al.",
+    "weight": "roman"
+   },
+   {
+    "word": "light",
+    "weight": "italic"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The strokes of roof are thicker than those of prob. and thinner than those of n.f. The > sign is included in the type list. The 15-word transcription ends with לַתֵּבָה."
+ }
+}

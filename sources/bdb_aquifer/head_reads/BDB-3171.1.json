@@ -1,0 +1,72 @@
+{
+ "read": "BDB-3171.1",
+ "entry": "BDB-3171",
+ "page": 328,
+ "leaf": 351,
+ "image": "cf942866cef67ec44df4a607cfada35600d33f610eeda21314e4951e450ff96a",
+ "prompt": "3dfd35980e40b26003583cb61078e61b0ef86538323882b12c01b8b8142b04d7",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חָמַם, beginning on printed page 328. The page image is attached and is also at ./pages/p328.jpg. The page has two columns. The entry's digitised text begins «† [חָמַם]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַחְמָל and before the entry headed חֹם. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3171.json and also print it as your final message:\n{\"key\": \"BDB-3171\", \"found\": true | false, \"page\": 328, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-3171",
+  "found": true,
+  "page": 328,
+  "column": "right",
+  "opening": "† [**חָמַם**] **vb.** be or become warm (NH *id.*, Pi., *make warm*, Aram. ܚܰܡ, חֲמַם *be warm*; Ar.",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "be",
+    "weight": "medium"
+   },
+   {
+    "word": "or",
+    "weight": "roman"
+   },
+   {
+    "word": "become",
+    "weight": "medium"
+   },
+   {
+    "word": "warm",
+    "weight": "medium"
+   },
+   {
+    "word": "(NH",
+    "weight": "roman"
+   },
+   {
+    "word": "id.,",
+    "weight": "italic"
+   },
+   {
+    "word": "Pi.,",
+    "weight": "roman"
+   },
+   {
+    "word": "make",
+    "weight": "italic"
+   },
+   {
+    "word": "warm,",
+    "weight": "italic"
+   },
+   {
+    "word": "Aram.",
+    "weight": "roman"
+   },
+   {
+    "word": "ܚܰܡ,",
+    "weight": "unsure"
+   },
+   {
+    "word": "חֲמַם",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The weight of the Syriac form is marked unsure because its letterforms use a separate typeface."
+ }
+}

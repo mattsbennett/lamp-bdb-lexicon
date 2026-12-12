@@ -1,0 +1,72 @@
+{
+ "read": "BDB-4186.1",
+ "entry": "BDB-4186",
+ "page": 439,
+ "leaf": 462,
+ "image": "d7213d552ff9a0ad0de59d0ac028db28cc863518aa5791807786778c4a77edd6",
+ "prompt": "04859b134782998a4a3642085ee0787ddd3bd8e4d500232dd271576ca6ab31ef",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword יָרַשׁ, beginning on printed page 439. The page image is attached and is also at ./pages/p439.jpg. The page has two columns. The entry's digitised text begins «יָרַשׁ:229» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יָרַק and before the entry headed יְרֵשָׁה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4186.json and also print it as your final message:\n{\"key\": \"BDB-4186\", \"found\": true | false, \"page\": 439, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-4186",
+  "found": true,
+  "page": 439,
+  "column": "left",
+  "opening": "**יָרַשׁ**₂₂₉ **vb.** take possession of, inherit, dispossess (MI^{7} וירש *take possession of*; Aram. יְרֵית, ܝܺܪܶܬ, *take possession*",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "take",
+    "weight": "medium"
+   },
+   {
+    "word": "possession",
+    "weight": "medium"
+   },
+   {
+    "word": "of",
+    "weight": "medium"
+   },
+   {
+    "word": "inherit",
+    "weight": "medium"
+   },
+   {
+    "word": "dispossess",
+    "weight": "medium"
+   },
+   {
+    "word": "MI",
+    "weight": "roman"
+   },
+   {
+    "word": "7",
+    "weight": "superscript"
+   },
+   {
+    "word": "וירש",
+    "weight": "hebrew"
+   },
+   {
+    "word": "take",
+    "weight": "italic"
+   },
+   {
+    "word": "possession",
+    "weight": "italic"
+   },
+   {
+    "word": "of",
+    "weight": "italic"
+   },
+   {
+    "word": "Aram.",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The count 229 is printed low beside the headword. The raised 7 is listed separately for type weight and counted with MI for the opening's word limit. The Syriac vowel signs are less distinct in the scan."
+ }
+}

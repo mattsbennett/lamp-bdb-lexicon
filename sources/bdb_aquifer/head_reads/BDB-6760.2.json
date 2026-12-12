@@ -1,0 +1,72 @@
+{
+ "read": "BDB-6760.2",
+ "entry": "BDB-6760",
+ "page": 721,
+ "leaf": 744,
+ "image": "6e882c32007d3c18e0471d6a33a2cde559779d274d7ad9223a0fe83895fd1d80",
+ "prompt": "df45ef1694a28a4cb1b9d72df4ad2b3da791f0cb8d37ae0a67ccc8c802a35f93",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword עָבַשׁ, beginning on printed page 721. The page image is attached and is also at ./pages/p721.jpg. The page has two columns. The entry's digitised text begins «† [עָבַשׁ]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַעְבָּרָה and before the entry headed עָבַת. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-6760.json and also print it as your final message:\n{\"key\": \"BDB-6760\", \"found\": true | false, \"page\": 721, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-6760",
+  "found": true,
+  "page": 721,
+  "column": "left",
+  "opening": "†[**עָבַשׁ**] **vb.** shrivel (cf. Ar. عَبَسَ *contract* (esp. face), *frown*);—**Qal** *Pf.* 3 mpl. עָבְשׁוּ פְרֻדוֹת Jo 1^{17}",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "shrivel",
+    "weight": "medium"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "عَبَسَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "contract",
+    "weight": "italic"
+   },
+   {
+    "word": "esp.",
+    "weight": "roman"
+   },
+   {
+    "word": "face",
+    "weight": "roman"
+   },
+   {
+    "word": "frown",
+    "weight": "italic"
+   },
+   {
+    "word": "Qal",
+    "weight": "heavy"
+   },
+   {
+    "word": "Pf.",
+    "weight": "italic"
+   },
+   {
+    "word": "3",
+    "weight": "roman"
+   },
+   {
+    "word": "mpl.",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The weight label for the Arabic word is unsure. The Joel reference is counted as one citation."
+ }
+}

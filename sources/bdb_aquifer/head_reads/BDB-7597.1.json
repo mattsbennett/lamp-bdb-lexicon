@@ -1,0 +1,72 @@
+{
+ "read": "BDB-7597.1",
+ "entry": "BDB-7597",
+ "page": 806,
+ "leaf": 829,
+ "image": "7818f92ea79893a66daaefc00b0e149b8c0c436756755a1aae0c65565c7857bd",
+ "prompt": "b334dfa19c0686932d1d000e71939799edb3830bef53a2c6324168233b5282a4",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword פּוֺל, beginning on printed page 806. The page image is attached and is also at ./pages/p806.jpg. The page has two columns. The entry's digitised text begins «† פּוֺל» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed פּוּךְ and before the entry headed פּוּל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7597.json and also print it as your final message:\n{\"key\": \"BDB-7597\", \"found\": true | false, \"page\": 806, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-7597",
+  "found": true,
+  "page": 806,
+  "column": "right",
+  "opening": "† **פּוֺל** **n.[m.]coll.** beans (NH=BH; Ar. فَولٌ; Eth. **ፉል፡** 𝔗 פּוֹלָא);—2 S 17^{28} Ez 4^{9}, 𝔊 *κύαμος*.",
+  "mark": "n.[m.]coll.",
+  "after": [
+   {
+    "word": "beans",
+    "weight": "medium"
+   },
+   {
+    "word": "NH",
+    "weight": "roman"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "BH",
+    "weight": "roman"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "فَولٌ",
+    "weight": "roman"
+   },
+   {
+    "word": "Eth.",
+    "weight": "roman"
+   },
+   {
+    "word": "ፉል፡",
+    "weight": "heavy"
+   },
+   {
+    "word": "𝔗",
+    "weight": "roman"
+   },
+   {
+    "word": "פּוֹלָא",
+    "weight": "hebrew"
+   },
+   {
+    "word": "2 S 17^{28}",
+    "weight": "roman"
+   },
+   {
+    "word": "Ez 4^{9}",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Each biblical citation is counted as one item. The verse numbers are superscript."
+ }
+}

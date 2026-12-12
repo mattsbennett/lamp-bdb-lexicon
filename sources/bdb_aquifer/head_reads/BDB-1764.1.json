@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1764.1",
+ "entry": "BDB-1764",
+ "page": 160,
+ "leaf": 183,
+ "image": "5ead3d8a799db45c7c978489b8b25e82701d5521636287895d1a915e0355cc16",
+ "prompt": "2e5d8cc0d6ec64a65919f073fe62d4ded28bccc2bc72f5519c261d14902cf7f5",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword גָּזַר, beginning on printed page 160. The page image is attached and is also at ./pages/p160.jpg. The page has two columns. The entry's digitised text begins «† גָּזַר» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed גֶּ֫זַע and before the entry headed גֶּ֫זֶר. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1764.json and also print it as your final message:\n{\"key\": \"BDB-1764\", \"found\": true | false, \"page\": 160, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1764",
+  "found": true,
+  "page": 160,
+  "column": "left",
+  "opening": "† גָּזַר **vb.** cut, divide (Ar. جَزَرَ, NH גָּזַר *cut, determine, circumcise;* Eth. **ገዘረ፡** Aram. גְּזַר, ܓܙܰܪ)—**Qal**",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "cut",
+    "weight": "medium"
+   },
+   {
+    "word": "divide",
+    "weight": "medium"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "جَزَرَ",
+    "weight": "unsure"
+   },
+   {
+    "word": "NH",
+    "weight": "roman"
+   },
+   {
+    "word": "גָּזַר",
+    "weight": "hebrew"
+   },
+   {
+    "word": "cut",
+    "weight": "italic"
+   },
+   {
+    "word": "determine",
+    "weight": "italic"
+   },
+   {
+    "word": "circumcise",
+    "weight": "italic"
+   },
+   {
+    "word": "Eth.",
+    "weight": "roman"
+   },
+   {
+    "word": "ገዘረ",
+    "weight": "heavy"
+   },
+   {
+    "word": "Aram.",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The opening is near the bottom of the left column. Both gloss words, cut and divide, are visibly lighter than vb. and heavier than the running roman. The Arabic letterforms vary in stroke thickness, so their weight is uncertain by comparison. Qal is the 15th word after the mark."
+ }
+}

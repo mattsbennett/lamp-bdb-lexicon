@@ -1,0 +1,72 @@
+{
+ "read": "BDB-10874.2",
+ "entry": "BDB-10874",
+ "page": 1087,
+ "leaf": 1110,
+ "image": "1b391b54fd5252442fa863545a77f851f78a28c28034a3d2a129f8d332930700",
+ "prompt": "4987709b2249dde0bc6a8f9ad704efe6fbb6a88c40b811df405cbe7b965aa943",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword דַּחֲוָה, beginning on printed page 1087. The page image is attached and is also at ./pages/p1087.jpg. The page has two columns. The entry's digitised text begins «‡† [דַּחֲוָה]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed דּוּשׁ and before the entry headed דְּחַל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-10874.json and also print it as your final message:\n{\"key\": \"BDB-10874\", \"found\": true | false, \"page\": 1087, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-10874",
+  "found": true,
+  "page": 1087,
+  "column": "right",
+  "opening": "‡† [**דַּחֲוָה**] **n.f.** dub.;—pl. abs. דַּחֲוָן Dn 6^{19}, Vrss conject.; AV RV *instr. of music* (so AE,",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "dub.;",
+    "weight": "roman"
+   },
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "דַּחֲוָן",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Dn 6^{19},",
+    "weight": "roman"
+   },
+   {
+    "word": "Vrss",
+    "weight": "roman"
+   },
+   {
+    "word": "conject.;",
+    "weight": "roman"
+   },
+   {
+    "word": "AV",
+    "weight": "roman"
+   },
+   {
+    "word": "RV",
+    "weight": "roman"
+   },
+   {
+    "word": "instr.",
+    "weight": "italic"
+   },
+   {
+    "word": "of",
+    "weight": "italic"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The entry falls between דּוּשׁ and דְּחַל. The type list counts the dash separately and groups Dn 6^{19} as one citation. Dn and 6 are roman, and 19 is superscript. The opening ends at the 15th word, AE."
+ }
+}

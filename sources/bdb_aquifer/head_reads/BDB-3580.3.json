@@ -1,0 +1,87 @@
+{
+ "read": "BDB-3580.3",
+ "entry": "BDB-3580",
+ "page": 367,
+ "leaf": 390,
+ "image": "a232f77db0b3ed037174472501f4d8db759d958f98af0b5330b3e46f25eef5b1",
+ "prompt": "5fbdb0fa85ee468f7e5febee9e3417ea354ced2a29a0db80d5adb420fef93d81",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מַחְתָּה, beginning on printed page 367. The page image is attached and is also at ./pages/p367.jpg. The page has two columns. The entry's digitised text begins «† מַחְתָּה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַ֫חַת and before the entry headed חִתָּה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3580.json and also print it as your final message:\n{\"key\": \"BDB-3580\", \"found\": true | false, \"page\": 367, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-3580",
+  "found": true,
+  "page": 367,
+  "column": "left",
+  "opening": "† מַחְתָּה **n.f.** fire-holder, censer, snuff-dish;—abs. [Hebrew] Lv 16^{12}. Nu 17^{11}; sf. [Hebrew] Lv 10^{1} + 4 t.; pl. abs.",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "fire-holder,",
+    "weight": "medium"
+   },
+   {
+    "word": "censer,",
+    "weight": "medium"
+   },
+   {
+    "word": "snuff-dish;",
+    "weight": "medium"
+   },
+   {
+    "word": "—abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Lv 16^{12}.",
+    "weight": "roman"
+   },
+   {
+    "word": "Nu 17^{11};",
+    "weight": "roman"
+   },
+   {
+    "word": "sf.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Lv 10^{1}",
+    "weight": "roman"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "4",
+    "weight": "roman"
+   },
+   {
+    "word": "t.;",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "fire-holder, censer, snuff-dish"
+  ],
+  "confidence": "high",
+  "notes": "Each Bible citation counts as one item, with its verse number marked as superscript. The printed line breaks after snuff-."
+ }
+}

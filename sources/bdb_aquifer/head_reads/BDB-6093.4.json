@@ -1,0 +1,84 @@
+{
+ "read": "BDB-6093.4",
+ "entry": "BDB-6093",
+ "page": 643,
+ "leaf": 666,
+ "image": "695fb4b3e78c4132ce3892eafab1791b87520a435ab13f62edaff888d1f6e644",
+ "prompt": "ced214ddfd40f9ee97772cd6d8355bd80bd87072637760f9fd0173ba92527e78",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword נָטָף, beginning on printed page 643. The page image is attached and is also at ./pages/p643.jpg. The page has two columns. The entry's digitised text begins «† II. נָטָף» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed נָטָף and before the entry headed נְטִיפָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-6093.json and also print it as your final message:\n{\"key\": \"BDB-6093\", \"found\": true | false, \"page\": 643, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v2.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-6093",
+  "found": true,
+  "page": 643,
+  "column": "left",
+  "opening": "† II. **נָטָף** **n.**[**m.**] an odorif. gum (gathered in *drops*), used in sacred incense Ex 30^{34} (P). Identif. dub.;",
+  "mark": "n.[m.]",
+  "after": [
+   {
+    "word": "an",
+    "weight": "roman"
+   },
+   {
+    "word": "odorif.",
+    "weight": "roman"
+   },
+   {
+    "word": "gum",
+    "weight": "roman"
+   },
+   {
+    "word": "(gathered",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "drops),",
+    "weight": "italic"
+   },
+   {
+    "word": "used",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "sacred",
+    "weight": "roman"
+   },
+   {
+    "word": "incense",
+    "weight": "roman"
+   },
+   {
+    "word": "Ex 30",
+    "weight": "roman"
+   },
+   {
+    "word": "34",
+    "weight": "superscript"
+   },
+   {
+    "word": "(P).",
+    "weight": "roman"
+   },
+   {
+    "word": "Identif.",
+    "weight": "roman"
+   },
+   {
+    "word": "dub.;",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Ex 30 is counted as one citation item and the raised 34 as a separate superscript run. The brackets around m. are light."
+ }
+}

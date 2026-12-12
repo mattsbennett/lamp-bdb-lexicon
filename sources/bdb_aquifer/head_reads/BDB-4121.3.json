@@ -1,0 +1,84 @@
+{
+ "read": "BDB-4121.3",
+ "entry": "BDB-4121",
+ "page": 429,
+ "leaf": 452,
+ "image": "a2b6b9250f3cc81b302e5e343280c97432d693247a051adda6de83dfc603f383",
+ "prompt": "38a195d19b6e42a8c33708354dae0ef16e1033b6e3f977abfa86f0cd736969e7",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword יָקָר, beginning on printed page 429. The page image is attached and is also at ./pages/p429.jpg. The page has two columns. The entry's digitised text begins «† יָקָר» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יָקַר and before the entry headed יְקָר. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4121.json and also print it as your final message:\n{\"key\": \"BDB-4121\", \"found\": true | false, \"page\": 429, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v2.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-4121",
+  "found": true,
+  "page": 429,
+  "column": "right",
+  "opening": "† יָקָר **adj.** precious, rare, splendid, weighty;—abs. יָקָר 1 S 3^{1} + 9 t.; cstr. יְקַר־ Pr 17^{27} Qr",
+  "mark": "adj.",
+  "after": [
+   {
+    "word": "precious,",
+    "weight": "medium"
+   },
+   {
+    "word": "rare,",
+    "weight": "medium"
+   },
+   {
+    "word": "splendid,",
+    "weight": "medium"
+   },
+   {
+    "word": "weighty;",
+    "weight": "medium"
+   },
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "יָקָר",
+    "weight": "hebrew"
+   },
+   {
+    "word": "1 S 3^{1}",
+    "weight": "roman"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "9",
+    "weight": "roman"
+   },
+   {
+    "word": "t.;",
+    "weight": "roman"
+   },
+   {
+    "word": "cstr.",
+    "weight": "roman"
+   },
+   {
+    "word": "יְקַר־",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Pr 17^{27}",
+    "weight": "roman"
+   },
+   {
+    "word": "Qr",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The four gloss words are visibly heavier than the running text and lighter than adj. Each citation counts as one item and retains its superscript verse number."
+ }
+}

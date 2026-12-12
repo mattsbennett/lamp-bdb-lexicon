@@ -1,0 +1,90 @@
+{
+ "read": "BDB-7096.2",
+ "entry": "BDB-7096",
+ "page": 751,
+ "leaf": 774,
+ "image": "760d5e900e028b7a81336cdfd0fd648b1ece13705baf339d5da6536d859ce79f",
+ "prompt": "04a89fe1ee2b854404698cf0208fa538927a6caa2ea9b24e42976f606b30a2f5",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מַ֫עַל, beginning on printed page 751. The page image is attached and is also at ./pages/p751.jpg. The page has two columns. The entry's digitised text begins «מַ֫עַל:140» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַעֲלֶה and before the entry headed מַעֲלָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7096.json and also print it as your final message:\n{\"key\": \"BDB-7096\", \"found\": true | false, \"page\": 751, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.1-terra medium",
+ "date": "2026-12-10",
+ "result": {
+  "key": "BDB-7096",
+  "found": true,
+  "page": 751,
+  "column": "right",
+  "opening": "מַ֫עַל^{140} **subst.**, **higher part**, only in **adv.** and **prep.** phrases, **above, upwards** (Ph. [Hebrew], v. sub [Hebrew]",
+  "mark": "subst.",
+  "after": [
+   {
+    "word": "higher",
+    "weight": "medium"
+   },
+   {
+    "word": "part,",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "adv.",
+    "weight": "heavy"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   },
+   {
+    "word": "prep.",
+    "weight": "heavy"
+   },
+   {
+    "word": "phrases,",
+    "weight": "roman"
+   },
+   {
+    "word": "above,",
+    "weight": "medium"
+   },
+   {
+    "word": "upwards",
+    "weight": "medium"
+   },
+   {
+    "word": "(Ph.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew],",
+    "weight": "hebrew"
+   },
+   {
+    "word": "v.",
+    "weight": "roman"
+   },
+   {
+    "word": "sub",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   }
+  ],
+  "bold": [
+   "higher part",
+   "adv.",
+   "prep.",
+   "above, upwards"
+  ],
+  "confidence": "high",
+  "notes": "The frequency number 140 is printed below the headword; superscript notation represents its small type."
+ }
+}

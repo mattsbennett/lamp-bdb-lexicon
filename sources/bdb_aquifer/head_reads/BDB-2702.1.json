@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2702.1",
+ "entry": "BDB-2702",
+ "page": 278,
+ "leaf": 301,
+ "image": "3915237958c5d93ea5b8dfd2f8f4a41065facf4b9832c306be35274d63fb57a4",
+ "prompt": "84d646eb0c40f542d63b60c3cac05ba3acf831f1ef295c918c64fa336720fd43",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword זָקָן, beginning on printed page 278. The page image is attached and is also at ./pages/p278.jpg. The page has two columns. The entry's digitised text begins «† זָקָן» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed זקן and before the entry headed זָקֵן. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2702.json and also print it as your final message:\n{\"key\": \"BDB-2702\", \"found\": true | false, \"page\": 278, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2702",
+  "found": true,
+  "page": 278,
+  "column": "left",
+  "opening": "† זָקָן **n.m.** ^{2 S 10, 5 +} and **f.** ^{Is 15, 2 +} chin, beard (As. *ziḳnu*, Asrb ^{Annals iv. 29}; Ar. ذَقَنٌ, Aram. דְּקַן, ܕܩܰܢ)",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "2 S 10, 5 +",
+    "weight": "superscript"
+   },
+   {
+    "word": "and",
+    "weight": "roman"
+   },
+   {
+    "word": "f.",
+    "weight": "heavy"
+   },
+   {
+    "word": "Is 15, 2 +",
+    "weight": "superscript"
+   },
+   {
+    "word": "chin",
+    "weight": "medium"
+   },
+   {
+    "word": "beard",
+    "weight": "medium"
+   },
+   {
+    "word": "As.",
+    "weight": "roman"
+   },
+   {
+    "word": "ziḳnu",
+    "weight": "italic"
+   },
+   {
+    "word": "Asrb",
+    "weight": "roman"
+   },
+   {
+    "word": "Annals iv. 29",
+    "weight": "superscript"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "ذَقَنٌ",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Each raised citation counts as one item, including any raised plus sign. The Arabic word is at running-text weight."
+ }
+}

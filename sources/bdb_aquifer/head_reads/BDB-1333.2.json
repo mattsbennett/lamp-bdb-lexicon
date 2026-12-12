@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1333.2",
+ "entry": "BDB-1333",
+ "page": 126,
+ "leaf": 149,
+ "image": "8baeed786d35a9aee086807d0b8e21185a0da61483940e674e7b3e713d7583c2",
+ "prompt": "03b76ef5d105242a16d048bcf858eb9d04485d60a4971aaf16bf2c104f187b32",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword בַּ֫עַד, beginning on printed page 126. The page image is attached and is also at ./pages/p126.jpg. The page has two columns. The entry's digitised text begins «בַּ֫עַד:105» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed בעד and before the entry headed בָּעָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1333.json and also print it as your final message:\n{\"key\": \"BDB-1333\", \"found\": true | false, \"page\": 126, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1333",
+  "found": true,
+  "page": 126,
+  "column": "left",
+  "opening": "**בַּ֫עַד**₁₀₅ **subst.** prop. separation, with a gen., *in separation from*, in usage a **prep.** away from, behind,",
+  "mark": "subst.",
+  "after": [
+   {
+    "word": "prop.",
+    "weight": "roman"
+   },
+   {
+    "word": "separation,",
+    "weight": "medium"
+   },
+   {
+    "word": "with",
+    "weight": "roman"
+   },
+   {
+    "word": "a",
+    "weight": "roman"
+   },
+   {
+    "word": "gen.,",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "italic"
+   },
+   {
+    "word": "separation",
+    "weight": "italic"
+   },
+   {
+    "word": "from,",
+    "weight": "italic"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "usage",
+    "weight": "roman"
+   },
+   {
+    "word": "a",
+    "weight": "roman"
+   },
+   {
+    "word": "prep.",
+    "weight": "heavy"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The printed 105 is set below the baseline. The words ‘away’, ‘from’, and ‘behind’ are medium weight."
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "read": "BDB-3945.2",
+ "entry": "BDB-3945",
+ "page": 410,
+ "leaf": 433,
+ "image": "dbb41a4984a740a12ae2995c4342af89f9505a799641be151cfe8770b22c70cf",
+ "prompt": "83a19c2a1e49301b29682259ea46e0c01cc898e1f82fcddd3c9ec5b10c8ca9b5",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword תּוֺלֵדוֺת, beginning on printed page 410. The page image is attached and is also at ./pages/p410.jpg. The page has two columns. The entry's digitised text begins «[תּוֺלֵדוֺת]:39» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מוֺלִיד and before the entry headed תּוֺלָד. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3945.json and also print it as your final message:\n{\"key\": \"BDB-3945\", \"found\": true | false, \"page\": 410, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-3945",
+  "found": true,
+  "page": 410,
+  "column": "left",
+  "opening": "[תּוֺלֵדוֺת]₃₉ **n.f.pl.** **generations,** esp. in genealogies=**account of a man and his descendants** ;—cstr. [Hebrew] Gn 2^{4}",
+  "mark": "n.f.pl.",
+  "after": [
+   {
+    "word": "generations,",
+    "weight": "medium"
+   },
+   {
+    "word": "esp.",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "genealogies",
+    "weight": "roman"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "account",
+    "weight": "medium"
+   },
+   {
+    "word": "of",
+    "weight": "medium"
+   },
+   {
+    "word": "a",
+    "weight": "medium"
+   },
+   {
+    "word": "man",
+    "weight": "medium"
+   },
+   {
+    "word": "and",
+    "weight": "medium"
+   },
+   {
+    "word": "his",
+    "weight": "medium"
+   },
+   {
+    "word": "descendants",
+    "weight": "medium"
+   },
+   {
+    "word": ";—cstr.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Gn 2^{4}",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "generations,",
+   "account of a man and his descendants"
+  ],
+  "confidence": "high",
+  "notes": "The frequency count 39 sits below the baseline. The print splits descendants as des- at the end of one line and cendants at the start of the next. The equals sign is counted separately, and Gn 2^{4} is counted as one citation with the verse number in superscript."
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "read": "BDB-3938.2",
+ "entry": "BDB-3938",
+ "page": 409,
+ "leaf": 432,
+ "image": "5d5b31dbf9effd9803db5487e0d377ba91fd658646bdd0d269901f5c169ed116",
+ "prompt": "f4985ef64ed413fa87a53da176809b2bd18070f93fc216997d88baa5fcac1554",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword יַלְדָּה, beginning on printed page 409. The page image is attached and is also at ./pages/p409.jpg. The page has two columns. The entry's digitised text begins «† יַלְדָּה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed יֶ֫לֶד and before the entry headed יַלְדוּת. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-3938.json and also print it as your final message:\n{\"key\": \"BDB-3938\", \"found\": true | false, \"page\": 409, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-3938",
+  "found": true,
+  "page": 409,
+  "column": "right",
+  "opening": "† יַלְדָּה **n.f.** **girl, damsel**;—abs. [Hebrew] Gn 34^{4} Jo 4^{3}; [Hebrew] Zc 8^{5};—*marriageable girl*: of Dinah, daughter of Jacob",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "girl,",
+    "weight": "medium"
+   },
+   {
+    "word": "damsel;",
+    "weight": "medium"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Gn 34^{4}",
+    "weight": "roman"
+   },
+   {
+    "word": "Jo 4^{3};",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Zc 8^{5};",
+    "weight": "roman"
+   },
+   {
+    "word": "marriageable",
+    "weight": "italic"
+   },
+   {
+    "word": "girl:",
+    "weight": "italic"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "Dinah,",
+    "weight": "roman"
+   },
+   {
+    "word": "daughter",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "Jacob",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "girl, damsel"
+  ],
+  "confidence": "high",
+  "notes": "Each book-and-verse citation counts as one item. The verse numbers are superscript."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "read": "BDB-8179.1",
+ "entry": "BDB-8179",
+ "page": 853,
+ "leaf": 876,
+ "image": "0e2c641401cca94aa546f60c6813452d6cc2ff013310ea6d0d5e83a943672fd6",
+ "prompt": "e628f56d155ccde10e0fb11d1ce398cb9c4c3d09ec6838f2dc277458858d8466",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword צֶ֫לֶם, beginning on printed page 853. The page image is attached and is also at ./pages/p853.jpg. The page has two columns. The entry's digitised text begins «† צֶ֫לֶם» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חלם and before the entry headed צַלְמוֺן. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8179.json and also print it as your final message:\n{\"key\": \"BDB-8179\", \"found\": true | false, \"page\": 853, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-8179",
+  "found": true,
+  "page": 853,
+  "column": "right",
+  "opening": "† צֶ֫לֶם **n.m.**^{Ez 16, 17} image (something *cut out*, cf. פֶּסֶל; Nö ‘Schnitzbild’);—צ׳ abs. ψ 39^{7}, cstr. Gn 1^{27} +",
+  "mark": "n.m.",
+  "after": [
+   {
+    "word": "Ez 16, 17",
+    "weight": "superscript"
+   },
+   {
+    "word": "image",
+    "weight": "medium"
+   },
+   {
+    "word": "something",
+    "weight": "roman"
+   },
+   {
+    "word": "cut",
+    "weight": "italic"
+   },
+   {
+    "word": "out",
+    "weight": "italic"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "פֶּסֶל",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Nö",
+    "weight": "roman"
+   },
+   {
+    "word": "Schnitzbild",
+    "weight": "roman"
+   },
+   {
+    "word": "צ׳",
+    "weight": "hebrew"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "ψ 39^{7}",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The word ‘image’ is visibly heavier than ‘something’ and lighter than ‘n.m.’ Each citation counts as one item. In the Psalm and Genesis citations, only the verse number is superscript. The final plus sign counts as the fifteenth item."
+ }
+}

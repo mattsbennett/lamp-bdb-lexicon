@@ -1,0 +1,72 @@
+{
+ "read": "BDB-5826.2",
+ "entry": "BDB-5826",
+ "page": 610,
+ "leaf": 633,
+ "image": "b3a1e9c873590a97fea0410846983b259d2e549d77e3d0ffa0f28f22951c5e84",
+ "prompt": "ce576b055a6942f5a6b8f1b2261af95e0df95202b1460afddbda314a5e1ca1f1",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword נִאֻף, beginning on printed page 610. The page image is attached and is also at ./pages/p610.jpg. The page has two columns. The entry's digitised text begins «† [נִאֻף]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed נאַף and before the entry headed נַאֲפוּף. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-5826.json and also print it as your final message:\n{\"key\": \"BDB-5826\", \"found\": true | false, \"page\": 610, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-5826",
+  "found": true,
+  "page": 610,
+  "column": "right",
+  "opening": "† [נִאֻף] **n.** [**m.**] adultery;—only pl. נִאֻפִים Ez 23^{43} (but 𝔊 𝔖 Co נִאֲפוּ, cf. Berthol); sf. [Hebrew]",
+  "mark": "n. [m.]",
+  "after": [
+   {
+    "word": "adultery",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "נִאֻפִים",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ez",
+    "weight": "roman"
+   },
+   {
+    "word": "23",
+    "weight": "roman"
+   },
+   {
+    "word": "43",
+    "weight": "superscript"
+   },
+   {
+    "word": "but",
+    "weight": "roman"
+   },
+   {
+    "word": "𝔊",
+    "weight": "roman"
+   },
+   {
+    "word": "𝔖",
+    "weight": "roman"
+   },
+   {
+    "word": "Co",
+    "weight": "roman"
+   },
+   {
+    "word": "נִאֲפוּ",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The gloss ‘adultery’ is heavier than ‘only’ and ‘pl.’ and lighter than ‘n.’ and ‘m.’. The opening counts the chapter and verse number as one unit. The weight list records the superscript verse number separately."
+ }
+}

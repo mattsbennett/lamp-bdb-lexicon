@@ -1,0 +1,87 @@
+{
+ "read": "BDB-11074.3",
+ "entry": "BDB-11074",
+ "page": 1097,
+ "leaf": 1120,
+ "image": "27c498e73d150aa1e831a6922516f10c0393da552c8823b6d97523d93025f7ec",
+ "prompt": "bf359245ec7142d231210c71839bd29c729635f00b8330ee0127b93bc2ad6230",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword כְּרַז, beginning on printed page 1097. The page image is attached and is also at ./pages/p1097.jpg. The page has two columns. The entry's digitised text begins «† [כְּרַז]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed כָּרוֺו and before the entry headed כָּרְסֵא. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-11074.json and also print it as your final message:\n{\"key\": \"BDB-11074\", \"found\": true | false, \"page\": 1097, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.1-terra medium",
+ "date": "2026-12-11",
+ "result": {
+  "key": "BDB-11074",
+  "found": true,
+  "page": 1097,
+  "column": "right",
+  "opening": "†[כְּרַז] **vb. denom. Haph.** **make proclamation** (poss. directly dependent on *κῆρυξ* (D^{§ 37, p. 146 (2nd ed. 183)} K^{l. c.} M^{67*}), but",
+  "mark": "vb. denom.",
+  "after": [
+   {
+    "word": "Haph.",
+    "weight": "heavy"
+   },
+   {
+    "word": "make",
+    "weight": "medium"
+   },
+   {
+    "word": "proclamation",
+    "weight": "medium"
+   },
+   {
+    "word": "(poss.",
+    "weight": "roman"
+   },
+   {
+    "word": "directly",
+    "weight": "roman"
+   },
+   {
+    "word": "dependent",
+    "weight": "roman"
+   },
+   {
+    "word": "on",
+    "weight": "roman"
+   },
+   {
+    "word": "κῆρυξ",
+    "weight": "italic"
+   },
+   {
+    "word": "(D",
+    "weight": "roman"
+   },
+   {
+    "word": "§ 37, p. 146 (2nd ed. 183)",
+    "weight": "superscript"
+   },
+   {
+    "word": "K",
+    "weight": "roman"
+   },
+   {
+    "word": "l. c.",
+    "weight": "superscript"
+   },
+   {
+    "word": "M",
+    "weight": "roman"
+   },
+   {
+    "word": "67*),",
+    "weight": "superscript"
+   },
+   {
+    "word": "but",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "make proclamation"
+  ],
+  "confidence": "high",
+  "notes": "Proclamation is hyphenated across a line in the print. The parenthesis and comma after the superscript 67* are on the baseline."
+ }
+}

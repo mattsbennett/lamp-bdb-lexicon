@@ -1,0 +1,85 @@
+{
+ "read": "BDB-4135.2",
+ "entry": "BDB-4135",
+ "page": 432,
+ "leaf": 455,
+ "image": "c9dfb365f1029e9afdb363f662355ebb19a08b56db653ca07ca7d2c8885db95d",
+ "prompt": "7a90a249ae517b1d841dfb63e80d07cf6bf19a4743524c5bb5328f8b7cddd551",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מוֺרָה, beginning on printed page 432. The page image is attached and is also at ./pages/p432.jpg. The page has two columns. The entry's digitised text begins «† מוֺרָה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מוֺרָא and before the entry headed תִּֽירְיָא. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-4135.json and also print it as your final message:\n{\"key\": \"BDB-4135\", \"found\": true | false, \"page\": 432, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-4135",
+  "found": true,
+  "page": 432,
+  "column": "left",
+  "opening": "† **מוֺרָה** **n.**[**m.**] שִׁיתָה מוֺרָה לָהֶם ψ 9^{21}, prob. *appoint* (Hos 6^{11}) *terror* (i.e. some awe-inspiring exhibition of power) *for*",
+  "mark": "n.[m.]",
+  "after": [
+   {
+    "word": "שִׁיתָה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "מוֺרָה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "לָהֶם",
+    "weight": "hebrew"
+   },
+   {
+    "word": "ψ 9^{21},",
+    "weight": "roman"
+   },
+   {
+    "word": "prob.",
+    "weight": "roman"
+   },
+   {
+    "word": "appoint",
+    "weight": "italic"
+   },
+   {
+    "word": "(Hos 6^{11})",
+    "weight": "roman"
+   },
+   {
+    "word": "terror",
+    "weight": "italic"
+   },
+   {
+    "word": "(i.e.",
+    "weight": "roman"
+   },
+   {
+    "word": "some",
+    "weight": "roman"
+   },
+   {
+    "word": "awe-inspiring",
+    "weight": "roman"
+   },
+   {
+    "word": "exhibition",
+    "weight": "roman"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "power)",
+    "weight": "roman"
+   },
+   {
+    "word": "for",
+    "weight": "italic"
+   }
+  ],
+  "bold": [],
+  "confidence": "high",
+  "notes": "Each citation counts as one item. The verse numbers are superscript."
+ }
+}

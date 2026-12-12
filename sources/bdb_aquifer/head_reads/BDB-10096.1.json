@@ -1,0 +1,72 @@
+{
+ "read": "BDB-10096.1",
+ "entry": "BDB-10096",
+ "page": 1033,
+ "leaf": 1056,
+ "image": "e3ad42aa01cb7458f179f6e68140302658cecb96bcb6ac3ecf5b7573dc978249",
+ "prompt": "7b3f28606ff059a9ccf31a0fb8b4eddc8b6fbb83082e9a792012ea20199dcf87",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword שְׁמֹנִים, beginning on printed page 1033. The page image is attached and is also at ./pages/p1033.jpg. The page has two columns. The entry's digitised text begins «שְׁמֹנִים:38» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed שְׁמִינִי and before the entry headed שְׁמַנִּים. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-10096.json and also print it as your final message:\n{\"key\": \"BDB-10096\", \"found\": true | false, \"page\": 1033, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-10096",
+  "found": true,
+  "page": 1033,
+  "column": "left",
+  "opening": "שְׁמֹנִים₃₈ **n.pl.indecl.** an eighty;—without other num.: sq. sg. שָׁנָה ψ 90^{10} + 4 t., אִישׁ 2 K 10^{24}",
+  "mark": "n.pl.indecl.",
+  "after": [
+   {
+    "word": "an",
+    "weight": "medium"
+   },
+   {
+    "word": "eighty;",
+    "weight": "medium"
+   },
+   {
+    "word": "—",
+    "weight": "roman"
+   },
+   {
+    "word": "without",
+    "weight": "roman"
+   },
+   {
+    "word": "other",
+    "weight": "roman"
+   },
+   {
+    "word": "num.:",
+    "weight": "roman"
+   },
+   {
+    "word": "sq.",
+    "weight": "roman"
+   },
+   {
+    "word": "sg.",
+    "weight": "roman"
+   },
+   {
+    "word": "שָׁנָה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "ψ 90^{10}",
+    "weight": "roman"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "4",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The frequency number 38 is printed below the baseline. The count treats each citation as one unit and counts the dash and plus sign separately. The verse numbers are superscript within the roman citations."
+ }
+}

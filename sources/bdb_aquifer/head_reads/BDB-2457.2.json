@@ -1,0 +1,72 @@
+{
+ "read": "BDB-2457.2",
+ "entry": "BDB-2457",
+ "page": 246,
+ "leaf": 269,
+ "image": "a61ed4ae42ec0a23033583486795e9ec1faedae40d78f3b4acd224d6bff7df24",
+ "prompt": "13284554e4d5097307b9064c71277e2b8bb89497f366ca304b8bf3171731177b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword הֲפַכְפַּךְ, beginning on printed page 246. The page image is attached and is also at ./pages/p246.jpg. The page has two columns. The entry's digitised text begins «† הֲפַכְפַּךְ» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed הֲפֵכָה and before the entry headed מַהְפֵּכָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2457.json and also print it as your final message:\n{\"key\": \"BDB-2457\", \"found\": true | false, \"page\": 246, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-2457",
+  "found": true,
+  "page": 246,
+  "column": "left",
+  "opening": "† הֲפַכְפַּךְ **adj.** crooked, הֲפַכְפַּךְ דֶּרֶךְ אִישׁ וָזָ֑ר Pr 21^{8} *crooked is the way of a guilty man.*",
+  "mark": "adj.",
+  "after": [
+   {
+    "word": "crooked",
+    "weight": "medium"
+   },
+   {
+    "word": "הֲפַכְפַּךְ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "דֶּרֶךְ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "אִישׁ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "וָזָ֑ר",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Pr",
+    "weight": "roman"
+   },
+   {
+    "word": "21",
+    "weight": "roman"
+   },
+   {
+    "word": "8",
+    "weight": "superscript"
+   },
+   {
+    "word": "crooked",
+    "weight": "italic"
+   },
+   {
+    "word": "is",
+    "weight": "italic"
+   },
+   {
+    "word": "the",
+    "weight": "italic"
+   },
+   {
+    "word": "way",
+    "weight": "italic"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The gloss ‘crooked’ is visibly heavier than nearby running text and lighter than ‘adj.’ The superscript verse number is a separate item in the weight list. The English translation is italic throughout."
+ }
+}

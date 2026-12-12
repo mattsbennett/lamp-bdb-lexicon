@@ -1,0 +1,119 @@
+{
+ "read": "BDB-5772.3",
+ "entry": "BDB-5772",
+ "page": 606,
+ "leaf": 629,
+ "image": "30212d7edd16c7f92b97e349fdc311de772dfba04056fd654511f90e9c0a9f33",
+ "prompt": "8bedb45d58c8fb055c0c6d206452249bb5bde555bab17fedbca56121deaca19b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מִשְׁעִי, beginning on printed page 606. The page image is attached and is also at ./pages/p606.jpg. The page has two columns. The entry's digitised text begins «† מִשְׁעִי» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed משׁע and before the entry headed מִשְׁעוֺל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. If a note in parentheses follows the mark (an etymology or comparison, such as \"(cf. Ar. …)\"), transcribe all of it and go on through the 15th word after its closing parenthesis: the words after the note are the ones that matter most. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the last you transcribed (the same words as in your transcription, the note's included), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-5772.json and also print it as your final message:\n{\"key\": \"BDB-5772\", \"found\": true | false, \"page\": 606, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v4.md",
+ "reader": "codex gpt-6.1-terra medium",
+ "date": "2026-12-11",
+ "result": {
+  "key": "BDB-5772",
+  "found": true,
+  "page": 606,
+  "column": "left",
+  "opening": "† מִשְׁעִי **n.f.** (? = [Hebrew] cf. Thes Sm) **cleans-ing**, only [Hebrew] [Hebrew] [Hebrew] Ez 16^{4} *thou wast not washed for cleansing* (cf. 𝔗 Thes",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "(?",
+    "weight": "roman"
+   },
+   {
+    "word": "=",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Thes",
+    "weight": "roman"
+   },
+   {
+    "word": "Sm)",
+    "weight": "roman"
+   },
+   {
+    "word": "cleans-ing,",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ez",
+    "weight": "roman"
+   },
+   {
+    "word": "16",
+    "weight": "roman"
+   },
+   {
+    "word": "4",
+    "weight": "superscript"
+   },
+   {
+    "word": "thou",
+    "weight": "italic"
+   },
+   {
+    "word": "wast",
+    "weight": "italic"
+   },
+   {
+    "word": "not",
+    "weight": "italic"
+   },
+   {
+    "word": "washed",
+    "weight": "italic"
+   },
+   {
+    "word": "for",
+    "weight": "italic"
+   },
+   {
+    "word": "cleansing",
+    "weight": "italic"
+   },
+   {
+    "word": "(cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "𝔗",
+    "weight": "roman"
+   },
+   {
+    "word": "Thes",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "cleans-ing,"
+  ],
+  "confidence": "medium",
+  "notes": "The hyphen in cleans-ing marks the printed line break. The fifteen words after the first parenthesis count the three Hebrew words and the two parts of the citation separately; the blackletter sign is listed but not counted as a word."
+ }
+}

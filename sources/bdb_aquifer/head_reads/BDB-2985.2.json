@@ -1,0 +1,88 @@
+{
+ "read": "BDB-2985.2",
+ "entry": "BDB-2985",
+ "page": 308,
+ "leaf": 331,
+ "image": "98f3b07103159b728c273ae4ead8daf1b2c6dc1fa58c41003a63ae4404f36768",
+ "prompt": "c07a2d65b73e2cdbf412adac242043cbcfd4d7b18ed9db79ccaada0cc32d5676",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword חַטָּא, beginning on printed page 308. The page image is attached and is also at ./pages/p308.jpg. The page has two columns. The entry's digitised text begins «† [חַטָּא]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חֵטְא and before the entry headed חַטָּאָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-2985.json and also print it as your final message:\n{\"key\": \"BDB-2985\", \"found\": true | false, \"page\": 308, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-09",
+ "result": {
+  "key": "BDB-2985",
+  "found": true,
+  "page": 308,
+  "column": "left",
+  "opening": "† [חַטָּא] **adj.** and **n.m.** **1.** **sinful,** **2.** **sinners**—as adj.f. חַטָּאָה Am 9^{8}, elsewhere only pl. חַטָּאִים Nu 32^{14} + 15",
+  "mark": "adj. and n.m.",
+  "after": [
+   {
+    "word": "1.",
+    "weight": "heavy"
+   },
+   {
+    "word": "sinful,",
+    "weight": "medium"
+   },
+   {
+    "word": "2.",
+    "weight": "heavy"
+   },
+   {
+    "word": "sinners",
+    "weight": "medium"
+   },
+   {
+    "word": "as",
+    "weight": "roman"
+   },
+   {
+    "word": "adj.f.",
+    "weight": "roman"
+   },
+   {
+    "word": "חַטָּאָה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Am 9^{8},",
+    "weight": "roman"
+   },
+   {
+    "word": "elsewhere",
+    "weight": "roman"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "חַטָּאִים",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Nu 32^{14}",
+    "weight": "roman"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "15",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "sinful,",
+   "sinners"
+  ],
+  "confidence": "high",
+  "notes": "The conjunction ‘and’ in the mark is roman. The glosses are lighter than ‘adj.’ and ‘n.m.’ and darker than the running text. Each citation counts as one item, with its verse number shown as superscript. The line-break hyphen in ‘sinners’ is omitted, and the following em dash is retained as punctuation."
+ }
+}

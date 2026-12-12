@@ -1,0 +1,240 @@
+{
+ "read": "BDB-6925.4",
+ "entry": "BDB-6925",
+ "page": 735,
+ "leaf": 758,
+ "image": "c5b92df3a430a36d02345394b5ffbb6e9be4daa0a2e998a6f90d41dd3cfa7bf4",
+ "prompt": "b5e0a61816cbacf7777f045b61c851cbf847396ac512b29a7c402c52d3c587db",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword עֵירֹם, beginning on printed page 735. The page image is attached and is also at ./pages/p735.jpg. The page has two columns. The entry's digitised text begins «† עֵירֹם, עֵרֹם» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מָעוֺר and before the entry headed עָרוֺם. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. If a note in parentheses follows the mark (an etymology or comparison, such as \"(cf. Ar. …)\"), transcribe all of it and go on through the 15th word after its closing parenthesis: the words after the note are the ones that matter most. If the words after the mark are numbered (\"1. …\"), go on through every next number of that series (2., 3., …), with each one's words and citations, and through the 15th word after the last of them. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the last you transcribed (the same words as in your transcription, the note's included), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-6925.json and also print it as your final message:\n{\"key\": \"BDB-6925\", \"found\": true | false, \"page\": 735, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v5.md",
+ "reader": "codex gpt-6.2-sol medium",
+ "date": "2026-12-11",
+ "result": {
+  "key": "BDB-6925",
+  "found": true,
+  "page": 735,
+  "column": "right",
+  "opening": "† עֵירֹם, עֵרֹם **adj.** and **n.**[**m.**] **1.** **naked**; **2.** **nakedness** (√עור Ew^{423, 426} Ges^{§ 85 t} Sta^{§§ 295, 327 a}; > √ערם (not Heb. in this sense) Ba^{NB § 27 g} Kö^{ii. 84, 120});—abs. [Hebrew] Gn 3^{10.11} + 4 t., [Hebrew] Ez 16^{7} + 2 t. Ez; pl. [Hebrew] Gn 3^{7};—**1. adj.** *naked*",
+  "mark": "adj. and n.[m.]",
+  "after": [
+   {
+    "word": "1.",
+    "weight": "heavy"
+   },
+   {
+    "word": "naked",
+    "weight": "medium"
+   },
+   {
+    "word": ";",
+    "weight": "roman"
+   },
+   {
+    "word": "2.",
+    "weight": "heavy"
+   },
+   {
+    "word": "nakedness",
+    "weight": "medium"
+   },
+   {
+    "word": "(",
+    "weight": "roman"
+   },
+   {
+    "word": "√",
+    "weight": "roman"
+   },
+   {
+    "word": "עור",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ew",
+    "weight": "roman"
+   },
+   {
+    "word": "^{423, 426}",
+    "weight": "superscript"
+   },
+   {
+    "word": "Ges",
+    "weight": "roman"
+   },
+   {
+    "word": "^{§ 85 t}",
+    "weight": "superscript"
+   },
+   {
+    "word": "Sta",
+    "weight": "roman"
+   },
+   {
+    "word": "^{§§ 295, 327 a}",
+    "weight": "superscript"
+   },
+   {
+    "word": ";",
+    "weight": "roman"
+   },
+   {
+    "word": ">",
+    "weight": "roman"
+   },
+   {
+    "word": "√",
+    "weight": "roman"
+   },
+   {
+    "word": "ערם",
+    "weight": "hebrew"
+   },
+   {
+    "word": "(",
+    "weight": "roman"
+   },
+   {
+    "word": "not",
+    "weight": "roman"
+   },
+   {
+    "word": "Heb.",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "this",
+    "weight": "roman"
+   },
+   {
+    "word": "sense",
+    "weight": "roman"
+   },
+   {
+    "word": ")",
+    "weight": "roman"
+   },
+   {
+    "word": "Ba",
+    "weight": "roman"
+   },
+   {
+    "word": "^{NB § 27 g}",
+    "weight": "superscript"
+   },
+   {
+    "word": "Kö",
+    "weight": "roman"
+   },
+   {
+    "word": "^{ii. 84, 120}",
+    "weight": "superscript"
+   },
+   {
+    "word": ")",
+    "weight": "roman"
+   },
+   {
+    "word": ";—",
+    "weight": "roman"
+   },
+   {
+    "word": "abs.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Gn 3",
+    "weight": "roman"
+   },
+   {
+    "word": "^{10.11}",
+    "weight": "superscript"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "4",
+    "weight": "roman"
+   },
+   {
+    "word": "t.,",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ez 16",
+    "weight": "roman"
+   },
+   {
+    "word": "^{7}",
+    "weight": "superscript"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "2",
+    "weight": "roman"
+   },
+   {
+    "word": "t.",
+    "weight": "roman"
+   },
+   {
+    "word": "Ez;",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Hebrew]",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Gn 3",
+    "weight": "roman"
+   },
+   {
+    "word": "^{7}",
+    "weight": "superscript"
+   },
+   {
+    "word": ";—",
+    "weight": "roman"
+   },
+   {
+    "word": "1.",
+    "weight": "heavy"
+   },
+   {
+    "word": "adj.",
+    "weight": "heavy"
+   },
+   {
+    "word": "naked",
+    "weight": "italic"
+   }
+  ],
+  "bold": [
+   "naked",
+   "nakedness"
+  ],
+  "confidence": "high",
+  "notes": "The two glosses are lighter than the bold letters in the part-of-speech mark. After the parenthetical note, I counted each verse citation as one word and excluded standalone signs and the subdivision number."
+ }
+}

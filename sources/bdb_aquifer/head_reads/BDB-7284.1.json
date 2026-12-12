@@ -1,0 +1,87 @@
+{
+ "read": "BDB-7284.1",
+ "entry": "BDB-7284",
+ "page": 779,
+ "leaf": 802,
+ "image": "43011e7e14698f01703b94f3a445c2d1af2fc6394eec2bff7a1d3e9256eefdf7",
+ "prompt": "d86d74e13f23565e45cb83927c6892a536772662e4ffc88e4ae4ef3b8acc097e",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword עָפַל, beginning on printed page 779. The page image is attached and is also at ./pages/p779.jpg. The page has two columns. The entry's digitised text begins «†II. [עָפַל]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed עֹ֫פֶל and before the entry headed עָפְנִי. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7284.json and also print it as your final message:\n{\"key\": \"BDB-7284\", \"found\": true | false, \"page\": 779, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "claude claude-sonnet-5-5 medium",
+ "date": "2026-12-10",
+ "result": {
+  "key": "BDB-7284",
+  "found": true,
+  "page": 779,
+  "column": "right",
+  "opening": "†II. [עָפַל] **vb.** perhaps **be heedless** (Ar. [Arabic] *be heedless, neglectful, inadvertent*);—**Hiph.** *shew heedlessness, Impf.* 3 mpl.",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "perhaps",
+    "weight": "roman"
+   },
+   {
+    "word": "be",
+    "weight": "medium"
+   },
+   {
+    "word": "heedless",
+    "weight": "medium"
+   },
+   {
+    "word": "(Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "[Arabic]",
+    "weight": "unsure"
+   },
+   {
+    "word": "be",
+    "weight": "italic"
+   },
+   {
+    "word": "heedless,",
+    "weight": "italic"
+   },
+   {
+    "word": "neglectful,",
+    "weight": "italic"
+   },
+   {
+    "word": "inadvertent);—",
+    "weight": "italic"
+   },
+   {
+    "word": "Hiph.",
+    "weight": "heavy"
+   },
+   {
+    "word": "shew",
+    "weight": "italic"
+   },
+   {
+    "word": "heedlessness,",
+    "weight": "italic"
+   },
+   {
+    "word": "Impf.",
+    "weight": "italic"
+   },
+   {
+    "word": "3",
+    "weight": "roman"
+   },
+   {
+    "word": "mpl.",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "be heedless"
+  ],
+  "confidence": "high",
+  "notes": "The Arabic word is counted as one of the 15 items; it is non-Latin script, so its weight is given as unsure."
+ }
+}

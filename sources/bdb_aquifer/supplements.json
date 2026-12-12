@@ -1,0 +1,6629 @@
+{
+ "description": "Printed text the CC0 digitisation leaves out, found against the 1906 print (archive.org hebrewenglishlex00browuoft) and to be filled from it: never from another digital text. Candidates came from a comparison that only located places to look; each was checked against the scans. gaps: one record per omission, anchored where it belongs (before + after occur once in the entry's corrected text; an empty after is the entry's end), with the printed words it starts and ends with, its page, column and lines, and the read that found it. A gap is open until its record carries the transcribed text and its reads; an entry with an open gap stays flat. checked: candidates the print showed complete.",
+ "gaps": [
+  {
+   "id": "BDB-2315/1",
+   "entry": "BDB-2315",
+   "before": "assert his being Drl.c.17)).",
+   "after": " Note.—BonkZ",
+   "printStarts": "I. יהוה is not used by E in Gn,",
+   "printEnds": "etc., v. הַר, צָבָא, etc.",
+   "page": 218,
+   "column": "left",
+   "lines": 121,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>I.</b> יהוה is not used by E in Gn, but is",
+    "given Ex 3<sup>12-15</sup> as the name of the God who",
+    "revealed Himself to Moses at Horeb, and is",
+    "explained thus: אֶהְיֶה עִמָּ֑ךְ <i>I shall be with thee</i>",
+    "(v<sup>12</sup>), which is then implied in אֶהְיֶה אֲשֶׁר אֶהְיֶה",
+    "<i>I shall be the one who will be</i> it v<sup>14a</sup> (i.e. with",
+    "thee v<sup>12</sup>) and then compressed into אֶהְיֶה v<sup>14b</sup>",
+    "(i.e. with thee v<sup>12</sup>), which then is given in the",
+    "nominal form יהוה <i>He who will be</i> it v<sup>15</sup> (i.e.",
+    "with thee v<sup>12</sup>). Cf. Ew<sup>BTh ii. 337, 338</sup> RS<sup>l. c., Proph.</sup>",
+    "<sup>385 ff.</sup> Other interpretations are: <i>I am he who</i>",
+    "<i>I am</i>, i.e. it is no concern of yours (Le Clerc",
+    "Lag<sup>Psalt. Hieron. 156</sup>); <i>I am</i>, (this is my name), <i>in</i>¬",
+    "<i>asmuch as I am</i> (אֲשֶׁר=כִּי; AE JDMich We",
+    "<sup>JD Th xxi, 540=Comp. Hex. 72</sup>); Di al. <i>I am who I am</i>, he",
+    "who is essentially unnameable, inexplicable.—",
+    "E uses יהוה sparingly by the side of אלהים",
+    "and האלהים in his subsequent narrative.",
+    "The Ephraimitic writers in Ju S K use it in",
+    "similar proportions. P abstains from the",
+    "use of יהוה until he gives an account of",
+    "its revelation to Moses Ex 6<sup>3</sup>; but subse¬",
+    "quently uses it freely. He gives no expla¬",
+    "nation of its meaning. He represents that",
+    "אֵל שַׁדַּי was the God of the patriarchs. J",
+    "uses יהוה from the beginning of his narra¬",
+    "tive, possibly explaining it, Gn 21<sup>33</sup> by אל",
+    "עולם, the evergreen tamarisk being a symbol",
+    "of the ever-living God; cf. De Gn 21<sup>33</sup>. Else¬",
+    "where יהוה is the common divine name in pre-",
+    "exilic writers, but in post-exilic writers grad¬",
+    "ually falls into disuse, and is supplanted by",
+    "אלהים and אדני. In Job it is used 31 t. in",
+    "prose parts, and 12<sup>9</sup> (a proverb); not else¬",
+    "where in the poem. Chr apart from his",
+    "sources prefers אלהים and האלהים. Dn uses",
+    "יהוה only in chap. 9 (7 t.); Ec not at all. In",
+    "the Elohistic group of ψ 42–83 it is used 39 t.",
+    "(see אלהים). It occurs as the name of Israel’s",
+    "God MI<sup>18</sup>. It is doubtful whether it was used",
+    "by other branches of the Shemitic family, cf.",
+    "COT Gn 2<sup>4b</sup> Dl<sup>Pa 158 ff.</sup> Dr<sup>Stud. Bib. i. 7 ff.</sup>",
+    "¶<b>II. 1.</b> יהוה is used with אלהים and suf¬",
+    "fixes, especially in D; <b>a.</b> with אֱלֹהֶיךָ in the",
+    "Ten Words Ex 20<sup>2-12</sup> (5 t.) = Dt 5<sup>6-16</sup>; in the",
+    "law of worship of JE, Ex 23<sup>19</sup> 34<sup>24.26</sup>; in D 234 t.;",
+    "Jos 1<sup>9.17</sup> 9<sup>9.24</sup> (D<sup>2</sup>); elsewhere Gn 27<sup>20</sup> Ex 15<sup>26</sup>",
+    "(JE), Ju 6<sup>26</sup>; S & K 20 t. 1 Ch 11<sup>2</sup> 22<sup>11.12</sup>",
+    "2 Ch 9<sup>8.8</sup> 16<sup>7</sup> Is 7<sup>11</sup> 37<sup>4.4</sup> 41<sup>13</sup> 43<sup>3</sup> 51<sup>15</sup> 55<sup>5</sup> Je 40<sup>2</sup>",
+    "+ (3 t.) Ho 12<sup>10</sup> 13<sup>4</sup> 14<sup>2</sup> Am 9<sup>15</sup> ψ 81<sup>11</sup>. <b>b.</b>",
+    "with אֱלֹהֵיכֶם in D 46 t.; D<sup>2</sup> 28 t.; H 15 t.;",
+    "P 15 t.; elsewhere Ex 23<sup>25</sup> (E); 8<sup>24</sup> 10<sup>8.16.17</sup>",
+    "(JE); Ju 6<sup>10</sup> 1 S 12<sup>12.14</sup> 2 K 17<sup>39</sup> 23<sup>21</sup> 1 Ch 22<sup>18</sup>",
+    "+ (10 t. Chr) ψ 76<sup>12</sup> Je 13<sup>16</sup> + (5 t.) Ez 20<sup>5.7.19.20</sup>",
+    "Jo 2<sup>13</sup> + (6 t.) Zc 6<sup>15</sup>. <b>c.</b> with אֱלֹהֵינוּ in D 23 t.;",
+    "in D<sup>2</sup> 5 t.; Ex 8<sup>6</sup> (JE) Ex 3<sup>18</sup> 5<sup>3</sup> 8<sup>22.23</sup> 10<sup>25.26</sup> (E)",
+    "Ju 11<sup>24</sup> 1 S 7<sup>8</sup> 1 K 8<sup>57.59.61.65</sup> 2 K 18<sup>22</sup> 19<sup>19</sup> = Is",
+    "36<sup>7</sup> 37<sup>20</sup>, 1 Ch 13<sup>2</sup> + (15 t. Chr) Mi 4<sup>5</sup> 7<sup>17</sup> Is 26<sup>13</sup>",
+    "Je 3<sup>22</sup> + (17 t.) ψ 20<sup>8</sup> 90<sup>17</sup> (?; Baer אֲדֹנָי) 94<sup>23</sup>",
+    "99<sup>5.8.9.9</sup> 105<sup>7</sup> 106<sup>47</sup> 113<sup>5</sup> 122<sup>9</sup> 123<sup>2</sup> Dn 9<sup>10.13.14</sup>.",
+    "<b>d.</b> c. אֱלֹהֵיהֶם Ex 10<sup>7</sup> (J) Ex 29<sup>46.46</sup> Lv 26<sup>44</sup> (P) Ju 3<sup>7</sup>",
+    "8<sup>34</sup> 1 S 12<sup>9</sup> 1 K 9<sup>9</sup> 2 K 17<sup>7.9.14.16.19</sup> 18<sup>12</sup> 2 Ch 31<sup>6</sup>",
+    "33<sup>17</sup> 34<sup>33</sup> Ne 9<sup>3.3.4</sup> Je 3<sup>21</sup> 22<sup>9</sup> 30<sup>9</sup> 43<sup>1.1</sup> 50<sup>4</sup> Ez 28<sup>26</sup>",
+    "34<sup>30</sup> 39<sup>22.28</sup> Ho 1<sup>7</sup> 3<sup>5</sup> 7<sup>10</sup> Zp 2<sup>7</sup> Hag 1<sup>12.12</sup> Zc 9<sup>16</sup> 10<sup>6</sup>.",
+    "<b>e.</b> with אֱלֹהָיו Nu 23<sup>21</sup> (E) Ex 32<sup>11</sup> (J) Lv 4<sup>22</sup>",
+    "(P) Dt 17<sup>19</sup> 18<sup>7</sup> 1 S 30<sup>6</sup> 1 K 5<sup>17</sup> 11<sup>4</sup> 15<sup>3.4</sup> 2 K 5<sup>11</sup>",
+    "16<sup>2</sup> 2 Ch 1<sup>1</sup> + 13 t. Chr; Mi 5<sup>3</sup> Je 7<sup>28</sup> ψ 33<sup>12</sup> 144<sup>15</sup>",
+    "146<sup>5</sup> Jon 2<sup>2</sup>. <b>f.</b> with אֱלֹהַי Nu 22<sup>18</sup> (JE)",
+    "Dt 4<sup>5</sup> 18<sup>16</sup> 26<sup>14</sup> Jos 14<sup>8.9</sup> 2 S 24<sup>24</sup> 1 K 3<sup>7</sup> 5<sup>18.19</sup>",
+    "8<sup>28</sup> 17<sup>20.21</sup> 1 Ch 21<sup>17</sup> 22<sup>7</sup> 2 Ch 2<sup>3</sup> 6<sup>19</sup> Ezr 7<sup>28</sup> 9<sup>5</sup>",
+    "ψ 7<sup>2.4</sup> 13<sup>4</sup> 18<sup>29</sup> 30<sup>3.13</sup> 35<sup>24</sup> 40<sup>6</sup> 104<sup>1</sup> 109<sup>26</sup> Is 25<sup>1</sup>",
+    "Je 31<sup>18</sup> Dn 9<sup>4.20</sup> Jon 2<sup>7</sup> Hab 1<sup>12</sup> Zc 11<sup>4</sup> 13<sup>9</sup> 14<sup>5</sup>.",
+    "<b>g.</b> with אֱלֹהַיִךְ Is 60<sup>9</sup> Je 2<sup>17.19</sup> 3<sup>13</sup> Mi 7<sup>10</sup> Zp 3<sup>17</sup>.",
+    "<b>h.</b> with אלהים, probably always due to later",
+    "editors, or to a Qr which has crept into the text",
+    "Gn 2<sup>4b</sup>—3<sup>23</sup> (J, 20 t. either אלהים inserted by",
+    "R<sup>P</sup> as Di De; or יהוה inserted by J in an older",
+    "source); Ex 9<sup>30</sup> (J, but not in 𝔊 Sam.; Sam.",
+    "אדני יהוה; possibly MT from earlier Qr, & Sam.",
+    "from later Qr); 2 S 7<sup>22.25</sup> (𝔊 אדני יהוה and 1 Ch",
+    "17<sup>20-23</sup> only יהוה); 1 Ch 17<sup>16.17</sup> (but 2 S 7<sup>18.19</sup>",
+    "אדני יהוה) 1 Ch 28<sup>20</sup> 29<sup>1</sup> 2 Ch 1<sup>9</sup> 6<sup>41.41.42</sup> 26<sup>18</sup>",
+    "(but in the original ψ 132<sup>8</sup> stood יהוה (so ℌ),",
+    "or else no divine name); ψ 72<sup>18</sup> (the late",
+    "doxology) 84<sup>12</sup> (but it makes the line too long);",
+    "Jon 4<sup>6</sup>. For the combinations with other",
+    "divine names see those names. <b>2.</b> the",
+    "phrase †אֲנִי יהוה is noteworthy:—<b>a.</b> after אמר",
+    "either alone Ex 6<sup>2.29</sup> (P) or before relative and",
+    "other clauses: Gn 28<sup>13</sup> (J) 15<sup>7</sup> (R) Ex 6<sup>6</sup> (P)",
+    "with אלהיכם Ju 6<sup>10</sup> Ez 20<sup>5</sup>. <b>b.</b> after ידע כי (α)",
+    "Ex 7<sup>17</sup> 8<sup>18</sup> 10<sup>2</sup> (J); Ex 7<sup>5</sup> 14<sup>4.18</sup> (P); 1 K 20<sup>13.28</sup>",
+    "Je 24<sup>7</sup> Ez 6<sup>7</sup> + 48 t. Ez; (β) with אלהיכם Ex 6<sup>7</sup>",
+    "16<sup>12</sup> Dt 29<sup>5</sup> (P) Ez 20<sup>20</sup> Jo 4<sup>17</sup>; (γ) with אלהיהם",
+    "Ex 29<sup>46</sup> (P) Ez 28<sup>26</sup> 34<sup>30</sup> 39<sup>22.28</sup>; (δ) before re¬",
+    "lative and other clauses Is 45<sup>3</sup> 49<sup>23.26</sup> 60<sup>16</sup> Ez 7<sup>9</sup>",
+    "17<sup>24</sup> 21<sup>10</sup> 22<sup>22</sup> 35<sup>12</sup> 36<sup>36</sup>; (ε) with various forms of",
+    "קדשׁ Ex 31<sup>13</sup> (P) Ez 20<sup>12</sup> 37<sup>28</sup> 39<sup>7</sup>; (ζ) with דברתי",
+    "Ez 5<sup>13</sup> 17<sup>21</sup>, cf. יֵדְעוּ אשׁר אני י׳ Ez 20<sup>26</sup>. <b>c.</b> after",
+    "כִּי in various combinations Lv 11<sup>44.45</sup> Nu 35<sup>34</sup>",
+    "(P), Lv 20<sup>7.26</sup> 21<sup>8.15.23</sup> 22<sup>16</sup> 24<sup>22</sup> 25<sup>17</sup> 26<sup>1.44</sup> (all",
+    "H); Ex 15<sup>26</sup> (R) Is 41<sup>13</sup> 43<sup>3</sup> 61<sup>8</sup> Je 9<sup>23</sup> Ez",
+    "12<sup>25</sup> 21<sup>4</sup> Zc 10<sup>6</sup> Mal 3<sup>6</sup>. <b>d.</b> emphatic Ex 6<sup>8</sup>",
+    "12<sup>12</sup> Lv 26<sup>2.45</sup> Nu 3<sup>13.41.45</sup> (all P); Lv 18<sup>5.6.21</sup> 19<sup>12.</sup>",
+    "<sup>14.16.18.28.30.32.37</sup> 21<sup>12</sup> 22<sup>2.3.8.30.31.33</sup> (all H) Is 43<sup>15</sup>;",
+    "with אלהיהם Ex 29<sup>46</sup>; with אלהיך Is 48<sup>17</sup>; with",
+    "אלהיכם Lv 23<sup>43</sup> 25<sup>38.55</sup> Nu 10<sup>10</sup> 15<sup>41.41</sup> (P) Lv 18<sup>2.4.30</sup>",
+    "19<sup>2.3.4.10.25.31.34.36</sup> 20<sup>24</sup> 23<sup>22</sup> 26<sup>13</sup> (all H) Ez 20<sup>7.19</sup>",
+    "Jo 2<sup>27</sup>; with מְקַדֵּשׁ Lv 20<sup>8</sup> 22<sup>9.32</sup> (H), with דברתי",
+    "Nu 14<sup>35</sup> (P) Ez 5<sup>15</sup> + (11 t. Ez); with clauses",
+    "Is 27<sup>3</sup> 41<sup>4.17</sup> 42<sup>6.8</sup> 45<sup>5.6.7.8.18.19.21</sup> 60<sup>22</sup> Je 17<sup>10</sup> 32<sup>27</sup>",
+    "Ez 14<sup>4.7.9</sup> 34<sup>24</sup>; †אָנֹכִי יהוה is used in the Ten",
+    "Words Ex 20<sup>2.5</sup> = Dt 5<sup>6.9</sup> cited ψ 81<sup>11</sup> Ho 12<sup>10</sup>",
+    "13<sup>4</sup>; elsewhere only Ex 4<sup>11</sup> (J) Is 43<sup>11</sup> 44<sup>24</sup> 51<sup>15</sup>.",
+    "<b>3.</b> יהוה is also used with several predicates, to",
+    "form sacred names of holy places of Yahweh",
+    "יהוה יראה Gn 22<sup>14</sup> (J); יהוה נסי Ex 17<sup>15</sup> (E)",
+    "יהוה שׁלום Ju 6<sup>24</sup> יהוה צדקנו Je 33<sup>16</sup> (cf. 23<sup>6</sup> where",
+    "it is applied to the Messiah); יהוה שָׁ֑מָּה Ez",
+    "48<sup>35</sup>.—On combinations such as הַר י׳, י׳ צְבָאוֹת",
+    "etc., v. הַר, צָבָא, etc."
+   ],
+   "join": {
+    "before": "¶",
+    "after": "¶"
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of pp.218 left and right, 219 left, the columns run together around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "121 lines (pp.218 left and right, 219 left, the columns run together, read lines 4–124): the two reads agree on every Hebrew word (86 of 86) and every line but A11, A15, A16, A18, A33, A86; settled: p.218 left 15, 16, 18, a comma outside the italics, as read B (the comma looks upright on the scan, and read A sets such commas outside elsewhere in the passage); p.218 right 15 'pre-' with its hyphen kept, as read B (a line-end hyphen; the passage prints 'post-exilic' and the digital text 'pre-exil…'); p.219 left 14 '(so ℌ)' as read B, not 𝔖 (a blind third read, and the scan): the print's blackletter H, 'Hebrew (Consonantal Text)' in its list of abbreviations, kept as printed since the digital text has no form of it to follow; spacing as the digital text sets it: 'i. e.' as 'i.e.'",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 1 of 1, read B 1 of 1",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 379 and 381; the reader lists two more, 'chap. 9' and 'ψ 42–83', chapters cited without a verse, which stay text as the converter keeps every chapter-only citation; no other difference"
+   },
+   "cites": [
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": 15,
+     "printed": "Ex 3¹²⁻¹⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁴ᵃ"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁴ᵇ"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 21,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 21³³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 21,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 21³³"
+    },
+    {
+     "book": "Job",
+     "chapter": 12,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "12⁹"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": null,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "chap. 9",
+     "unlinked": "chapter-only",
+     "note": "a chapter cited without a verse: text, as the converter keeps every such citation"
+    },
+    {
+     "book": "ψ",
+     "chapter": 42,
+     "verse": null,
+     "chapterEnd": 83,
+     "verseEnd": null,
+     "printed": "ψ 42–83",
+     "unlinked": "chapter-only",
+     "note": "chapters cited without a verse: text, as the converter keeps every such citation"
+    },
+    {
+     "book": "Gn",
+     "chapter": 2,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 2⁴ᵇ"
+    },
+    {
+     "book": "Ex",
+     "chapter": 20,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": 12,
+     "printed": "Ex 20²⁻¹²"
+    },
+    {
+     "book": "Dt",
+     "chapter": 5,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": 16,
+     "printed": "Dt 5⁶⁻¹⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 23,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 23¹⁹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 34,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34²⁴·²⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 34,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34²⁴·²⁶"
+    },
+    {
+     "book": "Jos",
+     "chapter": 1,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 1⁹·¹⁷"
+    },
+    {
+     "book": "Jos",
+     "chapter": 1,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 1⁹·¹⁷"
+    },
+    {
+     "book": "Jos",
+     "chapter": 9,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "9⁹·²⁴"
+    },
+    {
+     "book": "Jos",
+     "chapter": 9,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "9⁹·²⁴"
+    },
+    {
+     "book": "Gn",
+     "chapter": 27,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 27²⁰"
+    },
+    {
+     "book": "Ex",
+     "chapter": 15,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 15²⁶"
+    },
+    {
+     "book": "Ju",
+     "chapter": 6,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 6²⁶"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 11,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 11²"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 22,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22¹¹·¹²"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 22,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22¹¹·¹²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 9,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 9⁸·⁸"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 9,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 9⁸·⁸"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 16,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "16⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 7,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 7¹¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 37,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "37⁴·⁴"
+    },
+    {
+     "book": "Is",
+     "chapter": 37,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "37⁴·⁴"
+    },
+    {
+     "book": "Is",
+     "chapter": 41,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "41¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 43,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "43³"
+    },
+    {
+     "book": "Is",
+     "chapter": 51,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "51¹⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 55,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "55⁵"
+    },
+    {
+     "book": "Je",
+     "chapter": 40,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 40²"
+    },
+    {
+     "book": "Ho",
+     "chapter": 12,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 12¹⁰"
+    },
+    {
+     "book": "Ho",
+     "chapter": 13,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13⁴"
+    },
+    {
+     "book": "Ho",
+     "chapter": 14,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "14²"
+    },
+    {
+     "book": "Am",
+     "chapter": 9,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Am 9¹⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 81,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 81¹¹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 23,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 23²⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8²⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10⁸·¹⁶·¹⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10⁸·¹⁶·¹⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10⁸·¹⁶·¹⁷"
+    },
+    {
+     "book": "Ju",
+     "chapter": 6,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 6¹⁰"
+    },
+    {
+     "book": "1 S",
+     "chapter": 12,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 12¹²·¹⁴"
+    },
+    {
+     "book": "1 S",
+     "chapter": 12,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 12¹²·¹⁴"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 39,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17³⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 23,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "23²¹"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 22,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 22¹⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 76,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 76¹²"
+    },
+    {
+     "book": "Je",
+     "chapter": 13,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 13¹⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁵·⁷·¹⁹·²⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁵·⁷·¹⁹·²⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁵·⁷·¹⁹·²⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁵·⁷·¹⁹·²⁰"
+    },
+    {
+     "book": "Jo",
+     "chapter": 2,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 2¹³"
+    },
+    {
+     "book": "Zc",
+     "chapter": 6,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 6¹⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 8⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 3¹⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 5,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "5³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8²²·²³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8²²·²³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10²⁵·²⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10²⁵·²⁶"
+    },
+    {
+     "book": "Ju",
+     "chapter": 11,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 11²⁴"
+    },
+    {
+     "book": "1 S",
+     "chapter": 7,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 7⁸"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 57,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 8⁵⁷·⁵⁹·⁶¹·⁶⁵"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 59,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 8⁵⁷·⁵⁹·⁶¹·⁶⁵"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 61,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 8⁵⁷·⁵⁹·⁶¹·⁶⁵"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 65,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 8⁵⁷·⁵⁹·⁶¹·⁶⁵"
+    },
+    {
+     "book": "2 K",
+     "chapter": 18,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 18²²"
+    },
+    {
+     "book": "2 K",
+     "chapter": 19,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹⁹"
+    },
+    {
+     "book": "Is",
+     "chapter": 36,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 36⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 37,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "37²⁰"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 13,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 13²"
+    },
+    {
+     "book": "Mi",
+     "chapter": 4,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Mi 4⁵"
+    },
+    {
+     "book": "Mi",
+     "chapter": 7,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "7¹⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 26,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 26¹³"
+    },
+    {
+     "book": "Je",
+     "chapter": 3,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 3²²"
+    },
+    {
+     "book": "ψ",
+     "chapter": 20,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 20⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 90,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "90¹⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 94,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "94²³"
+    },
+    {
+     "book": "ψ",
+     "chapter": 99,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "99⁵·⁸·⁹·⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 99,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "99⁵·⁸·⁹·⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 99,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "99⁵·⁸·⁹·⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 99,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "99⁵·⁸·⁹·⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 105,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "105⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 106,
+     "verse": 47,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "106⁴⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 113,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "113⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 122,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "122⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 123,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "123²"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9¹⁰·¹³·¹⁴"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9¹⁰·¹³·¹⁴"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9¹⁰·¹³·¹⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 10⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 29,
+     "verse": 46,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 29⁴⁶·⁴⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 29,
+     "verse": 46,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 29⁴⁶·⁴⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 44,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26⁴⁴"
+    },
+    {
+     "book": "Ju",
+     "chapter": 3,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 3⁷"
+    },
+    {
+     "book": "Ju",
+     "chapter": 8,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8³⁴"
+    },
+    {
+     "book": "1 S",
+     "chapter": 12,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 12⁹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 9,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 9⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17⁷·⁹·¹⁴·¹⁶·¹⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17⁷·⁹·¹⁴·¹⁶·¹⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17⁷·⁹·¹⁴·¹⁶·¹⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17⁷·⁹·¹⁴·¹⁶·¹⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 17,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 17⁷·⁹·¹⁴·¹⁶·¹⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 18,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "18¹²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 31,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 31⁶"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 33,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "33¹⁷"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 34,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34³³"
+    },
+    {
+     "book": "Ne",
+     "chapter": 9,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ne 9³·³·⁴"
+    },
+    {
+     "book": "Ne",
+     "chapter": 9,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ne 9³·³·⁴"
+    },
+    {
+     "book": "Ne",
+     "chapter": 9,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ne 9³·³·⁴"
+    },
+    {
+     "book": "Je",
+     "chapter": 3,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 3²¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 22,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 30,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 43,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "43¹·¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 43,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "43¹·¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 50,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "50⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 28,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 28²⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 34,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34³⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 39,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "39²²·²⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 39,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "39²²·²⁸"
+    },
+    {
+     "book": "Ho",
+     "chapter": 1,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 1⁷"
+    },
+    {
+     "book": "Ho",
+     "chapter": 3,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "3⁵"
+    },
+    {
+     "book": "Ho",
+     "chapter": 7,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "7¹⁰"
+    },
+    {
+     "book": "Zp",
+     "chapter": 2,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zp 2⁷"
+    },
+    {
+     "book": "Hag",
+     "chapter": 1,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Hag 1¹²·¹²"
+    },
+    {
+     "book": "Hag",
+     "chapter": 1,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Hag 1¹²·¹²"
+    },
+    {
+     "book": "Zc",
+     "chapter": 9,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 9¹⁶"
+    },
+    {
+     "book": "Zc",
+     "chapter": 10,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10⁶"
+    },
+    {
+     "book": "Nu",
+     "chapter": 23,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 23²¹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 32,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 32¹¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 4,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 4²²"
+    },
+    {
+     "book": "Dt",
+     "chapter": 17,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 17¹⁹"
+    },
+    {
+     "book": "Dt",
+     "chapter": 18,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "18⁷"
+    },
+    {
+     "book": "1 S",
+     "chapter": 30,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 30⁶"
+    },
+    {
+     "book": "1 K",
+     "chapter": 5,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 5¹⁷"
+    },
+    {
+     "book": "1 K",
+     "chapter": 11,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "11⁴"
+    },
+    {
+     "book": "1 K",
+     "chapter": 15,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "15³·⁴"
+    },
+    {
+     "book": "1 K",
+     "chapter": 15,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "15³·⁴"
+    },
+    {
+     "book": "2 K",
+     "chapter": 5,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 5¹¹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 16,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "16²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 1,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 1¹"
+    },
+    {
+     "book": "Mi",
+     "chapter": 5,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Mi 5³"
+    },
+    {
+     "book": "Je",
+     "chapter": 7,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 7²⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 33,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 33¹²"
+    },
+    {
+     "book": "ψ",
+     "chapter": 144,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "144¹⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 146,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "146⁵"
+    },
+    {
+     "book": "Jon",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jon 2²"
+    },
+    {
+     "book": "Nu",
+     "chapter": 22,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 22¹⁸"
+    },
+    {
+     "book": "Dt",
+     "chapter": 4,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 4⁵"
+    },
+    {
+     "book": "Dt",
+     "chapter": 18,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "18¹⁶"
+    },
+    {
+     "book": "Dt",
+     "chapter": 26,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "26¹⁴"
+    },
+    {
+     "book": "Jos",
+     "chapter": 14,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 14⁸·⁹"
+    },
+    {
+     "book": "Jos",
+     "chapter": 14,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 14⁸·⁹"
+    },
+    {
+     "book": "2 S",
+     "chapter": 24,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 24²⁴"
+    },
+    {
+     "book": "1 K",
+     "chapter": 3,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 3⁷"
+    },
+    {
+     "book": "1 K",
+     "chapter": 5,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "5¹⁸·¹⁹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 5,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "5¹⁸·¹⁹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8²⁸"
+    },
+    {
+     "book": "1 K",
+     "chapter": 17,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17²⁰·²¹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 17,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17²⁰·²¹"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 21,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 21¹⁷"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 22,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22⁷"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 2,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 2³"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 6,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "6¹⁹"
+    },
+    {
+     "book": "Ezr",
+     "chapter": 7,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ezr 7²⁸"
+    },
+    {
+     "book": "Ezr",
+     "chapter": 9,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "9⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 7,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 7²·⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 7,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 7²·⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 13,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 18,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "18²⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 30,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30³·¹³"
+    },
+    {
+     "book": "ψ",
+     "chapter": 30,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30³·¹³"
+    },
+    {
+     "book": "ψ",
+     "chapter": 35,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "35²⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 40,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "40⁶"
+    },
+    {
+     "book": "ψ",
+     "chapter": 104,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "104¹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 109,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "109²⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 25,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 25¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 31,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 31¹⁸"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9⁴·²⁰"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9⁴·²⁰"
+    },
+    {
+     "book": "Jon",
+     "chapter": 2,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jon 2⁷"
+    },
+    {
+     "book": "Hab",
+     "chapter": 1,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Hab 1¹²"
+    },
+    {
+     "book": "Zc",
+     "chapter": 11,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 11⁴"
+    },
+    {
+     "book": "Zc",
+     "chapter": 13,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13⁹"
+    },
+    {
+     "book": "Zc",
+     "chapter": 14,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "14⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 60,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 60⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 2,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 2¹⁷·¹⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 2,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 2¹⁷·¹⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 3,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "3¹³"
+    },
+    {
+     "book": "Mi",
+     "chapter": 7,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Mi 7¹⁰"
+    },
+    {
+     "book": "Zp",
+     "chapter": 3,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zp 3¹⁷"
+    },
+    {
+     "book": "Gn",
+     "chapter": 2,
+     "verse": 4,
+     "chapterEnd": 3,
+     "verseEnd": 23,
+     "printed": "Gn 2⁴ᵇ—3²³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 9³⁰"
+    },
+    {
+     "book": "2 S",
+     "chapter": 7,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 7²²·²⁵"
+    },
+    {
+     "book": "2 S",
+     "chapter": 7,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 7²²·²⁵"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 17,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": 23,
+     "printed": "1 Ch 17²⁰⁻²³"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 17,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 17¹⁶·¹⁷"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 17,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 17¹⁶·¹⁷"
+    },
+    {
+     "book": "2 S",
+     "chapter": 7,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 7¹⁸·¹⁹"
+    },
+    {
+     "book": "2 S",
+     "chapter": 7,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 7¹⁸·¹⁹"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 28,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 28²⁰"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 29,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "29¹"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 1,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 1⁹"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 6,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "6⁴¹·⁴¹·⁴²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 6,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "6⁴¹·⁴¹·⁴²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 6,
+     "verse": 42,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "6⁴¹·⁴¹·⁴²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 26,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "26¹⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 132,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 132⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 72,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 72¹⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 84,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "84¹²"
+    },
+    {
+     "book": "Jon",
+     "chapter": 4,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jon 4⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6²·²⁹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6²·²⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 28,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 28¹³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 15,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "15⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6⁶"
+    },
+    {
+     "book": "Ju",
+     "chapter": 6,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 6¹⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 7,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 7¹⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8¹⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 7,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 7⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 14,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "14⁴·¹⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 14,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "14⁴·¹⁸"
+    },
+    {
+     "book": "1 K",
+     "chapter": 20,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 20¹³·²⁸"
+    },
+    {
+     "book": "1 K",
+     "chapter": 20,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 20¹³·²⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 24,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 24⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 6,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 6⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 16,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "16¹²"
+    },
+    {
+     "book": "Dt",
+     "chapter": 29,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 29⁵"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20²⁰"
+    },
+    {
+     "book": "Jo",
+     "chapter": 4,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 4¹⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 29,
+     "verse": 46,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 29⁴⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 28,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 28²⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 34,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34³⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 39,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "39²²·²⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 39,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "39²²·²⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 45³"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "49²³·²⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "49²³·²⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 60,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "60¹⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 7,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 7⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 17,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17²⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 21,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21¹⁰"
+    },
+    {
+     "book": "Ez",
+     "chapter": 22,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 35,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "35¹²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 36,
+     "verse": 36,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "36³⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 31,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 31¹³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20¹²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 37,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "37²⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 39,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "39⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 5,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 5¹³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 17,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20²⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 11,
+     "verse": 44,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 11⁴⁴·⁴⁵"
+    },
+    {
+     "book": "Lv",
+     "chapter": 11,
+     "verse": 45,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 11⁴⁴·⁴⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 35,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 35³⁴"
+    },
+    {
+     "book": "Lv",
+     "chapter": 20,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 20⁷·²⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 20,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 20⁷·²⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 21,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21⁸·¹⁵·²³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 21,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21⁸·¹⁵·²³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 21,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21⁸·¹⁵·²³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22¹⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 24,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "24²²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 25,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "25¹⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "26¹·⁴⁴"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 44,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "26¹·⁴⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 15,
+     "verse": 26,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 15²⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 41,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 41¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 43,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "43³"
+    },
+    {
+     "book": "Is",
+     "chapter": 61,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "61⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 9,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 9²³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 12,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 12²⁵"
+    },
+    {
+     "book": "Ez",
+     "chapter": 21,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21⁴"
+    },
+    {
+     "book": "Zc",
+     "chapter": 10,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 10⁶"
+    },
+    {
+     "book": "Mal",
+     "chapter": 3,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Mal 3⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 6,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 6⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 12,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "12¹²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26²·⁴⁵"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 45,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26²·⁴⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 3,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 3¹³·⁴¹·⁴⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 3,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 3¹³·⁴¹·⁴⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 3,
+     "verse": 45,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 3¹³·⁴¹·⁴⁵"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18⁵·⁶·²¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18⁵·⁶·²¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18⁵·⁶·²¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 32,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 37,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19¹²·¹⁴·¹⁶·¹⁸·²⁸·³⁰·³²·³⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 21,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21¹²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 31,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22²·³·⁸·³⁰·³¹·³³"
+    },
+    {
+     "book": "Is",
+     "chapter": 43,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 43¹⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 29,
+     "verse": 46,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 29⁴⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 48,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 48¹⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 23,
+     "verse": 43,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 23⁴³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 25,
+     "verse": 38,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "25³⁸·⁵⁵"
+    },
+    {
+     "book": "Lv",
+     "chapter": 25,
+     "verse": 55,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "25³⁸·⁵⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 10,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 10¹⁰"
+    },
+    {
+     "book": "Nu",
+     "chapter": 15,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "15⁴¹·⁴¹"
+    },
+    {
+     "book": "Nu",
+     "chapter": 15,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "15⁴¹·⁴¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18²·⁴·³⁰"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18²·⁴·³⁰"
+    },
+    {
+     "book": "Lv",
+     "chapter": 18,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 18²·⁴·³⁰"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 31,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 36,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19²·³·⁴·¹⁰·²⁵·³¹·³⁴·³⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 20,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20²⁴"
+    },
+    {
+     "book": "Lv",
+     "chapter": 23,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "23²²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "26¹³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁷·¹⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20⁷·¹⁹"
+    },
+    {
+     "book": "Jo",
+     "chapter": 2,
+     "verse": 27,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 2²⁷"
+    },
+    {
+     "book": "Lv",
+     "chapter": 20,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 20⁸"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22⁹·³²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 22,
+     "verse": 32,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22⁹·³²"
+    },
+    {
+     "book": "Nu",
+     "chapter": 14,
+     "verse": 35,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 14³⁵"
+    },
+    {
+     "book": "Ez",
+     "chapter": 5,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 5¹⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 27,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 27³"
+    },
+    {
+     "book": "Is",
+     "chapter": 41,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "41⁴·¹⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 41,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "41⁴·¹⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 42,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "42⁶·⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 42,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "42⁶·⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 45,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁵·⁶·⁷·⁸·¹⁸·¹⁹·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 60,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "60²²"
+    },
+    {
+     "book": "Je",
+     "chapter": 17,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 17¹⁰"
+    },
+    {
+     "book": "Je",
+     "chapter": 32,
+     "verse": 27,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "32²⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 14,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 14⁴·⁷·⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 14,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 14⁴·⁷·⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 14,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 14⁴·⁷·⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 34,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34²⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 20,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 20²·⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 20,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 20²·⁵"
+    },
+    {
+     "book": "Dt",
+     "chapter": 5,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 5⁶·⁹"
+    },
+    {
+     "book": "Dt",
+     "chapter": 5,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 5⁶·⁹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 81,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 81¹¹"
+    },
+    {
+     "book": "Ho",
+     "chapter": 12,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 12¹⁰"
+    },
+    {
+     "book": "Ho",
+     "chapter": 13,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 4,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 4¹¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 43,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 43¹¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 44,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "44²⁴"
+    },
+    {
+     "book": "Is",
+     "chapter": 51,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "51¹⁵"
+    },
+    {
+     "book": "Gn",
+     "chapter": 22,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 22¹⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 17,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 17¹⁵"
+    },
+    {
+     "book": "Ju",
+     "chapter": 6,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 6²⁴"
+    },
+    {
+     "book": "Je",
+     "chapter": 33,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 33¹⁶"
+    },
+    {
+     "book": "Je",
+     "chapter": 23,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "23⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 48,
+     "verse": 35,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 48³⁵"
+    }
+   ]
+  },
+  {
+   "id": "BDB-2675/1",
+   "entry": "BDB-2675",
+   "before": "4. זונה of moral defection",
+   "after": " was not don",
+   "printStarts": "Is 1²¹. Pu. Pf.",
+   "printEnds": "לֹא זֻנָּה fornication",
+   "page": 276,
+   "column": "left",
+   "lines": 2,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "Is 1<sup>21</sup>.",
+    "<b>Pu.</b> <i>Pf.</i> 3 ms. אַחֲרַיִךְ לֹא זוּנָּה <i>fornication</i>"
+   ],
+   "join": {
+    "before": " ",
+    "after": " "
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.276 left around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "2 lines (p.276 left, read lines 4–5): the two reads agree on every Hebrew word (4 of 4)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 15 of 16 (not found: הִזְנוּ), read B 15 of 16 (not found: הִזְנוּ); the digital text has חִזְנוּ",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 1 and 1, no difference"
+   },
+   "cites": [
+    {
+     "book": "Is",
+     "chapter": 1,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 1²¹"
+    }
+   ]
+  },
+  {
+   "id": "BDB-4434/1",
+   "entry": "BDB-4434",
+   "before": "Pride! he will save, etc.",
+   "after": " 2. (About 1",
+   "printStarts": "כִּי אִם־ (the אִם always foll. by makkeph,",
+   "printEnds": "for though Is 10²² Je 37²⁰ Am 5²², but if Je 7⁵.",
+   "page": 474,
+   "column": "right",
+   "lines": 11,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>כִּי אם־</b> (the אִם always foll. by makkeph,",
+    "except Gn 15<sup>4</sup> Nu 35<sup>33</sup> Ne 2<sup>2</sup>, where כִּי־אִם is",
+    "read by the Mass.: Fr<sup>MM 241</sup>)—<b>1.</b> each part.",
+    "retaining its independent force, and relating",
+    "to a <i>different</i> clause: <b>a.</b> <i>that if</i> Je 26<sup>15</sup>; after",
+    "an oath (כִּי not translated: v. כִּי <b>1 c</b>) <i>if</i> 1 S",
+    "14<sup>39</sup> Je 22<sup>24</sup>, <i>surely not</i> (אִם <b>1 b</b> 2) 2 S 3<sup>35</sup> 1 S",
+    "25<sup>34</sup> (כִּי being resumptive of the כִּי before לוּלֵי:",
+    "v. כִּי <b>1 c</b>); Ex 22<sup>22</sup> (in apod.) <i>indeed if</i> . . . (v.",
+    "כִּי <b>1 d</b>). <b>b.</b> <i>for if</i> Ex 8<sup>17</sup> 9<sup>2</sup> 10<sup>4</sup> Dt 11<sup>20</sup> +,",
+    "<i>for though</i> Is 10<sup>22</sup> Je 37<sup>20</sup> Am 5<sup>22</sup>, <i>but if</i> Je 7<sup>5</sup>."
+   ],
+   "join": {
+    "before": "¶",
+    "after": "¶"
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.474 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "11 lines (p.474 right, read lines 4–14): the two reads agree on every Hebrew word (12 of 12) and every line but A13; settled: A13 'Ex 8¹⁷ 9²' as read A: the mark read B took for a hyphen is a smudge, not type (a blind third read, and the scan); spacing as the digital text sets it: a space before ; : ! closed up",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 1 of 1, read B 1 of 1",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 17 and 17, no difference"
+   },
+   "cites": [
+    {
+     "book": "Gn",
+     "chapter": 15,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 15⁴"
+    },
+    {
+     "book": "Nu",
+     "chapter": 35,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 35³³"
+    },
+    {
+     "book": "Ne",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ne 2²"
+    },
+    {
+     "book": "Je",
+     "chapter": 26,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 26¹⁵"
+    },
+    {
+     "book": "1 S",
+     "chapter": 14,
+     "verse": 39,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 14³⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 22,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 22²⁴"
+    },
+    {
+     "book": "2 S",
+     "chapter": 3,
+     "verse": 35,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 3³⁵"
+    },
+    {
+     "book": "1 S",
+     "chapter": 25,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 25³⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 22,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 22²²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 8¹⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "9²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10⁴"
+    },
+    {
+     "book": "Dt",
+     "chapter": 11,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 11²⁰"
+    },
+    {
+     "book": "Is",
+     "chapter": 10,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 10²²"
+    },
+    {
+     "book": "Je",
+     "chapter": 37,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 37²⁰"
+    },
+    {
+     "book": "Am",
+     "chapter": 5,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Am 5²²"
+    },
+    {
+     "book": "Je",
+     "chapter": 7,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 7⁵"
+    }
+   ]
+  },
+  {
+   "id": "BDB-4465/1",
+   "entry": "BDB-4465",
+   "before": "וּכְכַלּוֺת נַפֵּץ יַד־עַם־קֹדֶשׁ) †.",
+   "after": "",
+   "printStarts": "Pi.₁₄₀ Pf. כִּלָּה Gn 18³³ +",
+   "printEnds": "Gn 2¹ be completed (P).",
+   "page": 478,
+   "column": "left",
+   "lines": 77,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>Pi.</b><sub>140</sub> <i>Pf.</i> כִּלָּה Gn 18<sup>33</sup> +, כִּלָּא Pr 16<sup>30</sup> Baer",
+    "(van d. H כִּלָּה), sf. כִּלָּנוּ 2 S 21<sup>5</sup>, כִּלָּם La 2<sup>22</sup>; 3 fs.",
+    "וְכִלְּתָה consec. Ho 11<sup>6</sup>, sf. וְכִלַּ֫תּוּ consec. Zc 5<sup>4</sup>;",
+    "1 s. כִּלִּיתִי Nu 25<sup>11</sup>, כִּלֵּיתִי Is 49<sup>4</sup>, וְכִלֵּיתִ֫י Ez 6<sup>12</sup> +",
+    "2 t.; sf. כִּלִּיתִים Ez 22<sup>31</sup>, וְכִלִּיתִיךָ consec. Ex 33<sup>5</sup>;",
+    "3 pl. כִּלּוּ Gn 24<sup>19</sup> +, etc.; <i>Impf.</i> יְכַלֶּה Is 10<sup>18</sup>;",
+    "וַיְכַל Gn 2<sup>2</sup>; 3 fs. וַתְּכַל Gn 24<sup>19</sup> + 2 S 13<sup>39</sup> (but",
+    "rd. וַתֵּכֶל We Dr al., and v. <b>Qal 2 b</b>); 1 s. אֲכַלֶּה",
+    "Gn 24<sup>25</sup> + 4 t.; וָאֲכַל Ez 43<sup>8</sup>; sf. אֲכֶלְךָ Ex 33<sup>3</sup>",
+    "(Kö<sup>i. 545</sup>); 3 mpl. יְכַלּוּ Jb 36<sup>11</sup> + 21<sup>13</sup> Qr (Kt",
+    "יבלו; v. בלה p. 115 supr.), +, etc.; <i>Imv.</i> כַּלֵּה",
+    "ψ 59<sup>14.14</sup> + 74<sup>11</sup> (but text dub., v. infr., <b>2</b>); mpl.",
+    "כַּלּוּ Ex 5<sup>13</sup>; <i>Inf. abs.</i> כַּלֵּה 1 S 3<sup>12</sup> + 5 t.; <i>cstr.</i>",
+    "לְכַלֵּא Dn 9<sup>24</sup> (metapl. form), כַּלּוֹת 1 S 2<sup>33</sup> +,",
+    "etc.; <i>Pt.</i> מְכַלֵּה Je 14<sup>12</sup> Jb 9<sup>22</sup>; fpl. מְכַלּוֹת Lv",
+    "26<sup>16</sup>;—<b>1.</b> †<b>a.</b> <i>complete, bring to an end, finish</i>",
+    "a thing, task, work, etc., c. acc. rei Ex 5<sup>13.14</sup>",
+    "(+ inf.; both J), 1 K 6<sup>9.14</sup> 7<sup>1</sup> Ez 42<sup>15</sup>, Gn 2<sup>2</sup> 16<sup>16</sup>",
+    "Ex 40<sup>33</sup> (P), Ru 2<sup>21</sup> 1 Ch 31<sup>1</sup> 2 Ch 7<sup>11</sup> Ezr 9<sup>1</sup>, so",
+    "לְכַלֵּא הַפֶּשַׁע Dn 9<sup>24</sup> <i>to make an end of the trans</i>¬",
+    "<i>gression</i> (cf. VB Bev); Lv 23<sup>22</sup> (modified from",
+    "19<sup>9</sup> q.v. infr.); acc. om. 2 Ch 31<sup>7</sup> (opp. הֵחֵל לְ),",
+    "24<sup>10.14</sup> Ne 3<sup>34</sup>. †<b>b.</b> <i>complete</i> a period of time",
+    "יָמִים Ez 4<sup>6.8</sup>; <i>complete</i> one’s days, enjoy the full",
+    "measure of human life Jb 21<sup>13</sup> 36<sup>11</sup>, or <i>bring</i>",
+    "one’s years <i>to an end</i> ψ 90<sup>9</sup>, with added idea",
+    "of transitoriness. <b>c.</b> <i>finish</i> doing a thing,",
+    "usu. sq. ל inf. Gn 18<sup>33</sup> 24<sup>15.19.19.22</sup> (all J), 17<sup>22</sup>",
+    "Ex 31<sup>18</sup> Nu 4<sup>15</sup> (all P), Am 7<sup>2</sup> 1 K 1<sup>41</sup> 2 Ch 29<sup>29</sup>",
+    "Ru 3<sup>3</sup> + 31 t. incl. 2 S 11<sup>19</sup>, where obj. of infin.",
+    "precedes it, v. Dr, so Lv 19<sup>9</sup> (cf. 23<sup>22</sup> supr.);",
+    "+ 1 Ch 27<sup>24</sup> (לְ inf. om.; opp. הֵחֵל לְ), 2 Ch 29<sup>17</sup>;",
+    "+ Dn 12<sup>7</sup> (inf. without לְ; but see <b>Qal 2 c</b> ad",
+    "fin.); sq. מִן inf., 1 S 10<sup>13</sup> 2 S 6<sup>18</sup>=1 Ch 16<sup>2</sup>, Ex",
+    "34<sup>33</sup> Lv 16<sup>20</sup> Jos 19<sup>51</sup> (all P), Ez 43<sup>23</sup>. †<b>d.</b> <i>make</i>",
+    "<i>an end, end</i>, sq. בְּ <i>make an end with</i>, finish",
+    "dealing with 2 Ch 20<sup>23</sup> Ezr 10<sup>17</sup>; abs., opp.",
+    "הֵחֵל, בַּגָּדוֹל הֵחֵל וּבַקָּטֹן כִּלָּה Gn 44<sup>12</sup> (J) <i>he began</i>",
+    "<i>with the eldest and with the youngest he ended</i>;",
+    "so inf. abs. adverb. הָחֵל וְכַלֵּה 1 S 3<sup>12</sup> <i>a begin</i>¬",
+    "<i>ning and an ending</i>, i. e. doing it thoroughly",
+    "(v. Dr); also עַד־כַּלֵּה=<i>utterly</i> 2 K 13<sup>17.19</sup>, <i>to</i>",
+    "<i>extremity</i> Ezr 9<sup>14</sup> (of י׳’s anger), עַד־לְכַלֵּה (late)",
+    "=<i>completely</i> 2 Ch 24<sup>10</sup> (until all had given),",
+    "31<sup>1</sup> (until all were destroyed). †<b>e.</b> <i>accomplish</i>,",
+    "<i>fulfil, bring to pass</i>, a thing Ru 3<sup>18</sup>; c. acc. of י׳’s",
+    "wrath (חֲמָתוֹ) La 4<sup>11</sup>; so (אַפִּי, חֲמָתִי) + ב pers. Ez",
+    "5<sup>13</sup> 6<sup>12</sup> 7<sup>8</sup> 13<sup>15</sup> 20<sup>8.21</sup>. †<b>f.</b> <i>accomplish</i> in thought,",
+    "<i>determine</i> (cf. <b>Qal 1 d</b>) sq. רָעָה Pr 16<sup>30</sup> (‖ חשׁב).",
+    "†<b>2. a.</b> <i>put an end to, cause to cease</i> Nu 17<sup>25</sup>",
+    "(+ מֵעָלַי); וַיְכַל־בַּהֶבֶל יְמֵיהֶם ψ 78<sup>33</sup> <i>and he con</i>¬",
+    "<i>sumed</i> (<i>caused to vanish</i>) <i>as vanity their days.</i>",
+    "<b>b.</b> <i>cause to fail, exhaust, use up, spend</i>, חִצַּי",
+    "אֲכַלֶּה־בָּם Dt 32<sup>23</sup> <i>my arrows will I exhaust</i>",
+    "<i>against them</i>; exhaust one’s strength כֹּחַ Is",
+    "49<sup>4</sup> (‖ יָגַע); the eyes (by weeping; cf. <b>Qal 2 b</b>)",
+    "1 S 2<sup>33</sup> Jb 31<sup>16</sup>; of a disease, <i>consume</i> the eyes",
+    "Lv 26<sup>16</sup> (H). <b>c.</b> <i>destroy</i>, sts. <i>exterminate</i>: (1)",
+    "men subj., c. acc. pers. 2 S 21<sup>5</sup> 22<sup>39</sup> (‖ מחץ), Dt",
+    "7<sup>22</sup> 2 Ch 8<sup>8</sup> Je 10<sup>25</sup> (‖ אכל), La 2<sup>22</sup> ψ 119<sup>87</sup>; esp.",
+    "in phr. עַד כַּלּוֹתָם 1 S 15<sup>18</sup> (on txt. v. Dr), 2 S 22<sup>38</sup>",
+    "(‖ השׁמיד)=ψ 18<sup>38</sup>, 1 K 22<sup>11</sup>=2 Ch 18<sup>10</sup>; (2) God",
+    "subj., c. acc. pers. Jos 24<sup>20</sup> (E), Is 10<sup>18</sup> (Assyrian",
+    "host, under fig. of forest); Je 5<sup>3</sup> Ex 32<sup>10</sup> 33<sup>3.5</sup>",
+    "(JE), Nu 16<sup>21</sup> 17<sup>10</sup> 25<sup>11</sup> (all P), Lv 26<sup>44</sup> (H),",
+    "Ez 20<sup>13</sup> 22<sup>31</sup> 43<sup>8</sup> Jb 9<sup>22</sup>; עַד כַּלֹּתוֹ אֹתְךָ Dt 28<sup>21</sup>,",
+    "עַד כַּלּוֹתִי אוֹתָם Je 9<sup>15</sup> 49<sup>37</sup>; abs. ψ 59<sup>14.14</sup>; so",
+    "also (si vera l.) 74<sup>11</sup> (see VB; Bi Che בְּקֶרֶב",
+    "חֵקְךָ תִּכְלָא and thy right hand (why) <i>keepest</i>",
+    "<i>thou in thy bosom</i>); acc. + ב instr. Je 14<sup>12</sup> (by",
+    "sword, famine, and pestilence); sts. the in¬",
+    "strument of י׳’s judgment becomes grammat.",
+    "subj.; subj. הַחֶרֶב Ho 11<sup>6</sup> (obj. בַּדָּיו, of city; ‖ אכל),",
+    "subj. עֵגֶל Is 27<sup>10</sup> (obj. סְעִפֶֿיהָ; ‖ רָעָה), subj. flying",
+    "roll Zc 5<sup>4</sup> (obj. house). †<b>Pu.</b> <i>Pf.</i> 3 pl. כָּלּוּ",
+    "ψ 72<sup>20</sup> <i>be finished, ended</i>; <i>Impf.</i> 3 mpl. וַיְכֻלּוּ",
+    "Gn 2<sup>1</sup> <i>be completed</i> (P)."
+   ],
+   "join": {
+    "before": "¶",
+    "after": ""
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.478 left and right columns (pilot read A), 2026-12-05",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same columns (pilot read C), 2026-12-05",
+    "compared": "77 lines (p.478 left 6–51, right 1–31); the two reads agree on every Hebrew word and every line but five, which differ only in spacing at brackets and a plus sign and in a period inside or outside italics; settled on the scan: left 27 'q.v.' as read B, the others as read A (the print's tight setting before a bracket is not a reading difference)",
+    "controls": "the column text the digitisation already has (p.478 left 1–5, right 32–51): read A matches its Hebrew words 38 of 42, read B 37 of 42, the rest being the digital text's own slips (holam-vav, sin dots, the stroke, word order normalised)",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 144 and 144, no difference (the print's '1 Ch 31¹', a chapter 1 Chronicles lacks, stays text)"
+   },
+   "cites": [
+    {
+     "book": "Gn",
+     "chapter": 18,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 18³³"
+    },
+    {
+     "book": "Pr",
+     "chapter": 16,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Pr 16³⁰"
+    },
+    {
+     "book": "2 S",
+     "chapter": 21,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 21⁵"
+    },
+    {
+     "book": "La",
+     "chapter": 2,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "La 2²²"
+    },
+    {
+     "book": "Ho",
+     "chapter": 11,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 11⁶"
+    },
+    {
+     "book": "Zc",
+     "chapter": 5,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 5⁴"
+    },
+    {
+     "book": "Nu",
+     "chapter": 25,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 25¹¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 49⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 6,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 6¹²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 22,
+     "verse": 31,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 22³¹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 33,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 33⁵"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 24¹⁹"
+    },
+    {
+     "book": "Is",
+     "chapter": 10,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 10¹⁸"
+    },
+    {
+     "book": "Gn",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 2²"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 24¹⁹"
+    },
+    {
+     "book": "2 S",
+     "chapter": 13,
+     "verse": 39,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 13³⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 24²⁵"
+    },
+    {
+     "book": "Ez",
+     "chapter": 43,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 43⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 33,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 33³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 36,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 36¹¹"
+    },
+    {
+     "book": "Jb",
+     "chapter": 21,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21¹³"
+    },
+    {
+     "book": "ψ",
+     "chapter": 59,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 59¹⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 59,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 74,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "74¹¹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 5,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 5¹³"
+    },
+    {
+     "book": "1 S",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 3¹²"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9²⁴"
+    },
+    {
+     "book": "1 S",
+     "chapter": 2,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 2³³"
+    },
+    {
+     "book": "Je",
+     "chapter": 14,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 14¹²"
+    },
+    {
+     "book": "Jb",
+     "chapter": 9,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 9²²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26¹⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 5,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 5¹³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 5,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁴"
+    },
+    {
+     "book": "1 K",
+     "chapter": 6,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 6⁹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 6,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁴"
+    },
+    {
+     "book": "1 K",
+     "chapter": 7,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "7¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 42,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 42¹⁵"
+    },
+    {
+     "book": "Gn",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 2²"
+    },
+    {
+     "book": "Gn",
+     "chapter": 16,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "16¹⁶"
+    },
+    {
+     "book": "Ex",
+     "chapter": 40,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 40³³"
+    },
+    {
+     "book": "Ru",
+     "chapter": 2,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ru 2²¹"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 31,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 31¹",
+     "unlinked": "no-such-verse",
+     "note": "1 Chronicles has 29 chapters: the print's own slip, kept as printed and not guessed"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 7,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 7¹¹"
+    },
+    {
+     "book": "Ezr",
+     "chapter": 9,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ezr 9¹"
+    },
+    {
+     "book": "Dn",
+     "chapter": 9,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 9²⁴"
+    },
+    {
+     "book": "Lv",
+     "chapter": 23,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 23²²"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "19⁹"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 31,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 31⁷"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 24,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "24¹⁰"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 24,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁴"
+    },
+    {
+     "book": "Ne",
+     "chapter": 3,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ne 3³⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 4,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 4⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 4,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "⁸"
+    },
+    {
+     "book": "Jb",
+     "chapter": 21,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 21¹³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 36,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "36¹¹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 90,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 90⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 18,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 18³³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "24¹⁵"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 24,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "²²"
+    },
+    {
+     "book": "Gn",
+     "chapter": 17,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17²²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 31,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 31¹⁸"
+    },
+    {
+     "book": "Nu",
+     "chapter": 4,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 4¹⁵"
+    },
+    {
+     "book": "Am",
+     "chapter": 7,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Am 7²"
+    },
+    {
+     "book": "1 K",
+     "chapter": 1,
+     "verse": 41,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 1⁴¹"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 29,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 29²⁹"
+    },
+    {
+     "book": "Ru",
+     "chapter": 3,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ru 3³"
+    },
+    {
+     "book": "2 S",
+     "chapter": 11,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 11¹⁹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 19,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 19⁹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 23,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "23²²"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 27,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 27²⁴"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 29,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 29¹⁷"
+    },
+    {
+     "book": "Dn",
+     "chapter": 12,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 12⁷"
+    },
+    {
+     "book": "1 S",
+     "chapter": 10,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 10¹³"
+    },
+    {
+     "book": "2 S",
+     "chapter": 6,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 6¹⁸"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 16,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 16²"
+    },
+    {
+     "book": "Ex",
+     "chapter": 34,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 34³³"
+    },
+    {
+     "book": "Lv",
+     "chapter": 16,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 16²⁰"
+    },
+    {
+     "book": "Jos",
+     "chapter": 19,
+     "verse": 51,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 19⁵¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 43,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 43²³"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 20,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 20²³"
+    },
+    {
+     "book": "Ezr",
+     "chapter": 10,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ezr 10¹⁷"
+    },
+    {
+     "book": "Gn",
+     "chapter": 44,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 44¹²"
+    },
+    {
+     "book": "1 S",
+     "chapter": 3,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 3¹²"
+    },
+    {
+     "book": "2 K",
+     "chapter": 13,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 13¹⁷"
+    },
+    {
+     "book": "2 K",
+     "chapter": 13,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁹"
+    },
+    {
+     "book": "Ezr",
+     "chapter": 9,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ezr 9¹⁴"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 24,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 24¹⁰"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 31,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "31¹"
+    },
+    {
+     "book": "Ru",
+     "chapter": 3,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ru 3¹⁸"
+    },
+    {
+     "book": "La",
+     "chapter": 4,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "La 4¹¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 5,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 5¹³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 6,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "6¹²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 7,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "7⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 13,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13¹⁵"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "²¹"
+    },
+    {
+     "book": "Pr",
+     "chapter": 16,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Pr 16³⁰"
+    },
+    {
+     "book": "Nu",
+     "chapter": 17,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 17²⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 78,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 78³³"
+    },
+    {
+     "book": "Dt",
+     "chapter": 32,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 32²³"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 49⁴"
+    },
+    {
+     "book": "1 S",
+     "chapter": 2,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 2³³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 31,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 31¹⁶"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26¹⁶"
+    },
+    {
+     "book": "2 S",
+     "chapter": 21,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 21⁵"
+    },
+    {
+     "book": "2 S",
+     "chapter": 22,
+     "verse": 39,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22³⁹"
+    },
+    {
+     "book": "Dt",
+     "chapter": 7,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 7²²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 8,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 8⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 10,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 10²⁵"
+    },
+    {
+     "book": "La",
+     "chapter": 2,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "La 2²²"
+    },
+    {
+     "book": "ψ",
+     "chapter": 119,
+     "verse": 87,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 119⁸⁷"
+    },
+    {
+     "book": "1 S",
+     "chapter": 15,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 15¹⁸"
+    },
+    {
+     "book": "2 S",
+     "chapter": 22,
+     "verse": 38,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 22³⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 18,
+     "verse": 38,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 18³⁸"
+    },
+    {
+     "book": "1 K",
+     "chapter": 22,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 22¹¹"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 18,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 18¹⁰"
+    },
+    {
+     "book": "Jos",
+     "chapter": 24,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 24²⁰"
+    },
+    {
+     "book": "Is",
+     "chapter": 10,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 10¹⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 5,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 5³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 32,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 32¹⁰"
+    },
+    {
+     "book": "Ex",
+     "chapter": 33,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "33³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 33,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "⁵"
+    },
+    {
+     "book": "Nu",
+     "chapter": 16,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 16²¹"
+    },
+    {
+     "book": "Nu",
+     "chapter": 17,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "17¹⁰"
+    },
+    {
+     "book": "Nu",
+     "chapter": 25,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "25¹¹"
+    },
+    {
+     "book": "Lv",
+     "chapter": 26,
+     "verse": 44,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Lv 26⁴⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 20¹³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 22,
+     "verse": 31,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "22³¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 43,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "43⁸"
+    },
+    {
+     "book": "Jb",
+     "chapter": 9,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 9²²"
+    },
+    {
+     "book": "Dt",
+     "chapter": 28,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 28²¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 9,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 9¹⁵"
+    },
+    {
+     "book": "Je",
+     "chapter": 49,
+     "verse": 37,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "49³⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 59,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 59¹⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 59,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "¹⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 74,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "74¹¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 14,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 14¹²"
+    },
+    {
+     "book": "Ho",
+     "chapter": 11,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 11⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 27,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 27¹⁰"
+    },
+    {
+     "book": "Zc",
+     "chapter": 5,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 5⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 72,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ. 72²⁰"
+    },
+    {
+     "book": "Gn",
+     "chapter": 2,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 2¹"
+    }
+   ]
+  },
+  {
+   "id": "BDB-4730/1",
+   "entry": "BDB-4730",
+   "before": "to perish belonging to",
+   "after": " Dt 22:14, 1",
+   "printStarts": "1 S 9³·²⁰",
+   "printEnds": "to find belonging to",
+   "page": 512,
+   "column": "right",
+   "lines": 1,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "1 S 9<sup>3.20</sup> Is 26<sup>14</sup>; מצא לְ to find",
+    "<i>belonging to</i>"
+   ],
+   "join": {
+    "before": " ",
+    "after": " "
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.512 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "2 lines (p.512 right, read lines 4–5): the two reads agree on every Hebrew word (2 of 2)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 18 of 18, read B 18 of 18",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 3 and 3, no difference"
+   },
+   "cites": [
+    {
+     "book": "1 S",
+     "chapter": 9,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 9³·²⁰"
+    },
+    {
+     "book": "1 S",
+     "chapter": 9,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 9³·²⁰"
+    },
+    {
+     "book": "Is",
+     "chapter": 26,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 26¹⁴"
+    }
+   ]
+  },
+  {
+   "id": "BDB-6337/1",
+   "entry": "BDB-6337",
+   "before": "but dub.; ´נ not elsewhere in this sense.",
+   "after": " †Pi. Pf. נִ",
+   "printStarts": "†Niph. Pf. נִשָּׂא Je 51⁹",
+   "printEnds": "Prince, v. also Qal 3; Ew Hi as 2, v. Dr).",
+   "page": 671,
+   "column": "right",
+   "lines": 28,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶†<b>Niph.</b> <i>Pf.</i> נִשָּׂא Je 51<sup>9</sup>, וְנ׳ consec. Ex",
+    "25<sup>28</sup> +; <i>Impf.</i> יִנָּשֵׂא Is 40<sup>4</sup>; 3 mpl. יִנָּֽשְׂאוּ Ez",
+    "1<sup>19.20.21</sup>, יִנָּשׂוּא Je 10<sup>5</sup>, יִנָּשֵׂאוּ Pr 30<sup>13</sup>; 3 fpl.",
+    "תִּנָּשֶׂאנָה Is 49<sup>22</sup>, etc.; <i>Imv.</i> הִנָּשֵׂא ψ 7<sup>7</sup> 94<sup>2</sup>, mpl.",
+    "הִנָּֽשְׂאוּ ψ 24<sup>7</sup>; <i>Inf.</i> הִנָּשֵׂא Ez 1<sup>19</sup>, sf. הִנָּֽשְׂאָם Ez",
+    "1<sup>21</sup>; <i>Pt.</i> נִשָּׂא Is 2<sup>2</sup> +, f. נִשָּׂאָה Is 30<sup>25</sup>, נִשֵּׂאת Zc",
+    "5<sup>7</sup> 1 Ch 14<sup>2</sup>, etc.;—2 S 19<sup>43</sup> is dub., and pt.",
+    "(Ol<sup>§ 192 c</sup> Kö<sup>i. 632 f.</sup>) inexplicable; rd. נִשּׂא (Inf.",
+    "abs. <b>Niph.</b>) Dr (cf. Th), or מַשְׂאֵת <i>portion</i> Gr",
+    "HPS; > Ba<sup>NB 90</sup> thinks נִשֵּׂאת Inf. Niph. with",
+    "compensative ending;—<b>1.</b> <i>be lifted up</i>, <b>a.</b>",
+    "lit. Zc 5<sup>7</sup> Ez 1<sup>19.21</sup> (both מֵעַל הָאָרֶץ), v<sup>19.20.21</sup> (all",
+    "in vision), of valleys Is 40<sup>4</sup>; of gates ψ 24<sup>7</sup> +",
+    "v<sup>9b</sup> (rd. <b>Niph.</b>); of eyelids Pr 30<sup>13</sup> (<i>supercili</i>¬",
+    "<i>ousness</i>); metaph. of judgment on Babylon",
+    "<i>reaching up</i> to the sky (עַד); pt. = <i>elevated</i>,",
+    "<i>exalted</i> Is 6<sup>1</sup> (of י׳’s throne, in vision); of lofty",
+    "hills Is 2<sup>14</sup> 30<sup>25</sup> 57<sup>7</sup>, cf. Mi 4<sup>1</sup> = Is 2<sup>2</sup> (מִן, <i>lifted</i>",
+    "<i>from out</i> the hills), once of trees 2<sup>13</sup> (text dub.);",
+    "gen., Is 2<sup>12</sup>. <b>b.</b> fig., <i>be exalted</i>, of kg., 2 Ch",
+    "32<sup>23</sup>, kingdom 1 Ch 14<sup>2</sup>, servant of י׳ Is 52<sup>13</sup>,",
+    "י׳ himself 57<sup>15</sup>. <b>2.</b> refl. <i>lift oneself up</i>=<i>rise</i>",
+    "<i>up</i>, of י׳, to display power in judgment: Is",
+    "33<sup>10</sup> ψ 94<sup>2</sup>. <b>3.</b> <i>be borne, carried</i> Je 10<sup>5</sup> Ex",
+    "25<sup>28</sup> (P), Is 49<sup>22</sup> 66<sup>12</sup>. <b>4.</b> <i>be taken away</i>,",
+    "<i>carried off</i>, 2 K 20<sup>17</sup> (ה loc.)=Is 39<sup>6</sup>; <i>be swept</i>",
+    "<i>away</i> (of multitude) Dn 11<sup>12</sup> (cf. Bev Behrm,",
+    "Prince, v. also <b>Qal 3</b>; Ew Hi as <b>2</b>, v. Dr)."
+   ],
+   "join": {
+    "before": "¶",
+    "after": "¶"
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.671 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "28 lines (p.671 right, read lines 4–31): the two reads agree on 25 of 26 Hebrew words and every line but A11, A19, A28; settled: A11 'rd. נִשּׂא' as read B: the ink shows one dot over the shin's left arm, no separate holam (a blind third read, and the scan; the type sets a holam there in the same place as the sin dot, so the print cannot show it apart); A19 and A28, a comma outside the italics, as read B (the comma looks upright on the scan, and read A sets such commas outside elsewhere in the passage); spacing as the digital text sets it: a verse letter set tight to its verse",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 11 of 11, read B 11 of 11",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 50 and 50, no difference"
+   },
+   "cites": [
+    {
+     "book": "Je",
+     "chapter": 51,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 51⁹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 25,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 25²⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 40,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 40⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Je",
+     "chapter": 10,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 10⁵"
+    },
+    {
+     "book": "Pr",
+     "chapter": 30,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Pr 30¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 49²²"
+    },
+    {
+     "book": "ψ",
+     "chapter": 7,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 7⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 94,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "94²"
+    },
+    {
+     "book": "ψ",
+     "chapter": 24,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 24⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 2²"
+    },
+    {
+     "book": "Is",
+     "chapter": 30,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 30²⁵"
+    },
+    {
+     "book": "Zc",
+     "chapter": 5,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 5⁷"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 14,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 14²"
+    },
+    {
+     "book": "2 S",
+     "chapter": 19,
+     "verse": 43,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 19⁴³"
+    },
+    {
+     "book": "Zc",
+     "chapter": 5,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Zc 5⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 1¹⁹·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 1,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁹·²⁰·²¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 40,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 40⁴"
+    },
+    {
+     "book": "ψ",
+     "chapter": 24,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 24⁷"
+    },
+    {
+     "book": "ψ",
+     "chapter": 24,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v⁹ ᵇ"
+    },
+    {
+     "book": "Pr",
+     "chapter": 30,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Pr 30¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 6,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 6¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 2,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 2¹⁴"
+    },
+    {
+     "book": "Is",
+     "chapter": 30,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30²⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 57,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "57⁷"
+    },
+    {
+     "book": "Mi",
+     "chapter": 4,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Mi 4¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 2,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 2²"
+    },
+    {
+     "book": "Is",
+     "chapter": 2,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 2,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 2¹²"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 32,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 32²³"
+    },
+    {
+     "book": "1 Ch",
+     "chapter": 14,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 Ch 14²"
+    },
+    {
+     "book": "Is",
+     "chapter": 52,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 52¹³"
+    },
+    {
+     "book": "Is",
+     "chapter": 57,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "57¹⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 33,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 33¹⁰"
+    },
+    {
+     "book": "ψ",
+     "chapter": 94,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 94²"
+    },
+    {
+     "book": "Je",
+     "chapter": 10,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 10⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 25,
+     "verse": 28,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 25²⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 49,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 49²²"
+    },
+    {
+     "book": "Is",
+     "chapter": 66,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "66¹²"
+    },
+    {
+     "book": "2 K",
+     "chapter": 20,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 20¹⁷"
+    },
+    {
+     "book": "Is",
+     "chapter": 39,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 39⁶"
+    },
+    {
+     "book": "Dn",
+     "chapter": 11,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 11¹²"
+    }
+   ]
+  },
+  {
+   "id": "BDB-7227/1",
+   "entry": "BDB-7227",
+   "before": "Nu 22:11, Dt 2:13, Is 30:8.",
+   "after": "",
+   "printStarts": "2. Phrases: a. עַתָּה זֶה",
+   "printEnds": "and אַתָּה for עַתָּה v¹⁸ᵇ 2 S 18³.",
+   "page": 774,
+   "column": "left",
+   "lines": 38,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>2.</b> Phrases: <b>a.</b> עַתָּה זֶה (זֶה <b>4 h</b>) †1 K 17<sup>24</sup>",
+    "2 K 5<sup>22</sup>. <b>b.</b> ועתה and, <i>now</i>, or <i>now</i>, therefore",
+    "(וְ <b>4</b>), drawing a conclusion, esp. (cf. <b>1 e</b>) a",
+    "practical one, from what has been stated: Gn",
+    "3<sup>22</sup> <i>and now</i> (since man has once been dis¬",
+    "obedient), lest he put forth his hand, etc.,",
+    "20<sup>7.23</sup> וְעַתָּה הִשָּֽׁבְעָה לִי הֵ֫נָּה, 27<sup>3.8</sup> ועתה בני שְׁמַע",
+    "בקולי, 30<sup>30</sup> 31<sup>16.44</sup> 37<sup>20</sup> + oft., Is 5<sup>3.5</sup> 36<sup>8</sup> ψ 2<sup>10</sup>;",
+    "Gn 11<sup>6</sup> ועתה לֹא־יִבָּצֵר מֵהֶם וגו׳, 31<sup>30</sup> 45<sup>8</sup> 2 S 19<sup>11</sup>",
+    "ψ 39<sup>8</sup> ועתה מַה־קִּוִּיתִי אֲדֹנָי, Is 52<sup>5</sup>. <b>c.</b> וְעַתָּה הִנֵּה",
+    "stating the ground on which some conclusion",
+    "or action is to be based, Ex 3<sup>9</sup> Jo 14<sup>10.10</sup> 1 S 12<sup>2</sup>",
+    "24<sup>21</sup> 1 K 1<sup>18</sup> Je 40<sup>4</sup> (with ועתה usu. repeated",
+    "after the הנה-clause). †<b>d.</b> גם עתה Gn 44<sup>10</sup>",
+    "1 S 12<sup>16</sup> 1 K 14<sup>14</sup> Jo 2<sup>12</sup> Jb 16<sup>19</sup>. †<b>e.</b> מֵעַתָּה",
+    "<i>from now, henceforth</i>, Je 3<sup>4</sup> Is 48<sup>6</sup> Dn 10<sup>17</sup> (acc.",
+    "to some, here = from <i>just now</i>), 2 Ch 16<sup>9</sup>; מעתה",
+    "ועד עולם, v. supr. <b>1 a</b> <i>end.</i> <b>f.</b> עַד־עַתָּה <i>until</i>",
+    "<i>now</i>, Gn 32<sup>5</sup> וָאֵחַר עד־ע׳, Dt 12<sup>9</sup> לא באתם עד ע׳",
+    "אל הנחלה (opp. to the fut.), 2 K 13<sup>23</sup>; esp. after",
+    "clause with מִן, 46<sup>34</sup> מִנְּעוּרֵינוּ וְעַד־ע׳ (2 S 19<sup>8</sup> Ez",
+    "4<sup>14</sup>), Ex 9<sup>18</sup> 2 K 8<sup>6</sup> Ru 2<sup>7</sup>. <b>g.</b> כִּי עַתָּה <i>for in</i>",
+    "<i>this case</i>, in our idiom, <i>for then</i> (עתה pointing",
+    "to a condition assumed as a possible con¬",
+    "tingency; cf. Dr<sup>§ 141, 142</sup>); †(<i>a</i>) Ex 9<sup>15</sup> כי עתה",
+    "שׁלחתי וגו׳ for <i>then</i> (if the intention expressed",
+    "in v<sup>14</sup> had not existed) <i>I should have</i> put forth",
+    "my hand, etc., Nu 22<sup>29</sup> כי עתה הֲרַגְתִּיךְ, 1 S 13<sup>13</sup>",
+    "Jb 3<sup>13</sup>; sq. impf. Jb 6<sup>3</sup> for <i>then</i> (if it were",
+    "weighed, v<sup>2</sup>) it would be heavier, etc., 13<sup>19</sup> <i>for</i>",
+    "<i>then</i> would I be silent and die; (<i>b</i>) after a",
+    "protasis, <i>surely then</i> Gn 31<sup>42</sup> + (see כִּי <b>1 d</b> <i>b</i>,",
+    "p. 472).—<i>Note.</i> Read כְּמוֹ עַתָּ (𝔊𝔙) <i>as now</i>, for",
+    "כְּמוֹ עֵת Ez 16<sup>57</sup>, עַתָּ נִשְׁבַּרְתְּ (𝔊𝔖𝔙) <i>now art thou</i>",
+    "<i>broken!</i> for עֵת נִשְׁבֶּרֶת Ez 27<sup>34</sup>, and prob. עַתָּ בָּא",
+    "(Hi We Kö Now, cf. 𝔊𝔖) for עֶת־בֹּא Hg 1<sup>2</sup>;",
+    "also עַתָּה for אַתָּה 1 K 1<sup>20</sup>, and אַתָּה for עַתָּה",
+    "v<sup>18b</sup> 2 S 18<sup>3</sup>."
+   ],
+   "join": {
+    "before": "¶",
+    "after": ""
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.774 left around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "38 lines (p.774 left, read lines 4–41): the two reads agree on every Hebrew word (68 of 68) and every line but A4, A7, A41; differing lines settled on the scan as spacing, not reading; spacing as the digital text sets it: a space before ; : ! closed up",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 8 of 9 (not found: קום), read B 8 of 9 (not found: קום); the digital text has קים",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 61 and 61; one differs: the print's '46³⁴' after '2 K 13²³', whose book the reader took to be Genesis from the Hebrew quoted (Gn 46:34); the print names no book, the context's 2 K has no chapter 46, so it stays text"
+   },
+   "cites": [
+    {
+     "book": "1 K",
+     "chapter": 17,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 17²⁴"
+    },
+    {
+     "book": "2 K",
+     "chapter": 5,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 5²²"
+    },
+    {
+     "book": "Gn",
+     "chapter": 3,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 3²²"
+    },
+    {
+     "book": "Gn",
+     "chapter": 20,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20⁷·²³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 20,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20⁷·²³",
+     "unlinked": "no-such-verse",
+     "note": "Genesis 20 has 18 verses (both transcriptions and the scan read 20⁷·²³): the print's own slip, kept as printed and not guessed"
+    },
+    {
+     "book": "Gn",
+     "chapter": 27,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "27³·⁸"
+    },
+    {
+     "book": "Gn",
+     "chapter": 27,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "27³·⁸"
+    },
+    {
+     "book": "Gn",
+     "chapter": 30,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30³⁰"
+    },
+    {
+     "book": "Gn",
+     "chapter": 31,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "31¹⁶·⁴⁴"
+    },
+    {
+     "book": "Gn",
+     "chapter": 31,
+     "verse": 44,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "31¹⁶·⁴⁴"
+    },
+    {
+     "book": "Gn",
+     "chapter": 37,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "37²⁰"
+    },
+    {
+     "book": "Is",
+     "chapter": 5,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 5³·⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 5,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 5³·⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 36,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "36⁸"
+    },
+    {
+     "book": "ψ",
+     "chapter": 2,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 2¹⁰"
+    },
+    {
+     "book": "Gn",
+     "chapter": 11,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 11⁶"
+    },
+    {
+     "book": "Gn",
+     "chapter": 31,
+     "verse": 30,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "31³⁰"
+    },
+    {
+     "book": "Gn",
+     "chapter": 45,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "45⁸"
+    },
+    {
+     "book": "2 S",
+     "chapter": 19,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 19¹¹"
+    },
+    {
+     "book": "ψ",
+     "chapter": 39,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 39⁸"
+    },
+    {
+     "book": "Is",
+     "chapter": 52,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 52⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 3,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 3⁹"
+    },
+    {
+     "book": "Jo",
+     "chapter": 14,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 14¹⁰·¹⁰",
+     "unlinked": "no-such-verse",
+     "note": "Jo is Joel, which has no chapter 14 (the scan reads Jo): the print's own slip, kept as printed and not guessed"
+    },
+    {
+     "book": "Jo",
+     "chapter": 14,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 14¹⁰·¹⁰",
+     "unlinked": "no-such-verse",
+     "note": "Jo is Joel, which has no chapter 14 (the scan reads Jo): the print's own slip, kept as printed and not guessed"
+    },
+    {
+     "book": "1 S",
+     "chapter": 12,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 12²"
+    },
+    {
+     "book": "1 S",
+     "chapter": 24,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "24²¹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 1,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 1¹⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 40,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 40⁴"
+    },
+    {
+     "book": "Gn",
+     "chapter": 44,
+     "verse": 10,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 44¹⁰"
+    },
+    {
+     "book": "1 S",
+     "chapter": 12,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 12¹⁶"
+    },
+    {
+     "book": "1 K",
+     "chapter": 14,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 14¹⁴"
+    },
+    {
+     "book": "Jo",
+     "chapter": 2,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jo 2¹²"
+    },
+    {
+     "book": "Jb",
+     "chapter": 16,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 16¹⁹"
+    },
+    {
+     "book": "Je",
+     "chapter": 3,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 3⁴"
+    },
+    {
+     "book": "Is",
+     "chapter": 48,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 48⁶"
+    },
+    {
+     "book": "Dn",
+     "chapter": 10,
+     "verse": 17,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dn 10¹⁷"
+    },
+    {
+     "book": "2 Ch",
+     "chapter": 16,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 Ch 16⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 32,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 32⁵"
+    },
+    {
+     "book": "Dt",
+     "chapter": 12,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 12⁹"
+    },
+    {
+     "book": "2 K",
+     "chapter": 13,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 13²³"
+    },
+    {
+     "book": null,
+     "chapter": 46,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "46³⁴",
+     "unlinked": "no-such-verse",
+     "note": "the print names no book; its context's, 2 K (printed just before: '2 K 13²³; esp. after clause with מִן, 46³⁴'), has no chapter 46 (the reader took it for Gn from the Hebrew quoted): not guessed",
+     "contextBook": "2 K"
+    },
+    {
+     "book": "2 S",
+     "chapter": 19,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 19⁸"
+    },
+    {
+     "book": "Ez",
+     "chapter": 4,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 4¹⁴"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 9¹⁸"
+    },
+    {
+     "book": "2 K",
+     "chapter": 8,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 8⁶"
+    },
+    {
+     "book": "Ru",
+     "chapter": 2,
+     "verse": 7,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ru 2⁷"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 9¹⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁴"
+    },
+    {
+     "book": "Nu",
+     "chapter": 22,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 22²⁹"
+    },
+    {
+     "book": "1 S",
+     "chapter": 13,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 13¹³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 3,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 3¹³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 6,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jb 6³"
+    },
+    {
+     "book": "Jb",
+     "chapter": 6,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v²"
+    },
+    {
+     "book": "Jb",
+     "chapter": 13,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "13¹⁹"
+    },
+    {
+     "book": "Gn",
+     "chapter": 31,
+     "verse": 42,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 31⁴²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 16,
+     "verse": 57,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 16⁵⁷"
+    },
+    {
+     "book": "Ez",
+     "chapter": 27,
+     "verse": 34,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 27³⁴"
+    },
+    {
+     "book": "Hg",
+     "chapter": 1,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Hg 1²"
+    },
+    {
+     "book": "1 K",
+     "chapter": 1,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 1²⁰"
+    },
+    {
+     "book": "1 K",
+     "chapter": 1,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "v¹⁸ᵇ"
+    },
+    {
+     "book": "2 S",
+     "chapter": 18,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 18³"
+    }
+   ]
+  },
+  {
+   "id": "BDB-7230/1",
+   "entry": "BDB-7230",
+   "before": "25:3, 25:6, 25:8, 25:12.",
+   "after": " † 3. יַעַן ",
+   "printStarts": "2. As conj.: a. יַעַן אֲשֶׁר",
+   "printEnds": "20¹⁶·²⁴ 36⁶, cf. 34²¹.",
+   "page": 774,
+   "column": "right",
+   "lines": 14,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>2.</b> As <b>conj.</b>: <b>a.</b> יַעַן אֲשֶׁר (32 t.), usu. with",
+    "pf., as Gn 22<sup>16</sup> יען אשׁר עשׂית זאת <i>because that</i>",
+    "thou hast done this, Dt 1<sup>36</sup> (Jos 14<sup>14</sup>), Ju 2<sup>20</sup>",
+    "1 S 30<sup>22</sup> 1 K 3<sup>11</sup> 8<sup>18</sup> Je 19<sup>4</sup> 25<sup>8</sup> 29<sup>23</sup> (not Is) +;",
+    "with impf. (in frequent. sense) Ez 44<sup>12</sup>. †<b>b.</b>",
+    "יַעַן כִּי, Nu 11<sup>20</sup> יַעַן כִּי מְאַסְתֶּם אֶת־י׳, 1 K 13<sup>21</sup> 21<sup>29</sup>",
+    "Is 3<sup>16</sup> 7<sup>5</sup> 8<sup>6</sup> 29<sup>13</sup>. <b>c.</b> יַעַן alone (23 t.), with pf.",
+    "Nu 20<sup>12</sup> יַעַן לֹא הֶאֱמַנְתֶּם בִּי, 1 S 15<sup>23</sup> 1 K 14<sup>13</sup> 20<sup>42</sup>",
+    "2 K 22<sup>19</sup> Ho 8<sup>1</sup> Is 61<sup>1</sup> 65<sup>12</sup> 66<sup>4</sup>; with impf.(freq.)",
+    "†Ez 34<sup>21</sup>; of the fut. †Ez 12<sup>12</sup> <i>because</i> he shall",
+    "not see, etc., (but 𝔊 Co Kau Berthol לְמַעַן אשׁר",
+    "לא יֵרָאֶה לָעַיִן): usu. the vb. follows immediately,",
+    "but Ezek. sometimes puts the obj. first for emph.,",
+    "5<sup>11</sup> יַעַן אֶת־מִקְדָּשִׁי טִמֵּאתָ, 20<sup>16.24</sup> 36<sup>6</sup>, cf. 34<sup>21</sup>."
+   ],
+   "join": {
+    "before": "¶",
+    "after": "¶"
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.774 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "14 lines (p.774 right, read lines 4–17): the two reads agree on every Hebrew word (25 of 25) and every line but A7; differing lines settled on the scan as spacing, not reading; spacing as the digital text sets it: a space between ')' and '+'",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 4 of 5 (not found: הִתְרַגֶּזְךָ), read B 4 of 5 (not found: הִתְרַגֶּזְךָ); the digital text cuts it to הִתְרַגֶּזְ (the read's last lines are the gap's own: the column ends there)",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 34 and 34, no difference"
+   },
+   "cites": [
+    {
+     "book": "Gn",
+     "chapter": 22,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 22¹⁶"
+    },
+    {
+     "book": "Dt",
+     "chapter": 1,
+     "verse": 36,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 1³⁶"
+    },
+    {
+     "book": "Jos",
+     "chapter": 14,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 14¹⁴"
+    },
+    {
+     "book": "Ju",
+     "chapter": 2,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ju 2²⁰"
+    },
+    {
+     "book": "1 S",
+     "chapter": 30,
+     "verse": 22,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 30²²"
+    },
+    {
+     "book": "1 K",
+     "chapter": 3,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 3¹¹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 8,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8¹⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 19,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 19⁴"
+    },
+    {
+     "book": "Je",
+     "chapter": 25,
+     "verse": 8,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "25⁸"
+    },
+    {
+     "book": "Je",
+     "chapter": 29,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "29²³"
+    },
+    {
+     "book": "Ez",
+     "chapter": 44,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 44¹²"
+    },
+    {
+     "book": "Nu",
+     "chapter": 11,
+     "verse": 20,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 11²⁰"
+    },
+    {
+     "book": "1 K",
+     "chapter": 13,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 13²¹"
+    },
+    {
+     "book": "1 K",
+     "chapter": 21,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "21²⁹"
+    },
+    {
+     "book": "Is",
+     "chapter": 3,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 3¹⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 7,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "7⁵"
+    },
+    {
+     "book": "Is",
+     "chapter": 8,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8⁶"
+    },
+    {
+     "book": "Is",
+     "chapter": 29,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "29¹³"
+    },
+    {
+     "book": "Nu",
+     "chapter": 20,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Nu 20¹²"
+    },
+    {
+     "book": "1 S",
+     "chapter": 15,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 S 15²³"
+    },
+    {
+     "book": "1 K",
+     "chapter": 14,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "1 K 14¹³"
+    },
+    {
+     "book": "1 K",
+     "chapter": 20,
+     "verse": 42,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20⁴²"
+    },
+    {
+     "book": "2 K",
+     "chapter": 22,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 K 22¹⁹"
+    },
+    {
+     "book": "Ho",
+     "chapter": 8,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ho 8¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 61,
+     "verse": 1,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 61¹"
+    },
+    {
+     "book": "Is",
+     "chapter": 65,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "65¹²"
+    },
+    {
+     "book": "Is",
+     "chapter": 66,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "66⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 34,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 34²¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 12,
+     "verse": 12,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 12¹²"
+    },
+    {
+     "book": "Ez",
+     "chapter": 5,
+     "verse": 11,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "5¹¹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20¹⁶·²⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 20,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "20¹⁶·²⁴"
+    },
+    {
+     "book": "Ez",
+     "chapter": 36,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "36⁶"
+    },
+    {
+     "book": "Ez",
+     "chapter": 34,
+     "verse": 21,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "34²¹"
+    }
+   ]
+  },
+  {
+   "id": "BDB-7232/1",
+   "entry": "BDB-7232",
+   "before": "1 Ch 19:3; but rd. prob. הִמּוֺג).",
+   "after": " c. Sq. לאֹ ",
+   "printStarts": "2. Conj. (sq. impf.):—a.",
+   "printEnds": "48¹⁴ + oft. (Köiii. 571).",
+   "page": 775,
+   "column": "right",
+   "lines": 6,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<b>2. Conj.</b> (sq. impf.):—<b>a.</b> לְמַעַן אֲשֶׁר Gn 18<sup>19</sup>",
+    "I have known him ל׳ אשׁר יְצַוֶּה <i>to the end that</i>",
+    "he might command, etc., Dt 27<sup>3</sup> Jos 3<sup>4</sup> 2 S 13<sup>5</sup>",
+    "Je 42<sup>6</sup>; more oft. <b>b.</b> without אשׁר, as Gn 12<sup>13</sup>",
+    "לְמַעַן יִיטַב לִי, 27<sup>25</sup> Ex 4<sup>5</sup> ל׳ יאמינו, 8<sup>6.18</sup> 9<sup>29</sup> 10<sup>2</sup>",
+    "Is 5<sup>19</sup> 23<sup>16</sup> ψ 9<sup>15</sup> 30<sup>13</sup> 48<sup>14</sup> + oft. (Kö<sup>iii. 571</sup>)."
+   ],
+   "join": {
+    "before": "¶",
+    "after": "¶"
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.775 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "6 lines (p.775 right, read lines 4–9): the two reads agree on every Hebrew word (11 of 11)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 7 of 12 (not found: בַּעֲבוּר הִמוֹג לֹא לֹא לֹא), read B 8 of 12 (not found: בַּעֲבוּר לֹא לֹא לֹא); the digital text has כַּעֲבוּר and, three times, לאֹ; read A also drops the dagesh of הִמּוֹג",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 17 and 17, no difference"
+   },
+   "cites": [
+    {
+     "book": "Gn",
+     "chapter": 18,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 18¹⁹"
+    },
+    {
+     "book": "Dt",
+     "chapter": 27,
+     "verse": 3,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 27³"
+    },
+    {
+     "book": "Jos",
+     "chapter": 3,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 3⁴"
+    },
+    {
+     "book": "2 S",
+     "chapter": 13,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "2 S 13⁵"
+    },
+    {
+     "book": "Je",
+     "chapter": 42,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Je 42⁶"
+    },
+    {
+     "book": "Gn",
+     "chapter": 12,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 12¹³"
+    },
+    {
+     "book": "Gn",
+     "chapter": 27,
+     "verse": 25,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "27²⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 4,
+     "verse": 5,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 4⁵"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 6,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8⁶·¹⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 8,
+     "verse": 18,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "8⁶·¹⁸"
+    },
+    {
+     "book": "Ex",
+     "chapter": 9,
+     "verse": 29,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "9²⁹"
+    },
+    {
+     "book": "Ex",
+     "chapter": 10,
+     "verse": 2,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "10²"
+    },
+    {
+     "book": "Is",
+     "chapter": 5,
+     "verse": 19,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Is 5¹⁹"
+    },
+    {
+     "book": "Is",
+     "chapter": 23,
+     "verse": 16,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "23¹⁶"
+    },
+    {
+     "book": "ψ",
+     "chapter": 9,
+     "verse": 15,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "ψ 9¹⁵"
+    },
+    {
+     "book": "ψ",
+     "chapter": 30,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "30¹³"
+    },
+    {
+     "book": "ψ",
+     "chapter": 48,
+     "verse": 14,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "48¹⁴"
+    }
+   ]
+  },
+  {
+   "id": "BDB-7232/2",
+   "entry": "BDB-7232",
+   "before": "Cf. لِ Qor 28:7 (FlKl. Schr. i. 397 f.).",
+   "after": "",
+   "printStarts": "Note 2.—In Jos 4²⁴ for the anom.",
+   "printEnds": "be afraid.—On Pr 16⁴, v. מַעֲנֶה.",
+   "page": 775,
+   "column": "right",
+   "lines": 6,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "¶<i>Note</i> 2.—In Jos 4<sup>24</sup> for the anom. ל׳ יְרָאתֶם,",
+    "rd. inf. ל׳ יִרְאָתָם <i>in order that they</i> might fear",
+    "(Dr<sup>§ 14 Obs.</sup>): Neh 6<sup>13</sup> לְמַעַן שָׂכוּר הוּא לְמַעַן אִירָא",
+    "(si vera l.) the first ל׳ points forwards, <i>to this</i>",
+    "<i>intent</i> was he hired, <i>to the intent that</i> I should",
+    "be afraid.—On Pr 16<sup>4</sup>, v. מַעֲנֶה."
+   ],
+   "join": {
+    "before": "¶",
+    "after": ""
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.775 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "6 lines (p.775 right, read lines 4–9): the two reads agree on every Hebrew word (11 of 11)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 2 of 2, read B 2 of 2",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 3 and 3, no difference"
+   },
+   "cites": [
+    {
+     "book": "Jos",
+     "chapter": 4,
+     "verse": 24,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Jos 4²⁴"
+    },
+    {
+     "book": "Neh",
+     "chapter": 6,
+     "verse": 13,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Neh 6¹³"
+    },
+    {
+     "book": "Pr",
+     "chapter": 16,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Pr 16⁴"
+    }
+   ]
+  },
+  {
+   "id": "BDB-7982/1",
+   "entry": "BDB-7982",
+   "before": "Frä232 cp. صَبِىٌّ",
+   "after": " Ex 38:8, Zc",
+   "printStarts": "young man);—Qal",
+   "printEnds": "3 mpl. צָבְאוּ",
+   "page": 838,
+   "column": "right",
+   "lines": 1,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "<i>young man</i>);—<b>Qal</b> <i>Pf.</i> 3 mpl. צָֽבְאוּ"
+   ],
+   "join": {
+    "before": " ",
+    "after": " "
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.838 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "1 line (p.838 right, read lines 4–4): the two reads agree on every Hebrew word (1 of 1)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 4 of 6 (not found: יִצְבְאוּ לִצְבֹא), read B 5 of 6 (not found: לִצְבֹא); read A drops the dagesh of יִצְבְּאוּ, which read B and the digital text have; the digital text has לִצְבאֹ",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 0 and 0 (the passage cites nothing)"
+   },
+   "cites": []
+  },
+  {
+   "id": "BDB-8804/1",
+   "entry": "BDB-8804",
+   "before": "sf. הַרְאוֺתְכָה Ez 40:4",
+   "after": ";—1. a. caus",
+   "printStarts": "לַרְאֹתְכֶם Dt 1³³",
+   "printEnds": "Ex 25⁹ Ez 40⁴",
+   "page": 908,
+   "column": "right",
+   "lines": 2,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    ", לַרְאֹתְכֶם Dt",
+    "1<sup>33</sup>, etc.; <i>Pt.</i> מַרְאֶה Ex 25<sup>9</sup> Ez 40<sup>4</sup>"
+   ],
+   "join": {
+    "before": "",
+    "after": ""
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.908 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "2 lines (p.908 right, read lines 4–5): the two reads agree on every Hebrew word (4 of 4)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 5 of 5, read B 5 of 5",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 3 and 3, no difference"
+   },
+   "cites": [
+    {
+     "book": "Dt",
+     "chapter": 1,
+     "verse": 33,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Dt 1³³"
+    },
+    {
+     "book": "Ex",
+     "chapter": 25,
+     "verse": 9,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ex 25⁹"
+    },
+    {
+     "book": "Ez",
+     "chapter": 40,
+     "verse": 4,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Ez 40⁴"
+    }
+   ]
+  },
+  {
+   "id": "BDB-10098/1",
+   "entry": "BDB-10098",
+   "before": "Is 30:19 (",
+   "after": "Gn 18:10 + e",
+   "printStarts": "Ges§45 d), etc.;",
+   "printEnds": "Gn 42²³ +; f. שֹׁמַעַת",
+   "page": 1033,
+   "column": "right",
+   "lines": 1,
+   "found": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "text": [
+    "Ges<sup>§ 45 d</sup>), etc.; <i>Pt.</i> שֹׁמֵעַ",
+    "Gn 42<sup>23</sup> +; f. שֹׁמַ֫עַת"
+   ],
+   "join": {
+    "before": "",
+    "after": " "
+   },
+   "reads": {
+    "A": "codex gpt-6.2-sol high, blind transcription of p.1033 right around the gap (fill read A), 2026-12-06",
+    "B": "codex gpt-6.2-sol high, a second blind transcription of the same lines (fill read B), 2026-12-06",
+    "compared": "2 lines (p.1033 right, read lines 4–5): the two reads agree on every Hebrew word (3 of 3)",
+    "controls": "the lines around the gap that the digitisation already has: Hebrew words matching its text, read A 8 of 10 (not found: שְמָעָה שָמְעוֹ), read B 8 of 10 (not found: שְמָעָה שָמְעוֹ); the digital text has שְׁמָעָ֙ךְ֙ and שָׁמְעו",
+    "citations": "codex gpt-6.2-sol high, a blind read listing every citation of the passage from the scan as book chapter:verse (2026-12-06), compared with the converter's reading of the fill: 1 and 1, no difference"
+   },
+   "cites": [
+    {
+     "book": "Gn",
+     "chapter": 42,
+     "verse": 23,
+     "chapterEnd": null,
+     "verseEnd": null,
+     "printed": "Gn 42²³"
+    }
+   ]
+  }
+ ],
+ "checked": {
+  "BDB-281": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-473": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-483": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-668": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-956": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-1035": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-1484": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2161": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2302": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2401": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2454": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2501": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2901": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-2983": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3029": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3310": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3391": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3862": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3868": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-3998": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4002": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4025": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4201": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4238": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4368": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4602": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4668": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-4761": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5004": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5021": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5054": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5076": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5103": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5140": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5222": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5395": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5472": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5508": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5535": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5555": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5635": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5761": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-5964": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6166": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6176": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6251": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6430": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "note": "not a gap: the Hiph. and Hoph. it reported are BDB-6431 and BDB-6432 (one article, BDB06430, split in three)"
+  },
+  "BDB-6475": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6507": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6508": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6510": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6569": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6570": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6581": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6870": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-6915": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-7042": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-7101": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05",
+   "note": "not a gap: the preposition it reported (\"II. As prep. upon\") is BDB-7102 (one article, BDB07101, split in two)"
+  },
+  "BDB-7478": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8021": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8062": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8273": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8962": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8983": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8988": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-8992": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9221": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9276": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9447": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9530": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9707": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9778": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9807": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-9926": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  },
+  "BDB-10597": {
+   "read": "batch 9 out9/ (codex gpt-6.2-sol high, high), 2026-12-05"
+  }
+ }
+}

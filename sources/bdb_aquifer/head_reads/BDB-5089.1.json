@@ -1,0 +1,72 @@
+{
+ "read": "BDB-5089.1",
+ "entry": "BDB-5089",
+ "page": 555,
+ "leaf": 578,
+ "image": "0c36732aa14d001ee8171c35afbad1ad9d0dc4b98e0bd929ca151c9380fccf49",
+ "prompt": "1fd81e26980552aca3045809a250cb18b989ceb05d3ac05e7f46baef0382f558",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword מ֥וֺאָבִי, beginning on printed page 555. The page image is attached and is also at ./pages/p555.jpg. The page has two columns. The entry's digitised text begins «† מ֥וֺאָבִי, מוֺאֲבִיָּה» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מוֺאָב and before the entry headed מוֺאל. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-5089.json and also print it as your final message:\n{\"key\": \"BDB-5089\", \"found\": true | false, \"page\": 555, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-5089",
+  "found": true,
+  "page": 555,
+  "column": "right",
+  "opening": "† מ֥וֺאָבִי, מוֺאֲבִיָּה **adj. gent.** Moabitish;\n—מ׳ Dt 23^{4} + 2 t., מֹאָבִי Ezr 9^{1}; pl. מֹאָבִים Dt 2^{11};\nמוֺאָב׳",
+  "mark": "adj. gent.",
+  "after": [
+   {
+    "word": "Moabitish",
+    "weight": "medium"
+   },
+   {
+    "word": "—מ׳",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Dt",
+    "weight": "roman"
+   },
+   {
+    "word": "23^{4}",
+    "weight": "roman"
+   },
+   {
+    "word": "+",
+    "weight": "roman"
+   },
+   {
+    "word": "2",
+    "weight": "roman"
+   },
+   {
+    "word": "t.",
+    "weight": "roman"
+   },
+   {
+    "word": "מֹאָבִי",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ezr",
+    "weight": "roman"
+   },
+   {
+    "word": "9^{1}",
+    "weight": "roman"
+   },
+   {
+    "word": "pl.",
+    "weight": "roman"
+   },
+   {
+    "word": "מֹאָבִים",
+    "weight": "hebrew"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Moabitish is heavier than the running text and lighter than adj. gent. The dash is attached to the Hebrew abbreviation. Citation numbers are grouped with their verse superscripts, and their weight labels describe the baseline numerals."
+ }
+}

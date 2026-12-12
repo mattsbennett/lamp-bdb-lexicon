@@ -1,0 +1,72 @@
+{
+ "read": "BDB-1734.1",
+ "entry": "BDB-1734",
+ "page": 158,
+ "leaf": 181,
+ "image": "6b7a5858e7c97f277812ca0e732381e8c36f479b446ce1a552f64ba845f67827",
+ "prompt": "dc2679cd7b626bc08487eefd0c9c5b032d6d3576463926e815ff616ca94ed54b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword גּוּר, beginning on printed page 158. The page image is attached and is also at ./pages/p158.jpg. The page has two columns. The entry's digitised text begins «†II. [גּוּר]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed מַמְּגֻרוֺת and before the entry headed גּוֺר. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-1734.json and also print it as your final message:\n{\"key\": \"BDB-1734\", \"found\": true | false, \"page\": 158, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-1734",
+  "found": true,
+  "page": 158,
+  "column": "right",
+  "opening": "†II. [**גּוּר**] **vb.** stir up strife, quarrel (cf. גרה)—so Ew Che Di RVm (Is 54^{15}); gather together",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "stir",
+    "weight": "medium"
+   },
+   {
+    "word": "up",
+    "weight": "medium"
+   },
+   {
+    "word": "strife",
+    "weight": "medium"
+   },
+   {
+    "word": "quarrel",
+    "weight": "medium"
+   },
+   {
+    "word": "cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "גרה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "so",
+    "weight": "roman"
+   },
+   {
+    "word": "Ew",
+    "weight": "roman"
+   },
+   {
+    "word": "Che",
+    "weight": "roman"
+   },
+   {
+    "word": "Di",
+    "weight": "roman"
+   },
+   {
+    "word": "RVm",
+    "weight": "roman"
+   },
+   {
+    "word": "Is",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Both words in “gather together” are medium. The book abbreviation and the chapter-and-verse group count as separate items."
+ }
+}

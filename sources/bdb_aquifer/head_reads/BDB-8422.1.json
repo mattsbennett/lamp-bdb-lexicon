@@ -1,0 +1,91 @@
+{
+ "read": "BDB-8422.1",
+ "entry": "BDB-8422",
+ "page": 870,
+ "leaf": 893,
+ "image": "cc00a653d4e7e018b980b47a5254096cc1b405c20d85dffeb9e22c6a035e0dd9",
+ "prompt": "7438d6d5f2c385bd77513bae195c847b1afa9c75cf79c491845668df835bf2c8",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword קִדְמָה, beginning on printed page 870. The page image is attached and is also at ./pages/p870.jpg. The page has two columns. The entry's digitised text begins «†[קִדְמָה]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed קַדְמָה and before the entry headed קֵָדְמָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8422.json and also print it as your final message:\n{\"key\": \"BDB-8422\", \"found\": true | false, \"page\": 870, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "claude claude-sonnet-5-5 medium",
+ "date": "2026-12-10",
+ "result": {
+  "key": "BDB-8422",
+  "found": true,
+  "page": 870,
+  "column": "left",
+  "opening": "†[קִדְמָה] n.f. **front, East**;—only cstr. קִדְמַת as prep.: **1.** *in front of, over against* (cf. Nö^{ZMG xxxiii (1879), 532}",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "front,",
+    "weight": "medium"
+   },
+   {
+    "word": "East;—",
+    "weight": "medium"
+   },
+   {
+    "word": "only",
+    "weight": "roman"
+   },
+   {
+    "word": "cstr.",
+    "weight": "roman"
+   },
+   {
+    "word": "קִדְמַת",
+    "weight": "hebrew"
+   },
+   {
+    "word": "as",
+    "weight": "roman"
+   },
+   {
+    "word": "prep.:",
+    "weight": "roman"
+   },
+   {
+    "word": "1.",
+    "weight": "heavy"
+   },
+   {
+    "word": "in",
+    "weight": "italic"
+   },
+   {
+    "word": "front",
+    "weight": "italic"
+   },
+   {
+    "word": "of,",
+    "weight": "italic"
+   },
+   {
+    "word": "over",
+    "weight": "italic"
+   },
+   {
+    "word": "against",
+    "weight": "italic"
+   },
+   {
+    "word": "(cf.",
+    "weight": "roman"
+   },
+   {
+    "word": "Nö",
+    "weight": "roman"
+   },
+   {
+    "word": "ZMG xxxiii (1879), 532",
+    "weight": "superscript"
+   }
+  ],
+  "bold": [
+   "front, East"
+  ],
+  "confidence": "medium",
+  "notes": "Shell access was denied, so no crops or enlargements were made; weights were judged from the full-page image only. The medium weight of 'front, East' is the least certain call, especially for 'front,', which looks less clearly heavy than 'East'."
+ }
+}

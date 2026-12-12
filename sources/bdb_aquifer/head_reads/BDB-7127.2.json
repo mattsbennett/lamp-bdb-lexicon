@@ -1,0 +1,72 @@
+{
+ "read": "BDB-7127.2",
+ "entry": "BDB-7127",
+ "page": 761,
+ "leaf": 784,
+ "image": "f20fdd188fff8bffae0f8c560f56cf133eab0d5ce23cebe026491f8114f1ccab",
+ "prompt": "3652259d5ba280194955c916a25a8c1452f0aa5ec122c23ff6aaa140fcd6ab6c",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword תַּעֲלֻמָּהַ, beginning on printed page 761. The page image is attached and is also at ./pages/p761.jpg. The page has two columns. The entry's digitised text begins «† תַּעֲלֻמָּהַ» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed עָלַם and before the entry headed עַלְמוֺן. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7127.json and also print it as your final message:\n{\"key\": \"BDB-7127\", \"found\": true | false, \"page\": 761, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-7127",
+  "found": true,
+  "page": 761,
+  "column": "left",
+  "opening": "† תַּעֲלֻמָּהֿ **n.f.** hidden thing, secret (so, c. הֿ, van d. H. Bu, הּ- Baer Ginsb);—תּ׳ *what*",
+  "mark": "n.f.",
+  "after": [
+   {
+    "word": "hidden",
+    "weight": "medium"
+   },
+   {
+    "word": "thing",
+    "weight": "medium"
+   },
+   {
+    "word": "secret",
+    "weight": "medium"
+   },
+   {
+    "word": "so",
+    "weight": "roman"
+   },
+   {
+    "word": "c.",
+    "weight": "roman"
+   },
+   {
+    "word": "הֿ",
+    "weight": "hebrew"
+   },
+   {
+    "word": "van",
+    "weight": "roman"
+   },
+   {
+    "word": "d.",
+    "weight": "roman"
+   },
+   {
+    "word": "H.",
+    "weight": "roman"
+   },
+   {
+    "word": "Bu",
+    "weight": "roman"
+   },
+   {
+    "word": "הּ-",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Baer",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The print shows a rafe above the headword’s final he. The em dash introduces the Hebrew abbreviation, which counts as word 14."
+ }
+}

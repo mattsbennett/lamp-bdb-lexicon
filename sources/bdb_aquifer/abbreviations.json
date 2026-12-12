@@ -1,0 +1,5470 @@
+{
+ "description": "BDB's printed list of abbreviations and signs (1906, pp. xiii-xix), transcribed from the scans for the BDB rebuild. Our own transcription: committed, unlike the fetched sources. scripts/bdb_aquifer_lexicon.py reads it for abbrev annotations.",
+ "source": "BDB 1906, ABBREVIATIONS, pp. xiii–xix (archive.org hebrewenglishlex00browuoft leaves 16–22), transcribed from the scans",
+ "verification": "Read 1 transcribed all 889 entries. Items agreeing with the digitised list (BibleAquifer ABBR articles) have two witnesses; the 333 that did not were re-read independently from the scans (read 2): 332 of 334 records agree, ignoring spacing, superscript markers and run-on sub-entries.",
+ "transcribed": "2026-12-04",
+ "unresolved": [
+  {
+   "abbr": "BöÄ. or NÄ.",
+   "note": "read 2 sees a comma after the superscript Ä, read 1 a period; too small to settle"
+  },
+  {
+   "abbr": "Lewy(Sem.)Fremdw(örter)",
+   "note": "mark after superscript Sem uncertain (period or comma)"
+  }
+ ],
+ "notInPrintedList": [
+  "abbr.",
+  "n.m.",
+  "n.f.",
+  "du.",
+  "freq.",
+  "prob.",
+  "perh.",
+  "sub",
+  "Hiph.",
+  "Niph.",
+  "Pi.",
+  "Pu.",
+  "Hithp.",
+  "Hoph.",
+  "Qal"
+ ],
+ "items": [
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "A",
+   "expansion": "Alexandrine MS. of Septuagint."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "ABA",
+   "expansion": "Abhandlungen d. Berliner Akademie d. Wissenschaften."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "abs.",
+   "expansion": "absolute."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "abstr.",
+   "expansion": "abstract."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Abulf",
+   "expansion": "Abulfêda."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Ac",
+   "expansion": "Academy (London)."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "acc.",
+   "expansion": "accusative (direct obj. etc.)."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "acc. cogn.",
+   "expansion": "acc. of cognate meaning with verb."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "acc. pers.",
+   "expansion": "acc. of person."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "acc. rei",
+   "expansion": "acc. of thing."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "acc. to",
+   "expansion": "according to."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "act.",
+   "expansion": "active."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "adj.",
+   "expansion": "adjective."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "adv.",
+   "expansion": "adverb."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AE",
+   "expansion": "Aben Ezra."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AGG",
+   "expansion": "Abhandlungen d. Göttinger Gesellsch. d. Wissenschaften."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AGI",
+   "expansion": "Assyrian & English Glossary, Johns Hopkins University."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AJPh",
+   "expansion": "American Journal of Philology."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AJSL",
+   "expansion": "American Journal of Semitic Languages."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Ak.",
+   "expansion": "Akkadian."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "al.",
+   "expansion": "et aliter, and elsewhere; also et alii, and others."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Albr",
+   "expansion": "K. Albrecht."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "alttest(am).",
+   "expansion": "alttestamentliche(r,s)."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "alw.",
+   "expansion": "always."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Am",
+   "expansion": "Amos."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Am.J.Sem.Lang.",
+   "expansion": "AJSL, q.v."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AmRV",
+   "expansion": "American RV."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Andr",
+   "expansion": "Andreas."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AndrM",
+   "expansion": "Id., in Marti's Aram. Grammatik."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Aq",
+   "expansion": "Aquila."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AR",
+   "expansion": "Andover Review."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Ar.",
+   "expansion": "Arabic."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Aram.",
+   "expansion": "Aramaic, Aramaism."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Arch.",
+   "expansion": "Archaeology."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "ARSK",
+   "expansion": "A. R. S. Kennedy."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "As.",
+   "expansion": "Assyrian."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Asrb.",
+   "expansion": "Assurbanipal."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Asrn.",
+   "expansion": "Assurnasirpal."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "A.T.",
+   "expansion": "Altes Testament."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Ath.",
+   "expansion": "Athenaeum (London)."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "Av.",
+   "expansion": "Avesta, Avestan."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AV",
+   "expansion": "Authorized Version."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "AW",
+   "expansion": "Abu 'l Walid."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "A&W",
+   "expansion": "Abel & Winckler, Keilschrifttexte, Glossary."
+  },
+  {
+   "leaf": 16,
+   "column": 1,
+   "abbr": "ÄZ",
+   "expansion": "Ägyptische Zeitschrift."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "B",
+   "expansion": "Vatican MS. of Septuagint."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Ba",
+   "expansion": "J. Barth."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BaErkl.d.Jes.",
+   "expansion": "Id., Erklärung des Jesaias;"
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BaES",
+   "expansion": "Id., Etymologische Studien;"
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BaNB",
+   "expansion": "Id., Nominalbildung."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bä",
+   "expansion": "K. C. Bähr."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bab.",
+   "expansion": "Babylonian."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bacher",
+   "expansion": "W. Bacher."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BacherTerminol.",
+   "expansion": "Id., Älteste Terminologie der jüdischen Schriftauslegung."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bachm",
+   "expansion": "J. Bachmann."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bäd",
+   "expansion": "K. Bädeker."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BädEg.",
+   "expansion": "Bädeker's Egypt;"
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BädPal.",
+   "expansion": "Bädeker's Palestine."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bae",
+   "expansion": "F. Baethgen."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BaeRel., or BaeSem.Rel.",
+   "expansion": "Beiträge zur Semitischen Religionsgeschichte."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Baen",
+   "expansion": "B. Baentsch."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bähr",
+   "expansion": "K. C. Bähr."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BährSymb.",
+   "expansion": "Bähr, Symbolik des Mosaischen Cultus."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BAL",
+   "expansion": "C. Bezold, Babylonisch-Assyrische Literatur."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "B.Aram.",
+   "expansion": "Biblical Aramaic."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BarHeb(r)",
+   "expansion": "Bar Hebraeus."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BAS",
+   "expansion": "Beiträge zur Assyriologie u. Semit. Sprachwissenschaft, edd. Dl. & Hpt."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bau(d)",
+   "expansion": "W. von Baudissin."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BauRel",
+   "expansion": "Id., Studien zur Semitischen Religionsgeschichte;"
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BauPriest.",
+   "expansion": "Id., Geschichte des Alttestamentlichen Priesterthums."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bd.",
+   "expansion": "Bäd, q.v."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BD",
+   "expansion": "Baer & Delitzsch, Heb. Text."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Be",
+   "expansion": "E. Bertheau."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "beg.",
+   "expansion": "beginning."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Behrm",
+   "expansion": "G. Behrmann."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Belsh.",
+   "expansion": "Belshazzar."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Benn",
+   "expansion": "W. H. Bennett."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Benz",
+   "expansion": "J. Benzinger."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BenzArch.",
+   "expansion": "Id., Hebräische Archaeologie."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Berggren",
+   "expansion": "J. Berggren, Guide Français-Arabe Vulgaire."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BerlinerT.Onk.",
+   "expansion": "A. Berliner, Targum of Onkelos."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Berthol",
+   "expansion": "A. Bertholet."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BeRy",
+   "expansion": "Bertheau's Comm., ed. by Ryssel."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bev",
+   "expansion": "A. A. Bevan."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "Bez",
+   "expansion": "C. Bezold."
+  },
+  {
+   "leaf": 16,
+   "column": 2,
+   "abbr": "BH",
+   "expansion": "Biblical Hebrew."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bi",
+   "expansion": "G. Bickell."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bl",
+   "expansion": "F. Bleek."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bla",
+   "expansion": "J. S. Black."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bloch(Gl.)",
+   "expansion": "A. Bloch, Phönizisches Glossar."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bmg",
+   "expansion": "A. J. Baumgartner."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bo",
+   "expansion": "S. Bochart."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BoHieroz.",
+   "expansion": "Id., Hierozoicon."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bö",
+   "expansion": "F. Böttcher."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bö§, or BöI,II",
+   "expansion": "Id., Lehrbuch d. Hebr. Sprache;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BöÄ. or NÄ.",
+   "expansion": "Id., Ährenlese, or Neue Ährenlese;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BöInf.",
+   "expansion": "Id., De Inferis;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BöProb.",
+   "expansion": "Id., Proben alttest. Schrifterklärung."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bondi",
+   "expansion": "J. H. Bondi, Hebr. Lehnwörter in Hieroglyphischen . . . . Texten."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BOR",
+   "expansion": "Babylonian & Oriental Record."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Br",
+   "expansion": "C. A. Briggs."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BrGen.Intr.",
+   "expansion": "Id., General Introduction to the Study of Holy Scripture;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BrHex.",
+   "expansion": "Id., Higher Criticism of the Hexateuch;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BrMP",
+   "expansion": "Id., Messianic Prophecy."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Braunde Vest. Sacerd.",
+   "expansion": "J. Braunius, Vestitus Sacerdotum Hebraeorum."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Brd",
+   "expansion": "C. Bredenkamp."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Brock",
+   "expansion": "C. Brockelmann, esp. Id., Lexicon Syriacum."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bu",
+   "expansion": "K. Budde."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BuRS",
+   "expansion": "Id., Richter u. Samuel;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BuUrg.",
+   "expansion": "Id., Die biblische Urgeschichte."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Buhl",
+   "expansion": "Frants Buhl, esp. as editor of eds.12-14 of Gesenius's Handwörterbuch über das A. T.;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BuhlG(eogr.)",
+   "expansion": "Id., Geographie des Alten Palästina;"
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "BuhlEdom.",
+   "expansion": "Id., Geschichte der Edomiter."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bur",
+   "expansion": "C. F. Burney."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Burckh",
+   "expansion": "J. L. Burckhardt, esp. Id., Travels in Syria, etc."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bux",
+   "expansion": "J. Buxtorf."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Bz",
+   "expansion": "C. Bezold."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "c.",
+   "expansion": "circa, about; also cum with."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Ca",
+   "expansion": "C. P. Caspari."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Calv",
+   "expansion": "John Calvin."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Cappad.",
+   "expansion": "Cappadocia."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Castell",
+   "expansion": "Edward Castell."
+  },
+  {
+   "leaf": 16,
+   "column": 3,
+   "abbr": "Castle",
+   "expansion": "Castell."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "caus.",
+   "expansion": "causative."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CelsHierob.",
+   "expansion": "O. Celsius, Hierobotanicon."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "cf.",
+   "expansion": "confer, compare."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "1 Ch, 2 Ch",
+   "expansion": "1 & 2 Chronicles."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Champoll",
+   "expansion": "J. F. Champollion."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Che",
+   "expansion": "T. K. Cheyne."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CheFounders",
+   "expansion": "Id., Founders of Old Testament Criticism;"
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Che(Heb.) Hpt",
+   "expansion": "Id., Isaiah, in Hpt.'s Sacred Books of the O. T. ('Polychrome Bible'), Eng. Trans., and Heb. Text;"
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CheIntr.Is.",
+   "expansion": "Id., Introduction to Isaiah;"
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CheOP",
+   "expansion": "Id., Origin and Religious Contents of the Psalter."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "ChGn",
+   "expansion": "G. Smith's Chald. Genesis, Germ. ed."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Chron",
+   "expansion": "Chronicles; also Chronicon (e.g., EusebChron.)."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Chr-Pal.",
+   "expansion": "Christian-Palestinian Aramaic."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "ChWB",
+   "expansion": "J. Levy, Chaldäisches Wörterbuch."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Cilic.",
+   "expansion": "Cilician (Aramaic)."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CIS",
+   "expansion": "Corpus Inscript. Semiticarum."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "ClGann",
+   "expansion": "Clermont-Ganneau."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Co",
+   "expansion": "C. H. Cornill."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "coll.",
+   "expansion": "collective."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Comm.",
+   "expansion": "Commentary, Commentaries, Commentators."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "comp.",
+   "expansion": "compare, compares, comparative."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "concr.",
+   "expansion": "concrete."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "conj.",
+   "expansion": "conjecture(s); also conjunction."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "consec.",
+   "expansion": "consecutive."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "constr.",
+   "expansion": "construction."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "contr.",
+   "expansion": "contract, contracted."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Cook",
+   "expansion": "Stanley A. Cook."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Cooke",
+   "expansion": "G. A. Cooke."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "COT",
+   "expansion": "The Cuneiform Inscr. & the Old Test. (Eng. Trans. of KAT2, by O. H. Whitehouse)."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Cowley",
+   "expansion": "A. E. Cowley."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "cp.",
+   "expansion": "compare."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "cpd.",
+   "expansion": "compound, compounded."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "CR",
+   "expansion": "Comptes Rendus."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "cstr.",
+   "expansion": "construct."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Ct",
+   "expansion": "Canticles = Song of Solomon."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Cuche",
+   "expansion": "Id., Dictionnaire Arabe-Français."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "D",
+   "expansion": "Deuteronomist in Dt., in other books Deuteronomic author or redactor."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "D (in BAram. Appendix)",
+   "expansion": "G. Dalman, usu. Id., Aramäisches-Neuhebräisches Wörterbuch;"
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "D§",
+   "expansion": "Id., Grammatik des Jüdisch-Aramäischen (2nd ed., 1905)."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Da",
+   "expansion": "A. B. Davidson."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "DaSynt.",
+   "expansion": "Id., Hebrew Syntax."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "Dalm",
+   "expansion": "G. Dalman."
+  },
+  {
+   "leaf": 17,
+   "column": 1,
+   "abbr": "DalmWB",
+   "expansion": "Id., Aramäisches-Neuhebräisches Wörterbuch."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dan.",
+   "expansion": "Daniel."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DB",
+   "expansion": "Dictionary of the Bible, ed. J. Hastings."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "De",
+   "expansion": "Franz Delitzsch."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DeCompl.Var.",
+   "expansion": "Id., Complutensische Varianten zum alttestamentlichen Texte;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DeHL und Koheleth",
+   "expansion": "Id., Comm. über das Hohelied und Koheleth."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "del.",
+   "expansion": "dele, strike out (also delet, delent)."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Derenb",
+   "expansion": "(usu.) H. Derenbourg; sts. J. Derenbourg;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DerenbÉtudes",
+   "expansion": "Id., Études sur l'Épigraphie du Yémen."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DeW",
+   "expansion": "W. M. L. De Wette."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHM",
+   "expansion": "D. H. Müller."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMBS",
+   "expansion": "Id., Burgen u. Schlösser Süd-Arabiens;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMEpigr.Denkm.(Ar., or aus Abess.)",
+   "expansion": "Id., Epigraphische Denkmäler, or Epigr. Denkm. aus Arabien, or Epigr. Denkm. aus Abessinien;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMHofmus.",
+   "expansion": "Id., Inschriften des Hofmuseums;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMSendsch.",
+   "expansion": "Id., Inschriften von Sendschirli;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMStud.",
+   "expansion": "Id., Südarabische Studien;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DHMSMB",
+   "expansion": "Id., Sab. Alterthümer in d. Kön. Museen zu Berlin."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Di",
+   "expansion": "A. Dillmann."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dict.Bib.",
+   "expansion": "Smith, Dictionary of the Bible."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dietr",
+   "expansion": "F. E. C. Dietrich, esp. Id., Abhandlungen für semit. Wortforschung."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Diod",
+   "expansion": "Diodorus Siculus."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dioscor",
+   "expansion": "Dioscorides;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DioscorDe Mater.Med.",
+   "expansion": "Id., De Materia Medica."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "div.",
+   "expansion": "divinum, divinitatis."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dl",
+   "expansion": "Friedrich Delitzsch."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dl§",
+   "expansion": "Id., Assyrian Grammar;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlH",
+   "expansion": "Id., Hebrew & Assyrian;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlHWB",
+   "expansion": "Id., Assyrisches Handwörterbuch;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlK",
+   "expansion": "Id., Sprache d. Kossäer;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlL",
+   "expansion": "Id., Assyrische Lesestücke;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlPa(r)",
+   "expansion": "Id., Wo lag das Paradies?"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlPr(ol)",
+   "expansion": "Id., Prolegomena;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlS",
+   "expansion": "Id., Assyrische Studien;"
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DlW",
+   "expansion": "Id., Assyrisches Wörterbuch."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DLZ",
+   "expansion": "Deutsche Literatur-Zeitung."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dn",
+   "expansion": "Daniel."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Door",
+   "expansion": "A. van Doorninck."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DoughtyArab.Des.",
+   "expansion": "C. M. Doughty, Travels in Arabia Deserta."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "Dozy",
+   "expansion": "R. Dozy, (usu.) Suppl. aux Dict. Arabes."
+  },
+  {
+   "leaf": 17,
+   "column": 2,
+   "abbr": "DPV",
+   "expansion": "Deutscher Palästina-Verein."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dr",
+   "expansion": "S. R. Driver."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dr§",
+   "expansion": "Id., Hebrew Tenses;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "DrIntr.",
+   "expansion": "Id., Introduction to Literature of O. T.;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "DrPsalt.",
+   "expansion": "Id., Psalter;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "DrSm, or Sam",
+   "expansion": "Id., Text of Samuel."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dr-Wh",
+   "expansion": "Driver and White, Leviticus (Hpt.)."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dt",
+   "expansion": "Deuteronomy."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Du",
+   "expansion": "B. Duhm."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "dub.",
+   "expansion": "dubious, doubtful."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dvd",
+   "expansion": "David."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "DWAk",
+   "expansion": "Denkschriften der Wiener Akademie d. Wiss."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Dy",
+   "expansion": "J. Dyserinck."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "E",
+   "expansion": "Elohist."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Eb",
+   "expansion": "G. Ebers."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EbAgM",
+   "expansion": "Id., Aegypten u. d. Bücher Mosis;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EbGS",
+   "expansion": "Id., Durch Gosen zum Sinai."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EB(i)",
+   "expansion": "Encyclopaedia Biblica, edd. Black and Cheyne."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ec",
+   "expansion": "Ecclesiastes."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ecclus",
+   "expansion": "Ecclesiasticus; Ecclus, Oxford ed., = Heb. Fragments of Ecclesiasticus, edd. Neubauer and Cowley."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Eg.",
+   "expansion": "Egyptian."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "elsewh.",
+   "expansion": "elsewhere."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EMey",
+   "expansion": "Eduard Meyer,"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EMeyEntstehung",
+   "expansion": "Id., Entstehung des Judenthums, = Id., Entstehung J., etc."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Enc.Brit.",
+   "expansion": "Encyclopaedia Brittanica, 9th ed."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ency(cl).Bib.",
+   "expansion": "EB(i), q.v."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Eng.Tr(ans).",
+   "expansion": "English Translation."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ephr.",
+   "expansion": "Ephraimitic source."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ephr(em)",
+   "expansion": "Ephrem Syrus."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Esar.",
+   "expansion": "Esarhaddon."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Esdr.",
+   "expansion": "Esdras."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "esp.",
+   "expansion": "especially."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Est",
+   "expansion": "Esther."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "E.T.",
+   "expansion": "Eng. Trans."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Eth.",
+   "expansion": "Ethiopic."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Eut",
+   "expansion": "J. Euting."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EutK",
+   "expansion": "Id., Sammlung Karthag. Inschriften;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EutNab",
+   "expansion": "Id., Nabatäische Inschriften;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EutSin.",
+   "expansion": "Id., Sinaitische Inschriften."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "E.V.",
+   "expansion": "English Version(s)."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ew",
+   "expansion": "H. Ewald."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ew§",
+   "expansion": "Id., Heb. Gram.;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EwG(esch.)",
+   "expansion": "Id., Geschichte d. Volkes Israel;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EwH",
+   "expansion": "Id., History of Isr. (Eng. Trans. of EwG(esch.));"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EwJBW, or EwJahrb.",
+   "expansion": "Id., Jahrb. d. bibl. Wissenschaft;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EwBTh",
+   "expansion": "Id., Biblische Theologie;"
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "EwAnt",
+   "expansion": "Id., Antiquities."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ex",
+   "expansion": "Exodus."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "exc.",
+   "expansion": "except."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "exil.",
+   "expansion": "exile."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ez",
+   "expansion": "Ezekiel."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "Ezr",
+   "expansion": "Ezra."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "f., f.",
+   "expansion": "feminine."
+  },
+  {
+   "leaf": 17,
+   "column": 3,
+   "abbr": "f, or ff",
+   "expansion": "and following."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "F.B.",
+   "expansion": "F. Brown."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "fem.",
+   "expansion": "feminine, feminae."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FFP",
+   "expansion": "Flora and Fauna of Palestine (Survey)."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Fi",
+   "expansion": "Frederick Field, esp. Id., Origenis Hexaplorum quae supersunt."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "fig.",
+   "expansion": "figurative."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "fin.",
+   "expansion": "finite, finitivum."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FJB",
+   "expansion": "F. J. Bliss."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Fl",
+   "expansion": "H. L. Fleischer."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FlKl.Schr.",
+   "expansion": "Id., Kleine Schriften."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Flora",
+   "expansion": "Post, Flora of Syria."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "fr.",
+   "expansion": "from."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Fr",
+   "expansion": "S. Frensdorff."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FrMM",
+   "expansion": "Id., Massora Magna."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Frä",
+   "expansion": "S. Fränkel, and (usu.) Id., Aramäische Fremdwörter im Arabischen."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Frankenb(erg)",
+   "expansion": "W. Frankenberg."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FrankenbSpr",
+   "expansion": "Id., Comm. Sprüche (ed. Nowack)."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Frey",
+   "expansion": "G. W. Freytag, Lex. Arab.;"
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "FreyProv.Ar., or Prov.",
+   "expansion": "Id., Arabum Proverbia."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "fs.",
+   "expansion": "feminine singular."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Fü",
+   "expansion": "J. Fürst."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "𝔊",
+   "expansion": "Greek Version of the LXX."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "𝔊L",
+   "expansion": "LXX of Lucian (Lag)."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GACooke",
+   "expansion": "(usu.) G. A. Cooke, North Semitic Inscriptions; = GACookeInscr."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gal.",
+   "expansion": "Galilee."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gann",
+   "expansion": "Clermont-Ganneau."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GASm",
+   "expansion": "George Adam Smith."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GASmG(eogr.)",
+   "expansion": "Id., Historical Geography of the Holy Land."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gei",
+   "expansion": "A. Geiger."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GeiUrschr.",
+   "expansion": "Id., Urschrift u. Übersetzungen der Bibel;"
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GeiNachgel.Schr.",
+   "expansion": "Id., Nachgelassene Schriften."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "gent.",
+   "expansion": "gentis, of a people, gentilicium."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "geogr.",
+   "expansion": "geography."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gerber(Verb.Denom.)",
+   "expansion": "W. T. Gerber, Verba Denominativa."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Ges",
+   "expansion": "W. Gesenius."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Ges§",
+   "expansion": "Id., Heb. Gram. ed. by Kautzsch;"
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GesLbg",
+   "expansion": "Id., Lehrgebäude d. Heb. Sprache."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gesch.",
+   "expansion": "Geschichte."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gf",
+   "expansion": "K. H. Graf."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GFM",
+   "expansion": "G. F. Moore."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GGA",
+   "expansion": "Göttingsche Gelehrte Anzeigen."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GGAbh.",
+   "expansion": "Gött. Gel. Abhandlungen."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GGN",
+   "expansion": "Gött. Nachrichten."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gie",
+   "expansion": "F. Giesebrecht."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gi(nsb)",
+   "expansion": "C. D. Ginsburg."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gl(as)",
+   "expansion": "E. Glaser;"
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GlMSI",
+   "expansion": "Id., Mittheilungen über Sab. Inschriften;"
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "GlSkizze",
+   "expansion": "Id., Skizze der Geschichte u. Geographie Arabiens."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gloss., gl.",
+   "expansion": "glossary, rarely = a gloss."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gn",
+   "expansion": "Genesis."
+  },
+  {
+   "leaf": 18,
+   "column": 1,
+   "abbr": "Gr",
+   "expansion": "H. Grätz."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Gray",
+   "expansion": "G. B. Gray."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "GrayProp.N.",
+   "expansion": "Id., Hebrew Proper Names."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Gu",
+   "expansion": "H. Guthe, rarely Stan. Guyard."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Gu§",
+   "expansion": "Guyard, Notes de lexicogr. assyrienne."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Guérin",
+   "expansion": "V. Guérin, Description géographique de la Palestine."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Guidi",
+   "expansion": "Ignazio Guidi;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "GuidiDella Sede",
+   "expansion": "Id., Della Sede Primitiva dei Popoli Semitici."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Gunk",
+   "expansion": "H. Gunkel."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "GunkSchöpf.",
+   "expansion": "Id., Schöpfung u. Chaos."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Guy",
+   "expansion": "Stan. Guyard."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "𝔥",
+   "expansion": "Hebrew (Consonantal Text)."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "H",
+   "expansion": "Code of Holiness."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Haev",
+   "expansion": "Haevernick."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hal",
+   "expansion": "J. Halévy."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HalM",
+   "expansion": "Id., Mélanges;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HalDR",
+   "expansion": "Id., Documents Religieux;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HalMA",
+   "expansion": "Id., Mission Archéol. dans le Yémen;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HalÉS, or Ét.Sab.",
+   "expansion": "Id., Études Sabéennes."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hamm",
+   "expansion": "Hammurabi, esp. Id., Code of Laws."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HartmPlurilit.-bildungen",
+   "expansion": "M. Hartmann, Pluriliteralbildungen in den semitischen Sprachen."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hast",
+   "expansion": "James Hastings."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hast(ings)DB, or Dict.Bib.",
+   "expansion": "Dictionary of the Bible, ed. James Hastings."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hb",
+   "expansion": "Habakkuk."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hbr",
+   "expansion": "Hebraica."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HDerenb",
+   "expansion": "H. Derenbourg."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Heb.",
+   "expansion": "Hebrew."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "He(ngst)",
+   "expansion": "E. Hengstenberg."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Herod(ot.)",
+   "expansion": "Herodotus."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hex",
+   "expansion": "Hexateuch."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hg",
+   "expansion": "Haggai."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hi",
+   "expansion": "F. Hitzig."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hilg",
+   "expansion": "A. Hilgenfeld."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hilpr",
+   "expansion": "H. V. Hilprecht."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hirz",
+   "expansion": "L. Hirzel."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Ho",
+   "expansion": "Hosea."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hoffm",
+   "expansion": "G. Hoffmann."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hollenb",
+   "expansion": "W. A. Hollenberg."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Holz",
+   "expansion": "H. Holzinger."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hom",
+   "expansion": "F. Hommel."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HomAA, or A.u.A, or Aufsätze",
+   "expansion": "Id., Aufsätze u. Abhandlungen;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HomChr, or Chrest(om.), or Südar.Chrest.",
+   "expansion": "Id., Südarabische Chrestomathie;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HomNS",
+   "expansion": "Id., Namen der Säugethiere."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Houb",
+   "expansion": "C. F. Houbigant."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HP",
+   "expansion": "Holmes & Parsons, Septuagint."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HPS",
+   "expansion": "H. P. Smith."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "Hpt",
+   "expansion": "Paul Haupt."
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HptC",
+   "expansion": "Id., Akkadische Sprache;"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HptD",
+   "expansion": "Id., Über einen Dialekt der Sumerischen Sprache [GGN. 1880, Nr. 17];"
+  },
+  {
+   "leaf": 18,
+   "column": 2,
+   "abbr": "HptE",
+   "expansion": "Id., E. vowel;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptF",
+   "expansion": "Id., Sumer. Familiengesetze;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptL",
+   "expansion": "Id., Beiträge z. Ass. Lautlehre;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptN",
+   "expansion": "Id., Nimrodepos;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptProl.As.Gr.",
+   "expansion": "Id., Prolegomena to an Assyrian Grammar;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptS",
+   "expansion": "Id., Sintfluthbericht;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HptT",
+   "expansion": "Id., ASKT, Akkad. & Sum. Keilschrifttexte;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Hpt, or Hpt (CheHpt, &c.)",
+   "expansion": "usu. = Sacred Books of the O.T, ed. Hpt (Polychrome Bible)."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HSch",
+   "expansion": "H. Schultz."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Hultsch",
+   "expansion": "F. Hultsch, Griechische u. Römische Metrologie."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Hup",
+   "expansion": "H. Hupfeld."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "HupRi, HupRiNow, Hup-Now",
+   "expansion": "Id., Psalmen, edd. Riehm, Nowack."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Idiot.",
+   "expansion": "Idioticon."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Impf.",
+   "expansion": "Imperfect."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Imv.",
+   "expansion": "Imperative."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "ind.",
+   "expansion": "indirect."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "indef.",
+   "expansion": "indefinite."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Inf.",
+   "expansion": "Infinitive."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "infr., infr.",
+   "expansion": "infra, below."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Inschr.",
+   "expansion": "Inschrift, Inschriften."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "inscr.",
+   "expansion": "inscription(s);"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Inscr. of Carpentr.",
+   "expansion": "Inscription of Carpentras."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "intr(ans).",
+   "expansion": "intransitive."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "i.q.",
+   "expansion": "id quod, i.e. the same with."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Is",
+   "expansion": "Isaiah."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "J",
+   "expansion": "Jehovist."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JA",
+   "expansion": "Journ. of the Royal Asiatic Society."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jacob",
+   "expansion": "G. Jacob."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JacobAr(ab.) Dichter",
+   "expansion": "Id., Studien in Arab. Dichtern;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Id.Bed.Leben",
+   "expansion": "Id., Leben der vorislamischen Beduinen."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "J.Aram.",
+   "expansion": "Jewish-Aramaic (Jüdisch-Aramäisch)."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JAs",
+   "expansion": "Journal Asiatique."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jastr",
+   "expansion": "Marcus Jastrow, Dict. of Targumim, Talmud, etc.; also Morris Jastrow, Jr.;"
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JastrRel.Bab.",
+   "expansion": "M. Jastrow, Jr., Religion of Babylonia and Assyria."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JAT. im Licht d. AO",
+   "expansion": "A. Jeremias, Das Alte Testament im Licht des Alten Orients."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jb",
+   "expansion": "Job."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JBL",
+   "expansion": "Journal of Biblical Literature."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JBTh",
+   "expansion": "Jahrbücher f. deutsche Theologie."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JDMich",
+   "expansion": "J. D. Michaelis."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Je",
+   "expansion": "Jeremiah."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jen",
+   "expansion": "P. Jensen."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JenCosmol.",
+   "expansion": "Id., Cosmologie der Babylonier."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jer",
+   "expansion": "Jerome; also Jerusalem."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jerem",
+   "expansion": "A. Jeremias."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jerus.",
+   "expansion": "Jerusalem."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "Jes",
+   "expansion": "Jesaias."
+  },
+  {
+   "leaf": 18,
+   "column": 3,
+   "abbr": "JHC",
+   "expansion": "Johns Hopkins Univ. Circulars."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JHMich",
+   "expansion": "J. H. Michaelis."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JLZ",
+   "expansion": "Jenaer Lit.-Zeitung."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jo",
+   "expansion": "Joel."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jon",
+   "expansion": "Jonah."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jos",
+   "expansion": "Joshua."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JosAnt, JosBJ",
+   "expansion": "Fl. Josephus, Antiquities, or Bell. Jud."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Joseph",
+   "expansion": "Fl. Josephus (sts.)."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JosKi",
+   "expansion": "Joseph Kimchi."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JPh(il).",
+   "expansion": "Journal of Philology (Engl.)."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JPTh",
+   "expansion": "Jahrbücher für Prot. Theol."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JQ",
+   "expansion": "Jewish Quarterly."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jr",
+   "expansion": "A. Jeremias, Leben nach dem Tode."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "JThS",
+   "expansion": "Journal of Theological Studies."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Ju",
+   "expansion": "Judges."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jud.",
+   "expansion": "Judæa, Judæan."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Jüd. Zeitschr.",
+   "expansion": "Monatsschrift für Gesch. u. Wiss. des Judenthums."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "juss.",
+   "expansion": "jussive."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "K",
+   "expansion": "E. Kautzsch (in B. Aram. Appendix)."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "K§",
+   "expansion": "Id., Gramm. d. bibl. Aram.;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KAram.",
+   "expansion": "Id., Aramaismen im A.T."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "1K, 2K",
+   "expansion": "1 & 2 Kings."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Ḳam.",
+   "expansion": "al-Ḳamus (Arab. Dict.), by al-Fīrūzābādi."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KAT2",
+   "expansion": "E. Schrader, Keilinschr. u. d. Alte Testament."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KAT3",
+   "expansion": "Id., 3rd ed. by H. Winckler and H. Zimmern."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kau",
+   "expansion": "E. Kautzsch;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kau§",
+   "expansion": "Id., Gram. d. bibl. Aram.;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KauAram(aismen) (im AT)",
+   "expansion": "KAram.;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KauAT",
+   "expansion": "Die Heiligen Schriften d. Alten Testaments, ed. Kau.;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KauMN",
+   "expansion": "Id., Mittheilungen u. Nachrichten d. DPV, 1904;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kau (SoKau, etc.)",
+   "expansion": "KauAT."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kay",
+   "expansion": "W. Kay."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KB",
+   "expansion": "E. Schrader, Keilinschriftl. Bibliothek."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Ke",
+   "expansion": "C. F. Keil."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kenn",
+   "expansion": "B. Kennicott."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kennedy",
+   "expansion": "(usu.) A. R. S. Kennedy."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KG",
+   "expansion": "E. Schrader, Die Keilinschr. und die Geschichtsforschung."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "kg.",
+   "expansion": "king."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kgs.",
+   "expansion": "Kings."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Ki",
+   "expansion": "David Kimchi (Qamchi)."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kiep(ert)",
+   "expansion": "H. Kiepert."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kirkp",
+   "expansion": "A. F. Kirkpatrick."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kit",
+   "expansion": "R. Kittel."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KitDi",
+   "expansion": "Di, Jesaia, ed. Kit;"
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KitGesch. (or Hist.)",
+   "expansion": "Kit, Geschichte der Hebräer (or Eng. Trans.)."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kit-Di",
+   "expansion": "KitDi = Dillmann's Comm. (Isaiah), ed. by Kit."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Klo",
+   "expansion": "A. Klostermann."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "KlS",
+   "expansion": "Die Bücher Sam. u. d. Könige."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kmp",
+   "expansion": "A. Kamphausen."
+  },
+  {
+   "leaf": 19,
+   "column": 1,
+   "abbr": "Kn",
+   "expansion": "A. Knobel."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KnudtzonAss.Gebete",
+   "expansion": "J. A. Knudtzon, Assyrische Gebete an den Sonnengott."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kö",
+   "expansion": "E. König."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KöI,II,III",
+   "expansion": "Id., Heb. Gram.;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KöSynt.",
+   "expansion": "KöIII;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kö§",
+   "expansion": "Id., Heb. Gram.;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KöEinl.",
+   "expansion": "Id., Einleitung in d. A.T."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Köh",
+   "expansion": "A. Köhler."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kohut-Memorial",
+   "expansion": "Studies in Memory of A. Kohut;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kohut-Studies",
+   "expansion": "id."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KostersHerstel",
+   "expansion": "W. H. Kosters, Het Herstel van Israël in het Perzische Tijdvak."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kp",
+   "expansion": "A. F. Kirkpatrick."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Krae",
+   "expansion": "R. Kraetzschmar."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Krauss",
+   "expansion": "S. Krauss, esp. Id., Griechische und Lateinische Lehnwörter im Talmud, etc."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kremer",
+   "expansion": "A. Kremer."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KremerBeitr.",
+   "expansion": "Id., Beiträge."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Krochm",
+   "expansion": "A. Krochmal."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KSGW",
+   "expansion": "Königl. Sächs. Ak. d. Wiss."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kt",
+   "expansion": "Kethibh."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Kue",
+   "expansion": "A. Kuenen."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "KueGes.Abh.",
+   "expansion": "Id., Gesammelte Abhandlungen."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "La",
+   "expansion": "Lamentations."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lag",
+   "expansion": "P. de Lagarde."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagAgathang.",
+   "expansion": "Id., Agathangelus;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagArm.Stud., or AS",
+   "expansion": "Id., Armenische Studien;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagBN",
+   "expansion": "Id., Bildung d. Nomina;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagM, or Mitth.",
+   "expansion": "Id., Mittheilungen;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagNovi Psalt.spec.",
+   "expansion": "Id., Novi Psalterii Specim.;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagOnom.",
+   "expansion": "Id., Onomastica Sacra;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagOr",
+   "expansion": "Id., Orientalia;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagPers.Stud.",
+   "expansion": "Id., Persische Studien;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagSe",
+   "expansion": "Id., Semitica;"
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LagSy, or Sym(m.)",
+   "expansion": "Id., Symmicta."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Landberg",
+   "expansion": "C. Landberg."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LandbergProv.",
+   "expansion": "Id., Proverbes et Dictons."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lane",
+   "expansion": "E. W. Lane; usu. Id., Arabic Dictionary."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lane(Mod.)Egypt.",
+   "expansion": "Id., Modern Egyptians."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lay",
+   "expansion": "A. H. Layard."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "l.c.",
+   "expansion": "in loco citato."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LCB",
+   "expansion": "Litterarisches Centralblatt."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Ldzb",
+   "expansion": "M. Lidzbarski; usu. Id., Nordsemitische Inschriften."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Len",
+   "expansion": "F. Lenormant."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LenBeginnings",
+   "expansion": "Id., Beginnings of History (Eng. Trans. of Origines de l'Histoire, I)."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "LenOr(ig.)",
+   "expansion": "Id., Les Origines de l'Histoire."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "(v.)Leng",
+   "expansion": "C. von Lengerke."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Levy",
+   "expansion": "Jacob Levy."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lewy(Sem.)Fremdw(örter)",
+   "expansion": "H. Lewy, Semitische Fremdwörter im Griechischen."
+  },
+  {
+   "leaf": 19,
+   "column": 2,
+   "abbr": "Lihy.",
+   "expansion": "Liḥyanian (language)."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "LindbergVergl.Sem.Gram.",
+   "expansion": "Lindberg, Vergleichende semitische Grammatik."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Linn",
+   "expansion": "C. Linnaeus (Carl von Linné)."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Littm",
+   "expansion": "Enno Littmann."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Lo",
+   "expansion": "R. Lowth."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "loc.",
+   "expansion": "local, locality."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Loft",
+   "expansion": "W. K. Loftus, esp."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "LoftCS",
+   "expansion": "Id., Chaldaea and Susiana."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "LOPh",
+   "expansion": "Literaturblatt für Orientalische Philologie."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Löw",
+   "expansion": "J. Löw, Aramäische Pflanzennamen."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Lu",
+   "expansion": "Martin Luther."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Luz(z)",
+   "expansion": "S. D. Luzzatto."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Lv",
+   "expansion": "Leviticus."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Lyon",
+   "expansion": "D. G. Lyon."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Lzb",
+   "expansion": "M. Lidzbarski (v. Ldzb.)."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "LzbEph(em).",
+   "expansion": "Id., Ephemeris für semitische Epigraphik."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "M, M§",
+   "expansion": "(in BAram. Appendix) K. Marti, Gram. d. bibl. Aram."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "m., m.",
+   "expansion": "masculine."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "M-A",
+   "expansion": "W. Muss-Arnolt."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "M-ACD",
+   "expansion": "Id., Compendious Assyr. Dict."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mal",
+   "expansion": "Malachi."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mand.",
+   "expansion": "Mandean."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Marquart",
+   "expansion": "J. Marquart."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Marquart Id., Fundamente",
+   "expansion": "Id., Fundamente israelitischer u. jüdischer Geschichte."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Marti",
+   "expansion": "K. Marti."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mas(s)",
+   "expansion": "Masora."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MBAk",
+   "expansion": "Monatsbericht d. Berliner Akad. d. Wissenschaften."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MDPV",
+   "expansion": "Mittheilungen d. Deutschen Palästina-Vereins."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Me",
+   "expansion": "A. Merx."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MeierWurzelWB",
+   "expansion": "E. Meier, Hebräisches Wurzelwörterbuch."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Meinh",
+   "expansion": "J. Meinhold."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Meissn",
+   "expansion": "B. Meissner."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MeissnSuppl.",
+   "expansion": "Id., Supplement zum Assyr. Wörterb."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mem.",
+   "expansion": "Survey of W. Palestine, Memoirs."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "metaph.",
+   "expansion": "metaphor, metaphorically."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mey",
+   "expansion": "E. Meyer."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MeyE.Jud., or Entstehung, or Enst.J., or Entstehung d. Jud., or Judenth(um)",
+   "expansion": "Id., Die Entstehung des Judenthums."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MGWJ",
+   "expansion": "Monatsschr., q.v."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MI",
+   "expansion": "Mesha-Inscription."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mi",
+   "expansion": "Micah."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mich",
+   "expansion": "J. D. Michaelis."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Min.",
+   "expansion": "Minaean."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mish(n).",
+   "expansion": "Mishna."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "mng.",
+   "expansion": "meaning."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mo",
+   "expansion": "F. E. Movers."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Monatsschr.",
+   "expansion": "Monatsschrift für Geschichte u. Wissen. d. Judenthums."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "Mordt(m)",
+   "expansion": "J. H. Mordtmann."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "MordtmHim.Inschr.",
+   "expansion": "Id., Himjarische Inschriften."
+  },
+  {
+   "leaf": 19,
+   "column": 3,
+   "abbr": "mpl.",
+   "expansion": "masculine plural."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "ms.",
+   "expansion": "masculine singular."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "MT",
+   "expansion": "Massoretic Text."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Müll",
+   "expansion": "A. Müller."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Muss-Arn",
+   "expansion": "W. Muss-Arnolt."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "MV11(10,9,8)",
+   "expansion": "Gesenius, Handwörterbuch über das A.T., edd. F. Mühlau & W. Volck."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "MVAG, or MVG",
+   "expansion": "Mittheilungen d. Vorderasiatischen Gesellschaft."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "n.",
+   "expansion": "nomen, noun."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Na",
+   "expansion": "Nahum."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nab.",
+   "expansion": "Nabataean."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Näg",
+   "expansion": "C. W. E. Nägelsbach."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nasar",
+   "expansion": "Lexid. cod. Nasaraei, ed. M. Norberg."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NBab.",
+   "expansion": "New Babylonian."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nbr",
+   "expansion": "A. Neubauer."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Ne",
+   "expansion": "Nehemiah (rarely = E. Nestle)."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Neb",
+   "expansion": "Nebuchadnezzar."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nes",
+   "expansion": "E. Nestle."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nes§",
+   "expansion": "Id., Syriac Gram.;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NesEg",
+   "expansion": "Eigennamen;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NesMarg.",
+   "expansion": "Id., Marginalien u. Materialien."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NH",
+   "expansion": "New (Late) Hebrew."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NHWB",
+   "expansion": "Levy, Neuhebr. Wörterb."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NKZ",
+   "expansion": "Neue kirchliche Zeitschrift."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nö",
+   "expansion": "T. Nöldeke."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nö§",
+   "expansion": "Id., Syrische Grammatik;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NöBeitr(äge), or BSW",
+   "expansion": "Id., Beiträge z. semitischen Sprachwissenschaft;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NöM",
+   "expansion": "Id., Mandäische Grammatik;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NöNS",
+   "expansion": "Id., Neu-Syrische Grammatik;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NöUntersuch.",
+   "expansion": "Id., Untersuchungen zur Kritik des A.T.;"
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NöZur Gram.d.class.Ar.",
+   "expansion": "Id., Zur Grammatik des classischen Arab. (in Denkschriften der Wiener Akademie, 1896)."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "no.",
+   "expansion": "number."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "nom.",
+   "expansion": "nomen, noun."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "nom. coll",
+   "expansion": "nom. collectivum, collective noun."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "nom. unit",
+   "expansion": "nom. unitatis, noun of singular or individual meaning."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nor",
+   "expansion": "E. Norris, Assyrian Dictionary."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NorbergLexid.",
+   "expansion": "Nasar, q.v."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Norzi",
+   "expansion": "J. S. ben Abraham Norzi."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Now",
+   "expansion": "W. Nowack."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "NowArch.",
+   "expansion": "Id., Hebräische Archäologie."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "n.pr.",
+   "expansion": "nomen proprium, proper name."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "n.pr.loc.",
+   "expansion": "n. pr. loci, proper name of place."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Nu",
+   "expansion": "Numbers."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Ob",
+   "expansion": "Obadiah."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "obj.",
+   "expansion": "object."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "OBaktr.",
+   "expansion": "Old Baktrian."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "Oehl",
+   "expansion": "Oehler."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "oft.",
+   "expansion": "often."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "OH",
+   "expansion": "Old Hebrew (Inscriptions)."
+  },
+  {
+   "leaf": 20,
+   "column": 1,
+   "abbr": "OIran.",
+   "expansion": "Old Iranian."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Ol",
+   "expansion": "J. Olshausen."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Ol§",
+   "expansion": "Id., Heb. Gram."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "OLZ",
+   "expansion": "Orientalische Literaturzeitung."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Onk",
+   "expansion": "Targum of Onkelos."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Oort",
+   "expansion": "H. Oort."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "op. cit.",
+   "expansion": "in opere citato."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "OP(ers.)",
+   "expansion": "Old Persian. OP also (in CheOP) = Origin of Psalter."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "opp.",
+   "expansion": "opposite, as opposed to, or contrasted with."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Opp(ert)",
+   "expansion": "Jules Oppert."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Or(elli)",
+   "expansion": "C. von Orelli."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Os",
+   "expansion": "E. Osiander."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "OT",
+   "expansion": "Old Testament."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Öt",
+   "expansion": "S. Öttli."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "P",
+   "expansion": "Priests' Code or Narrative."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pal(est).",
+   "expansion": "Palestine, Palestinian, etc."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pal(m).",
+   "expansion": "Palmyrene."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PAOS",
+   "expansion": "Proceedings of the American Oriental Society."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pap.",
+   "expansion": "Papyrus."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "part.",
+   "expansion": "particle."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "pass.",
+   "expansion": "passive."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PB",
+   "expansion": "Proceedings of Soc. of Bib. Archaeol."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pe",
+   "expansion": "J. J. S. Perowne."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PEF",
+   "expansion": "Pal. Explor. Fund, usu. Id., Quart. Statem'nt."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PEFMem.",
+   "expansion": "Mem., q.v."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pei",
+   "expansion": "F. E. Peiser."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Perles",
+   "expansion": "F. Perles."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Perles(Anal.)",
+   "expansion": "Id., Analekten."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "pers.",
+   "expansion": "person, personae."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pers.",
+   "expansion": "Persian."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PESoc",
+   "expansion": "American Palestine Explor. Society."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pf.",
+   "expansion": "Perfect."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Ph.",
+   "expansion": "Phenician."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Phi",
+   "expansion": "F. Philippi."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pietschm",
+   "expansion": "R. Pietschmann (also PietschmPhön(iz.), or Gesch.Ph.) = (usu.) Id., Geschichte Phöniziens."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pinsk",
+   "expansion": "S. Pinsker."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "pl.",
+   "expansion": "plural."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PlinHN",
+   "expansion": "Pliny, Hist. Nat."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "POS",
+   "expansion": "Proceedings Am. Orient. Soc."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Post",
+   "expansion": "G. E. Post."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PostFlora",
+   "expansion": "Id., Flora of Syria."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "postB",
+   "expansion": "post-Biblical."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "postex",
+   "expansion": "post-exilic."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "post-pos.",
+   "expansion": "post-positive."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Pr",
+   "expansion": "Proverbs."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Prä(t)",
+   "expansion": "F. Prätorius."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PräAmh.Spr.",
+   "expansion": "Id., Amharische Sprache;"
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Prä(t)Neue Beiträge",
+   "expansion": "Id., Neue Beiträge zur Erklärung der Himjarischen Inschriften."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PRE",
+   "expansion": "Herzog's Prot. Real-Encycl."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Presb.Rev.",
+   "expansion": "Presbyterian Review (New York)."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Prol",
+   "expansion": "Prolegomena."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "PS",
+   "expansion": "R. Payne Smith, Thesaurus Syriacus."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Ps",
+   "expansion": "Psalms, Psalmen."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "Ps.-J",
+   "expansion": "Targum of Pseudo-Jonathan."
+  },
+  {
+   "leaf": 20,
+   "column": 2,
+   "abbr": "ψ",
+   "expansion": "Psalm."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "pt(cp).",
+   "expansion": "participle."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Ptol",
+   "expansion": "Ptolemy (usu. Claudius Ptolemy)."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "punct.",
+   "expansion": "punctuation."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Qor",
+   "expansion": "Qoran."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Qr",
+   "expansion": "Qerê."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "qu.",
+   "expansion": "question."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "q.v.",
+   "expansion": "quod vide."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "qy.",
+   "expansion": "query."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "R",
+   "expansion": "Redactor (e.g. in Hexateuch)."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RD",
+   "expansion": "Deuteronomic redactor."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "1 R, 2 R, 3 R, 4 R, 5 R",
+   "expansion": "Cuneiform Inscr. of Western Asia (H. Rawlinson)."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RA",
+   "expansion": "Revue Archéologique."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Ra",
+   "expansion": "Rashi."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "rd.",
+   "expansion": "read."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "rdg.",
+   "expansion": "reading."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rd'A",
+   "expansion": "Revue d'Assyriologie."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Re",
+   "expansion": "E. Renan."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Reckend",
+   "expansion": "S. Reckendorf."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "refl.",
+   "expansion": "reflexive."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RÉJ",
+   "expansion": "Revue des Études Juives."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rel",
+   "expansion": "H. Reland."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RÉS",
+   "expansion": "Répertoire d'Épigraphie Sémitique."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rev.Bib.",
+   "expansion": "Revue Biblique."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Ri",
+   "expansion": "E. Riehm."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RiHWB",
+   "expansion": "Handwörterb. d. bibl. Alterth."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rö",
+   "expansion": "E. Rödiger."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rob",
+   "expansion": "E. Robinson."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RobBR",
+   "expansion": "Id., Biblical Researches."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rob-Ges.",
+   "expansion": "Gesenius, Hebrew and English Lexicon, translated by E. Robinson."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Roo",
+   "expansion": "T. Roorda."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rosenm",
+   "expansion": "E. F. C. Rosenmüller."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Rothst",
+   "expansion": "W. Rothstein."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RP2(1)",
+   "expansion": "Records of Past, 2nd (1st) Series."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RS",
+   "expansion": "W. Robertson Smith."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RSOTJC",
+   "expansion": "Id., Old Testament in Jewish Church;"
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RSProph.",
+   "expansion": "Id., Prophets of Israel;"
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RSK",
+   "expansion": "Id., Kinship & Marriage in Early Arabia;"
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RSSem",
+   "expansion": "Id., Religion of Semites."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RTr",
+   "expansion": "Recueil de Travaux."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Ru",
+   "expansion": "Ruth."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RV",
+   "expansion": "Revised Version."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RVm",
+   "expansion": "Revised Version margin."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "RWB",
+   "expansion": "Bibl. Realwörterbuch, ed. Winer."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Ry",
+   "expansion": "V. Ryssel."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "𝔖",
+   "expansion": "Syriac Version."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "𝔖Jerus",
+   "expansion": "Chr-Pal. Evang. (Lagarde)."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "1 S, 2 S",
+   "expansion": "1 & 2 Samuel."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Saad",
+   "expansion": "Arabic Version of Saadya."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Sab.",
+   "expansion": "Sabean."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "SabDenkm",
+   "expansion": "Sabäische Denkmäler, edd. Mordtmann & Müller."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "SAC",
+   "expansion": "Stanley A. Cook; esp. Id., Aramaic Glossary."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Sam.",
+   "expansion": "Samaria, Samaritan (rarely = Samuel)."
+  },
+  {
+   "leaf": 20,
+   "column": 3,
+   "abbr": "Sarg",
+   "expansion": "Sargon."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SahoSpr",
+   "expansion": "Saho Sprache."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SASm",
+   "expansion": "S. A. Smith."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Say",
+   "expansion": "A. H. Sayce."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SayMonuments",
+   "expansion": "Id., Higher Criticism and the Monuments;"
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SayRel.Bab.",
+   "expansion": "Id., Religion of Babylonia."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SB",
+   "expansion": "SBAk."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SBAk",
+   "expansion": "Sitzungsbericht d. Berl. Akademie der Wissenschaften."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "S-CPap.",
+   "expansion": "A. H. Sayce and A. E. Cowley, Aram. Papyri."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Sch",
+   "expansion": "F. W. Schultz."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Scheft",
+   "expansion": "Scheftelowitz, usu. = Scheft, Arisches im A.T.;"
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "ScheftMGWJ",
+   "expansion": "Id., Monatsschrift für Gesch. u. Wiss. d. Jud. (1903); also pub. separately (ScheftII)."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SchenkelBL",
+   "expansion": "D. Schenkel, Bibel-Lexicon."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schl(ottm)",
+   "expansion": "C. Schlottmann."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schr",
+   "expansion": "E. Schrader."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schröd, Schroed",
+   "expansion": "P. Schröder, esp. Id., Phönizische Sprache."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schu",
+   "expansion": "A. Schultens."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schü",
+   "expansion": "E. Schürer, Gesch. des jüdischen Volkes im Zeitalter Jesu Christi."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schulth",
+   "expansion": "F. Schulthess."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SchulthHom.Wurz.",
+   "expansion": "Id., Homonymische Wurzeln im Syrischen;"
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SchulthLex.",
+   "expansion": "Id., Lexicon d. Chr. Pal. Aramäischen."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schw",
+   "expansion": "F. Schwally."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Schw(ally)Idiot.",
+   "expansion": "Id., Idioticon d. Chr. Pal."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SeetzenReise",
+   "expansion": "Seetzen, Reisen durch Syrien."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "seld.",
+   "expansion": "seldom, rare."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Sen",
+   "expansion": "Sennacherib."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Sendsch.",
+   "expansion": "Sendschirli (Zinjirli)."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "sf.",
+   "expansion": "suffix, or with suffix."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "sg.",
+   "expansion": "singular."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Shlm",
+   "expansion": "Shalmaneser II."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SI",
+   "expansion": "Siloam Inscription."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "si vera l.",
+   "expansion": "si vera lectio."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Siegf",
+   "expansion": "C. Siegfried."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "sim.",
+   "expansion": "simile."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SK",
+   "expansion": "Studien u. Kritiken."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Skr.",
+   "expansion": "Sanskrit."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Sm",
+   "expansion": "R. Smend (rarely = Samuel)."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SmRel.Gesch.",
+   "expansion": "Smend, Alttestamentliche Religionsgeschichte;"
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SmListen",
+   "expansion": "Id., Listen der Bücher Esra u. Nehemia."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "So(c)",
+   "expansion": "A. Socin."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Spi",
+   "expansion": "W. Spitta."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Spi§",
+   "expansion": "Gram. d. arab. Vulg. Dial."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Spieg",
+   "expansion": "F. Spiegel;"
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SpiegAPK",
+   "expansion": "Id., Altpersische Keilinschriften."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Spiegelb",
+   "expansion": "W. Spiegelberg."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "Spr",
+   "expansion": "Sprache, or Sprüche."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "sq.",
+   "expansion": "followed by."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "SS",
+   "expansion": "C. Siegfried u. B. Stade, Hebräisches Wörterbuch."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "st.",
+   "expansion": "status, state, stative."
+  },
+  {
+   "leaf": 21,
+   "column": 1,
+   "abbr": "St",
+   "expansion": "H. Steiner."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Sta",
+   "expansion": "B. Stade;"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Sta§",
+   "expansion": "Id., Heb. Gram.;"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "StaG(esch.)",
+   "expansion": "Id., Geschichte des Volkes Israel."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Steind",
+   "expansion": "G. Steindorff."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Steuern",
+   "expansion": "C. Steuernagel."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Str",
+   "expansion": "H. L. Strack."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Str§",
+   "expansion": "Id., Gram. d. bibl. Aram."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Strassm",
+   "expansion": "foll."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Strm",
+   "expansion": "J. Strassmaier."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "StrmAV",
+   "expansion": "Id., Alphabet. Verzeichniss."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "sts.",
+   "expansion": "sometimes."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Stu",
+   "expansion": "G. Studer."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Stud.Bib.",
+   "expansion": "Studia Biblica."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "subst.",
+   "expansion": "substantive."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Sum(er).",
+   "expansion": "Sumerian."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "supr., supr.",
+   "expansion": "supra, above."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Surenh",
+   "expansion": "W. Surenhusius, Mishna."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Survey, SurveyWP",
+   "expansion": "Survey of Western Palestine (PEF);"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "SurveyEP",
+   "expansion": "Id. of Eastern Palestine."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Symm",
+   "expansion": "Symmachus."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Syr.",
+   "expansion": "Syriac."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "𝔗",
+   "expansion": "Targum."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "t. (following a number)",
+   "expansion": "times."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TA",
+   "expansion": "Tel el-Amarna; also Taj-al-'Arūs (Arab. Dict.)."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Talm",
+   "expansion": "Talmud."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tariff",
+   "expansion": "Palmyrene Tariff Inscription."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TB, TBA",
+   "expansion": "Transactions of the Society of Biblical Archaeology."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TelAm.",
+   "expansion": "TA, q.v."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tg",
+   "expansion": "Targum"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TgJer",
+   "expansion": "Targum of Jerusalem, etc."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Th(e)",
+   "expansion": "O. Thenius."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Theod",
+   "expansion": "Theodotion."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Theophr",
+   "expansion": "Theophrastus;"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TheophrHist.Plant.",
+   "expansion": "Id., Historia de Plantis."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Thes",
+   "expansion": "W. Gesenius, Thesaurus Linguae Hebraeae."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "ThesAdd.",
+   "expansion": "Id., Additions by E. Rödiger."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "ThT",
+   "expansion": "Theologisch Tijdschrift."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "ThLB",
+   "expansion": "Theol. Literaturblatt."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "ThLZ",
+   "expansion": "Theol. Literaturzeitung."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tiele",
+   "expansion": "C. P. Tiele."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tiph.",
+   "expansion": "Tiphel (rare conjugation)."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "To",
+   "expansion": "Tobler."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TP",
+   "expansion": "Tiglath-Pileser."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tpg.",
+   "expansion": "Topography."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tr",
+   "expansion": "Transactions."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "tr.",
+   "expansion": "translate (translated, translation); rarely = transitive."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "trans(it).",
+   "expansion": "transitive."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tristr",
+   "expansion": "H. B. Tristram."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TristrNHB",
+   "expansion": "Id., Natural History of the Bible;"
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TristrFFP",
+   "expansion": "Id., Fauna and Flora of Palestine (Survey, Memoirs)."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TSBA",
+   "expansion": "TB, q.v."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TSWt",
+   "expansion": "Theol. Studien aus Württemberg."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "TTijdschr",
+   "expansion": "ThT, q.v."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "Tu",
+   "expansion": "F. Tuch."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "txt.",
+   "expansion": "text."
+  },
+  {
+   "leaf": 21,
+   "column": 2,
+   "abbr": "txt.err.",
+   "expansion": "textual error."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Univ.Pa.Exp.",
+   "expansion": "Bab. Exped. of the Univ. of Pennsylvania."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "usu.",
+   "expansion": "usual, usually."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "𝔙",
+   "expansion": "Vulgate."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "v",
+   "expansion": "verse;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "v.",
+   "expansion": "vide, see."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "van d. H.",
+   "expansion": "E. van der Hooght, Heb. text of O.T."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "var.",
+   "expansion": "variant reading."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "VB",
+   "expansion": "Variorum Bible."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "vb.",
+   "expansion": "verb."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "vdVelde",
+   "expansion": "C. W. M. van de Velde, esp. Id., Reis door Syrie en Palestina; E. T., Narrative of a Journey through Syria and Palestine;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "vdVeldeMem(oir)",
+   "expansion": "Id., Memoir to accompany Map of Holy Land constructed by C. W. M. van de Velde."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "vid.",
+   "expansion": "vide, see."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "vir.",
+   "expansion": "viri, of a man."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Vog",
+   "expansion": "C. J. M. de Vogüé, Syrie Centrale."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "VogPalm.",
+   "expansion": "Id."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "VogelstLandwirthsch.",
+   "expansion": "H. Vogelstein, Landwirthschaft in Palästina zur Zeit der Mišnâh."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "VOJ",
+   "expansion": "Vienna Oriental Journal (= Wiener Zeitschrift für die Kunde des Morgenlandes)."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Vrss",
+   "expansion": "Old Versions."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Vulg.Ar.",
+   "expansion": "Vulgar Arabic."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Vullers",
+   "expansion": "J. A. Vullers, Lexicon Persico-Latinum."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "W",
+   "expansion": "W. Wright."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WAG",
+   "expansion": "Id., Arabic Gram.;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WSG, or CG",
+   "expansion": "Id., Comp. Semit. Gram."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wahrm",
+   "expansion": "A. Wahrmund, esp. Id., Arab. Handwörterbuch."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WAW",
+   "expansion": "W. Aldis Wright."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "wd.",
+   "expansion": "word, also would."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "We",
+   "expansion": "J. Wellhausen."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeBl.Einl.",
+   "expansion": "Id., Bleek's Einleitung in d. A.T.;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeComp.",
+   "expansion": "Id., Composition des Hexateuchs;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wede gent.",
+   "expansion": "Id., De gentibus et familiis Iudaeis;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeHeld. (or, Arab. Heidenthum)",
+   "expansion": "Id., Reste Arabischen Heidenthums (= WeSkizzen iv, 2nd ed.);"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeHist.",
+   "expansion": "Id., History of Israel (trans. by Black);"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeProl.",
+   "expansion": "Id., Prolegomena zur Geschichte Israels;"
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WeSkizzen",
+   "expansion": "Id., Skizzen und Vorarbeiten."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Weissb",
+   "expansion": "F. H. Weissbach."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wetzst",
+   "expansion": "J. G. Wetzstein."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "wi.",
+   "expansion": "with, construed with."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wied",
+   "expansion": "A. Wiedemann."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WiedSamml",
+   "expansion": "Id., Sammlung Altägyptische Wörter."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wild(eb)",
+   "expansion": "G. Wildeboer."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wilkinson(Anc.)Egypt.",
+   "expansion": "J. G. Wilkinson, Ancient Egyptians."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "WisdLt",
+   "expansion": "Wisdom Literature."
+  },
+  {
+   "leaf": 21,
+   "column": 3,
+   "abbr": "Wkl",
+   "expansion": "H. Winckler."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "WMM",
+   "expansion": "W. Max Müller."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "WMMAs.u.Eur(op.), or Asien",
+   "expansion": "Id., Asien u. Europa."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Wr",
+   "expansion": "C. H. H. Wright."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Wü",
+   "expansion": "A. Wünsche."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "WZKM",
+   "expansion": "VOJ, q.v."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Xen(oph).",
+   "expansion": "Xenophon."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Z",
+   "expansion": "Zeitschrift."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZA",
+   "expansion": "Zeitschr. für Assyriologie."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZAW",
+   "expansion": "Z. f. alttest. Wissenschaft."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zc",
+   "expansion": "Zechariah."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zehnpf",
+   "expansion": "R. Zehnpfund."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZEthnol.",
+   "expansion": "Zeitschrift für Ethnologie."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zim",
+   "expansion": "H. Zimmern."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZimBP",
+   "expansion": "Id., Babylonische Busspsalmen."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zinj.",
+   "expansion": "Inscriptions of Zinjirli (N. Syria)."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZK",
+   "expansion": "Z. für Keilschriftforschung."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZKM",
+   "expansion": "Z. f. Kunde d. Morgenlandes."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZKW, or ZKWL",
+   "expansion": "Z. f. kirchl. Wiss. und kirchl. Leben."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZLuth.Th.",
+   "expansion": "Z. für Lutherische Theologie."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "ZMG",
+   "expansion": "Z. d. deutsch. Morgenländ. Gesellschaft."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zö",
+   "expansion": "O. Zöckler."
+  },
+  {
+   "leaf": 22,
+   "column": 1,
+   "abbr": "Zp",
+   "expansion": "Zephaniah."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "ZPV",
+   "expansion": "Z. d. deutsch. Pal.-Vereins."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "ZVölkerpsych.",
+   "expansion": "Z. für Völkerpsychologie."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "ZWTh., or ZWiss.Th.",
+   "expansion": "Z. für Wissenschaftliche Theologie."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "<",
+   "expansion": "over a letter, indicates the accented (tone-)syllable."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "†",
+   "expansion": "prefixed, or added, or both, indicates 'All passages cited.'"
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": ">",
+   "expansion": "indicates that the preceding is to be preferred to the following."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "<",
+   "expansion": "indicates that the following is to be preferred to the preceding."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "‖",
+   "expansion": "parallel, of words (synonymous or contrasted); also of passages; sometimes = 'see parallel,' or 'so also in parallel.'"
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "=",
+   "expansion": "equivalent, equals."
+  },
+  {
+   "leaf": 22,
+   "column": 2,
+   "abbr": "+",
+   "expansion": "plus, denotes often that other passages, etc., might be cited. So also where the forms of verbs, nouns, and adjectives are illustrated by citations, near the beginning of articles; while 'etc.' in such connexions commonly indicates that other forms of the word occur, which it has not been thought worth while to cite."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "[ ]",
+   "expansion": "indicates that the form, etc., enclosed, is not actually found, or that the Hebrew offers no positive proof; e.g. n. [m.] denotes that the noun is presumably masculine, though the gender is not clearly exhibited in Hebrew."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "√",
+   "expansion": "root or stem."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "′",
+   "expansion": "sign of abbreviation (in Hebrew words)."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "א′ often",
+   "expansion": "אֱלֹהִים, Elohim."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "וגו′",
+   "expansion": "וְגוֹמַר = et caetera (in Hebrew quotations)."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "י′",
+   "expansion": "Yahweh."
+  },
+  {
+   "leaf": 22,
+   "column": 3,
+   "abbr": "‸",
+   "expansion": "beneath a Hebrew word represents any accent that occasions vowel change."
+  }
+ ],
+ "signs": [
+  {
+   "sign": "<",
+   "printedExplanation": "over a letter, indicates the accented (tone-)syllable.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "†",
+   "printedExplanation": "prefixed, or added, or both, indicates 'All passages cited.'",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": ">",
+   "printedExplanation": "indicates that the preceding is to be preferred to the following.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "<",
+   "printedExplanation": "indicates that the following is to be preferred to the preceding.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "‖",
+   "printedExplanation": "parallel, of words (synonymous or contrasted); also of passages; sometimes = 'see parallel,' or 'so also in parallel.'",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "=",
+   "printedExplanation": "equivalent, equals.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "+",
+   "printedExplanation": "plus, denotes often that other passages, etc., might be cited. So also where the forms of verbs, nouns, and adjectives are illustrated by citations, near the beginning of articles; while 'etc.' in such connexions commonly indicates that other forms of the word occur, which it has not been thought worth while to cite.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 2
+  },
+  {
+   "sign": "[ ]",
+   "printedExplanation": "indicates that the form, etc., enclosed, is not actually found, or that the Hebrew offers no positive proof; e.g. n. [m.] denotes that the noun is presumably masculine, though the gender is not clearly exhibited in Hebrew.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "√",
+   "printedExplanation": "root or stem.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "′",
+   "printedExplanation": "sign of abbreviation (in Hebrew words).",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "א′ often",
+   "printedExplanation": "אֱלֹהִים, Elohim.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "וגו′",
+   "printedExplanation": "וְגוֹמַר = et caetera (in Hebrew quotations).",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "י′",
+   "printedExplanation": "Yahweh.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  },
+  {
+   "sign": "‸",
+   "printedExplanation": "beneath a Hebrew word represents any accent that occasions vowel change.",
+   "leaf": 22,
+   "page": "xix",
+   "column": 3
+  }
+ ],
+ "closingNote": "Note. Scripture citations in small superior letters and figures, following n.m. or n.f., refer to some passage where the gender is exhibited. Small inferior figures following Hebrew words, names of conjugations, etc., denote the (approximate) number of occurrences of such words, conjugations, etc."
+}

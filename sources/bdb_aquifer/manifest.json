@@ -1,0 +1,282 @@
+{
+ "description": "Pinned sources for the BDB rebuild on BibleAquifer's CC0 edition. Fetch with scripts/fetch_bdb_aquifer_sources.py; checked by tests/test_bdb_aquifer_source.py.",
+ "sources": [
+  {
+   "id": "aquifer-hebrew",
+   "repository": "BibleAquifer/BDBHebrewLexicon",
+   "tag": "v2026-11-20",
+   "commit": "977f7445a39828f077a4b4d583a5328fbeb1fba1",
+   "directory": "BDBHebrewLexicon",
+   "licence": "CC0 (eng/metadata.json resource_metadata.license_info)",
+   "use": "text of the Hebrew entries",
+   "files": {
+    "eng/json/000.content.json": {
+     "size": 1627830,
+     "gitBlob": "e49b0a2cc2a02ff4b8cf67c8b1597e02b85693e8",
+     "sha256": "a58bd1e2e5d001ce8d34dd0773ffb4f02d8d700f3ab07bd60a9afd539e4181dd"
+    },
+    "eng/json/001.content.json": {
+     "size": 4210891,
+     "gitBlob": "7a34883acca0a489e9848d0c41da8421b53d760f",
+     "sha256": "3f0973f1f3b6395f34bfd8d5b74fdb93aa47d022f8320df064515a7b0afd5cd4"
+    },
+    "eng/json/002.content.json": {
+     "size": 2801528,
+     "gitBlob": "dbedcbb74452d0ab2f2770acc0b636fd00cc97c9",
+     "sha256": "bec67f27a229d88c693dd7f0d6092c85b289a7726648f1df9949df36db2706a4"
+    },
+    "eng/json/003.content.json": {
+     "size": 1572555,
+     "gitBlob": "47ad833cf8da48f47183a57c973cd939fda07c99",
+     "sha256": "8af2aa871c430850706d36988bb8fc8d3dd3fd1cd4cf1f04fb027829e4a52d28"
+    },
+    "eng/json/004.content.json": {
+     "size": 1346750,
+     "gitBlob": "017c1b5ea2a401e164d37cfcda494a875a995027",
+     "sha256": "1d4d0c4aa935245159cffd72876ce98ce6b0acb6017d7c4bd860732846db65c9"
+    },
+    "eng/json/005.content.json": {
+     "size": 1768124,
+     "gitBlob": "7d9036e68cd796496d6512cb225ee05d4a855b3e",
+     "sha256": "c36ca4e7c3d64153499faaf4f2863167fc714cf5c5f65ff89a5c8d0cb0ff8404"
+    },
+    "eng/json/006.content.json": {
+     "size": 161257,
+     "gitBlob": "a9c1d2a3d7126fba9e9da5f0a830beca6029d72b",
+     "sha256": "f9c7a4c1f0efe29428d08602babc544e4d6335f5d9d32f7d2eb78838b2105e91"
+    },
+    "eng/json/007.content.json": {
+     "size": 1309986,
+     "gitBlob": "b7758075e9b1118aaaddfde4079971578c3bc849",
+     "sha256": "6b415d634014326c6b4c48dca6ab6e15e82271afb1e738804dec7f3303c65464"
+    },
+    "eng/json/008.content.json": {
+     "size": 3602543,
+     "gitBlob": "cbd1832e08f823366569ed76f4963a68ab51d02a",
+     "sha256": "867508e66c09a4d8f288e7146067d0c04f0f80f2564aefae535dd2841e1252fe"
+    },
+    "eng/json/009.content.json": {
+     "size": 586996,
+     "gitBlob": "bfecca44fcd467c63d9d9ae963b6fe6bfbc71dec",
+     "sha256": "7993d3748f59c5031927e2f6a6a9137b06802f10cf369669d1cbab0bf8bb3fad"
+    },
+    "eng/json/010.content.json": {
+     "size": 3248519,
+     "gitBlob": "f478cd157df56a80730777c16e123bc44c172670",
+     "sha256": "f0a658da6b8f627e7ca3df5a11b1b9817603a1c5bc09d40e4a5925e8ab762148"
+    },
+    "eng/json/011.content.json": {
+     "size": 1312620,
+     "gitBlob": "1d4044f5e8f326a01fdcd9ccc631686cfa11b676",
+     "sha256": "b2a879949d26607408175bc1801772ed94f95d012f6ebb845a511b07c451877a"
+    },
+    "eng/json/012.content.json": {
+     "size": 2513802,
+     "gitBlob": "70f715cb2630e14113c28988b0b261b23b8484cf",
+     "sha256": "041d66f3cafe4a8846c21a772b01106902d0c71a1d2057925e7b679d67077352"
+    },
+    "eng/json/013.content.json": {
+     "size": 2347234,
+     "gitBlob": "d9386014dfc8c9f69d02956ce2aea683f8a0160d",
+     "sha256": "4b62fe53163db42ba568e0fdf48579f116493091131c4754367e99f4f1784d3b"
+    },
+    "eng/json/014.content.json": {
+     "size": 1699694,
+     "gitBlob": "32c92de0a115bbe87a2f4f74f86b63f35c273621",
+     "sha256": "2fe7ae53cf4d837940e009c2bf77d9df90bad29d05bab33b876512a06be2487b"
+    },
+    "eng/json/015.content.json": {
+     "size": 2705572,
+     "gitBlob": "706b6faffeae55fd65dbedea3aa585458477cbf1",
+     "sha256": "11587d0bc334748d7bd9217cac57fadfdc3d2f01bce7078e242621594597379e"
+    },
+    "eng/json/016.content.json": {
+     "size": 3261376,
+     "gitBlob": "65bc74600a6d7e964ce3850ef77eb381d5da41d4",
+     "sha256": "28a26aec6f49fa4839785e1460de95b52ea0f2c078f99128ad76bfe10ec678f8"
+    },
+    "eng/json/017.content.json": {
+     "size": 1086586,
+     "gitBlob": "985aecd24952709362dca142e5d6c3d3d5110be0",
+     "sha256": "1c992665efb8060d4f2559f70b17e7c873fbac6c6722290a21eef5d18f203df6"
+    },
+    "eng/json/018.content.json": {
+     "size": 4060952,
+     "gitBlob": "0510512a001f6c51462938c5c5fa6246cc10c4d2",
+     "sha256": "bdb52a58a8a26c9d21a7df439fab904e95c261c95221361bac7c327bb196d755"
+    },
+    "eng/json/019.content.json": {
+     "size": 1962015,
+     "gitBlob": "f2b37f28e391cc53ac12e090fc1b46295715ea77",
+     "sha256": "214736c7ff795b811503df7b206160c8a9a69a2a6f847d3bdf122fdd1fc915b9"
+    },
+    "eng/json/020.content.json": {
+     "size": 1681501,
+     "gitBlob": "5a6286213be73a88f8f4aa2e609ef121ba1c8088",
+     "sha256": "8a6c06db5b6dddbb6418cb6742b89a009fc35224cb63b0f2f36bb42b8e482b69"
+    },
+    "eng/json/021.content.json": {
+     "size": 4693606,
+     "gitBlob": "b2567b079cd822f1e98e137a29a45694cb4d1e82",
+     "sha256": "78ec73ae6bba38a6085e0380acadd11f5cb5e8841d2b8a1e7535e90e1f0f54c5"
+    },
+    "eng/json/022.content.json": {
+     "size": 727660,
+     "gitBlob": "90325e8d0e3d9d15e4b910311af79870d53d8d2a",
+     "sha256": "c7e74ae870a608195d1c6238c6bce954608946a92c66bfbc94c4f9f6347d6fc3"
+    },
+    "eng/metadata.json": {
+     "size": 328297,
+     "gitBlob": "e3b031dd764adbed7c5eb456da81c7bf1b092eaa",
+     "sha256": "cc69ffb02d77bed345aa74a14629d15d560fbc87ea0f261c22f2f98819612c82"
+    }
+   }
+  },
+  {
+   "id": "aquifer-aramaic",
+   "repository": "BibleAquifer/BDBAramaicLexicon",
+   "tag": "v2026-11-20",
+   "commit": "ac639121a4d4a4762aedc5110eb905dc4f42e9a1",
+   "directory": "BDBAramaicLexicon",
+   "licence": "CC0 (eng/metadata.json resource_metadata.license_info)",
+   "use": "text of the Biblical Aramaic entries",
+   "files": {
+    "eng/json/000.content.json": {
+     "size": 1627836,
+     "gitBlob": "d1f0e14fda2cd2acb5fe8010c47ab29d84305461",
+     "sha256": "eb17056624de1d642bd7b7fa3c573505e392cab904992c78b97fbd8b31af347e"
+    },
+    "eng/json/001.content.json": {
+     "size": 265752,
+     "gitBlob": "59fed763a226e8c4b0834585b750d6babbacfb2e",
+     "sha256": "c6fc6e8f999b0c8e4b62c003d352f1c3f5cbcd228c7576b085c252b309e282ff"
+    },
+    "eng/json/002.content.json": {
+     "size": 132565,
+     "gitBlob": "bc6d08ecc77115da303d40132fb9252b173b11aa",
+     "sha256": "a6782f053134615522318c7ebac0a139faca57a9e99e1f12e4aa16fe72f172d4"
+    },
+    "eng/json/003.content.json": {
+     "size": 111669,
+     "gitBlob": "5169c2d92515b415d89af1930bd2f7b91c7859a1",
+     "sha256": "350a4e896ef32cf00b1d52f2946578cf8a86df019ba8ac4900fe186d836ae013"
+    },
+    "eng/json/004.content.json": {
+     "size": 52847,
+     "gitBlob": "ff7528e9f5a1cd55e8581b1c741d0f188fff927f",
+     "sha256": "a47802f73413a9c9126a607fd205220237dac4cc02859e4fcb37313b2a6de4b4"
+    },
+    "eng/json/005.content.json": {
+     "size": 131634,
+     "gitBlob": "99b4b33873051fed5df0214a49df87c326b94242",
+     "sha256": "6612875ca93206a58cb4a11e63742e7cfecef42d71627588858304ba4a3fff19"
+    },
+    "eng/json/006.content.json": {
+     "size": 48142,
+     "gitBlob": "3c27e9d578a001e34426cc5acf40be333a1f34c2",
+     "sha256": "676373b149847ed6c32080379f730fc6593e2514705ee15ef6de2aa212c3689f"
+    },
+    "eng/json/007.content.json": {
+     "size": 76707,
+     "gitBlob": "e5b27546899eb6c1428218ca9c19e97af31af969",
+     "sha256": "d3838ee3bd45ac356397bf43307a74d2ce7baa9bc5a325841d52623f57266c41"
+    },
+    "eng/json/008.content.json": {
+     "size": 13539,
+     "gitBlob": "468f26d9f5307ab9977c2092ca59290a46ebe19c",
+     "sha256": "1123de6af90e6c8755c99942dc3ff81b1912c6d0f850e71349dab083c0e0cfaa"
+    },
+    "eng/json/009.content.json": {
+     "size": 15116,
+     "gitBlob": "190528879b92cf2669f42684ec0081cf01516fd0",
+     "sha256": "73d194e40b4af5c7e45e74962305d07c972f6dd751aec10bff5b9e166f011fd6"
+    },
+    "eng/json/010.content.json": {
+     "size": 59971,
+     "gitBlob": "f251bee19bafbbcf88c7fd998b3786fe56aa4205",
+     "sha256": "f2bb645be73a2da88b273595a787acc8b0e677022582914ddbe77e49558962bf"
+    },
+    "eng/json/011.content.json": {
+     "size": 106963,
+     "gitBlob": "3ae60970163c7fc7680e61da1729e94e619dda28",
+     "sha256": "97a7a8d6e38f5cc340350b19a048e0aeb4d5b7db5f6b29160094df8588c32518"
+    },
+    "eng/json/012.content.json": {
+     "size": 78120,
+     "gitBlob": "484e61ba3107bffa40e38d27da0e82d6a0e99e73",
+     "sha256": "878486ac4ec1ff52d97fe16e0ab5ae545e8535274bbe9312232085dbb90f9ef7"
+    },
+    "eng/json/013.content.json": {
+     "size": 63703,
+     "gitBlob": "cbfc06a5a7facf92d5bab405d13c289988316aa1",
+     "sha256": "88300c0b001ff4015e5f655518d4fc7a52e4e761da3b8b0c34cbcc60f8478bfc"
+    },
+    "eng/json/014.content.json": {
+     "size": 128484,
+     "gitBlob": "19d25b996ff3ded5e8aa5430b02ed763f4ecbb1c",
+     "sha256": "0f733b61f18b1aaa8f694045d0f8d82c6de9d27927747aea9be043d789a257ae"
+    },
+    "eng/json/015.content.json": {
+     "size": 102426,
+     "gitBlob": "64ed196f9fbbe3484894e0e7655b00e4da66491f",
+     "sha256": "da62a1222c0abbcef86ca7782e518521288fca9ea72bc1ec5716539c850d7180"
+    },
+    "eng/json/016.content.json": {
+     "size": 41310,
+     "gitBlob": "d9563cf9168a7a4e253ea1052a2655b37e2d3c38",
+     "sha256": "a0b75259414996015332c46686f14a575715f50b398267f9d931daf830c6cb8b"
+    },
+    "eng/json/017.content.json": {
+     "size": 170193,
+     "gitBlob": "1b94208bcc06b6ebf831e903d1c97b66f51a71ae",
+     "sha256": "e0c3d2eb30fa0ccfa1bf950023722b67b0e6b45df753b7befd8a26e73958b7b5"
+    },
+    "eng/json/018.content.json": {
+     "size": 28424,
+     "gitBlob": "138ee8a7cb58c3ae1ac6c27d34f7eb7c6126ea17",
+     "sha256": "d46662b43f92dbee1cdc28fe47cad9215d12194b23ec5803d60da58a833d181b"
+    },
+    "eng/json/019.content.json": {
+     "size": 95241,
+     "gitBlob": "f9fa1031fa1242b1c6ab2e354fd1c398702fd73f",
+     "sha256": "492085c59f8e8356f83482ba38ea4f21a24e42768d9594b95f664838d80391f6"
+    },
+    "eng/json/020.content.json": {
+     "size": 88517,
+     "gitBlob": "55145fa386be7d13765764464dc580f49f4ceeee",
+     "sha256": "a191964dc0a6d0bca95c28295d13c66524d31ce68f4c419824b6af4dc92e5f0f"
+    },
+    "eng/json/021.content.json": {
+     "size": 234496,
+     "gitBlob": "768d6ca67569123a56286e1c8fd4d7321c4a1959",
+     "sha256": "47976a2c1e043f2e06a2dff9be247caf350a4d645e11a14643f091fd35307455"
+    },
+    "eng/json/022.content.json": {
+     "size": 53871,
+     "gitBlob": "0885a2ecdaaa08b1f24790f28af18b7a58990269",
+     "sha256": "d466dcd8f5773d0844b247af09115f712880af8d6cdbd87b8e5088646475cecc"
+    },
+    "eng/metadata.json": {
+     "size": 60917,
+     "gitBlob": "b5b7c2e022bbb2d071a9a9a0919b6fa3cc18f1a6",
+     "sha256": "5f1b55e42096966d36c312d0d19b97529835d524d507f8206848846c57e911c8"
+    }
+   }
+  },
+  {
+   "id": "jcuenod-raw",
+   "repository": "jcuenod/BDB",
+   "commit": "96a250094944cc439a8f7f7c56812eed90370fd8",
+   "directory": "jcuenod-BDB",
+   "licence": "none stated; read for entry numbers and printed pages only, never for text",
+   "use": "entry numbers and printed pages for the join",
+   "files": {
+    "data/raw.html": {
+     "size": 20331908,
+     "gitBlob": "c1c41612befd5bd5323f0c1c28e946658559ec94",
+     "sha256": "5127427a1193a826ff6fd575980c3f9f0269deef9017f2ab8beb8f3086784ee5"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "read": "BDB-7936.1",
+ "entry": "BDB-7936",
+ "page": 834,
+ "leaf": 857,
+ "image": "f81ccbd318c2abe44e09aa20092c8847d29cc4702c6ef5e7d8a7542d68376162",
+ "prompt": "46a47b802e6c36551e54ee02c18fef167e08be4367a07a6795b100d58de19c26",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword פָּתָה, beginning on printed page 834. The page image is attached and is also at ./pages/p834.jpg. The page has two columns. The entry's digitised text begins «† [פָּתָה]» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed פְּתַיּוּת and before the entry headed יֶ֫פֶת. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-7936.json and also print it as your final message:\n{\"key\": \"BDB-7936\", \"found\": true | false, \"page\": 834, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-7936",
+  "found": true,
+  "page": 834,
+  "column": "right",
+  "opening": "† [פָּתָה] **vb. denom.** be simple (NH Pi. *entice*);—**Qal** *Impf.* 3 ms. יִפְתֶּה Dt 11^{16}; וַיִּפְתְּ Jb 31^{27};",
+  "mark": "vb. denom.",
+  "after": [
+   {
+    "word": "be",
+    "weight": "medium"
+   },
+   {
+    "word": "simple",
+    "weight": "medium"
+   },
+   {
+    "word": "NH",
+    "weight": "roman"
+   },
+   {
+    "word": "Pi.",
+    "weight": "roman"
+   },
+   {
+    "word": "entice",
+    "weight": "italic"
+   },
+   {
+    "word": "Qal",
+    "weight": "heavy"
+   },
+   {
+    "word": "Impf.",
+    "weight": "italic"
+   },
+   {
+    "word": "3",
+    "weight": "roman"
+   },
+   {
+    "word": "ms.",
+    "weight": "roman"
+   },
+   {
+    "word": "יִפְתֶּה",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Dt",
+    "weight": "roman"
+   },
+   {
+    "word": "11",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The count treats each chapter number with its attached verse superscript as one unit. The weight for 11 refers to the baseline numeral."
+ }
+}

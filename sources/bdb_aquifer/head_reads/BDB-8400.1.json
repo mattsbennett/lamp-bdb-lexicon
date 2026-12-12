@@ -1,0 +1,72 @@
+{
+ "read": "BDB-8400.1",
+ "entry": "BDB-8400",
+ "page": 867,
+ "leaf": 890,
+ "image": "accc2a21d61a8d9c300b9ded45f799daee5a0247a53595ebe1ce7ed2469c97c1",
+ "prompt": "bd407dd81ae2f92df27af37eab632e65798b5660ad078f5d0ed0a1a64ac47482",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword קָבַץ, beginning on printed page 867. The page image is attached and is also at ./pages/p867.jpg. The page has two columns. The entry's digitised text begins «קָבַץ:127» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed קֻבַּ֫עַת and before the entry headed קִבּוּץ. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8400.json and also print it as your final message:\n{\"key\": \"BDB-8400\", \"found\": true | false, \"page\": 867, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-8400",
+  "found": true,
+  "page": 867,
+  "column": "right",
+  "opening": "**קָבַץ**₁₂₇ **vb.** gather, collect (syn. אָסַף) (Ar. قَبَضَ *grasp*, *seize*; Sab. קבץ̄ *harvest*, in ד̄ק׳, attrib. of",
+  "mark": "vb.",
+  "after": [
+   {
+    "word": "gather",
+    "weight": "medium"
+   },
+   {
+    "word": "collect",
+    "weight": "medium"
+   },
+   {
+    "word": "syn.",
+    "weight": "roman"
+   },
+   {
+    "word": "אָסַף",
+    "weight": "hebrew"
+   },
+   {
+    "word": "Ar.",
+    "weight": "roman"
+   },
+   {
+    "word": "قَبَضَ",
+    "weight": "roman"
+   },
+   {
+    "word": "grasp",
+    "weight": "italic"
+   },
+   {
+    "word": "seize",
+    "weight": "italic"
+   },
+   {
+    "word": "Sab.",
+    "weight": "roman"
+   },
+   {
+    "word": "קבץ̄",
+    "weight": "hebrew"
+   },
+   {
+    "word": "harvest",
+    "weight": "italic"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The small 127 sits below the headword’s baseline. The Arabic form is set in regular-weight Arabic type, recorded as roman for weight."
+ }
+}

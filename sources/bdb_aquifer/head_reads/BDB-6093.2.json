@@ -1,0 +1,72 @@
+{
+ "read": "BDB-6093.2",
+ "entry": "BDB-6093",
+ "page": 643,
+ "leaf": 666,
+ "image": "695fb4b3e78c4132ce3892eafab1791b87520a435ab13f62edaff888d1f6e644",
+ "prompt": "3ec95d66db47a0e2ee7267ea2ac4ee66093bdf06f9608f040be40868c2fd3762",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword נָטָף, beginning on printed page 643. The page image is attached and is also at ./pages/p643.jpg. The page has two columns. The entry's digitised text begins «† II. נָטָף» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed נָטָף and before the entry headed נְטִיפָה. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Hebrew may be given as printed or as [Hebrew].\n2. Give the part-of-speech mark exactly as printed.\n3. For each of the first 12 words (or signs, superscript runs or citations) after the mark, give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-6093.json and also print it as your final message:\n{\"key\": \"BDB-6093\", \"found\": true | false, \"page\": 643, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v1.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-6093",
+  "found": true,
+  "page": 643,
+  "column": "left",
+  "opening": "† II. **נָטָף** **n.**[**m.**] an odorif. gum (gathered in *drops*), used in sacred incense Ex 30^{34} (P). Identif. dub.;",
+  "mark": "n.[m.]",
+  "after": [
+   {
+    "word": "an",
+    "weight": "roman"
+   },
+   {
+    "word": "odorif.",
+    "weight": "roman"
+   },
+   {
+    "word": "gum",
+    "weight": "roman"
+   },
+   {
+    "word": "(gathered",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "drops),",
+    "weight": "italic"
+   },
+   {
+    "word": "used",
+    "weight": "roman"
+   },
+   {
+    "word": "in",
+    "weight": "roman"
+   },
+   {
+    "word": "sacred",
+    "weight": "roman"
+   },
+   {
+    "word": "incense",
+    "weight": "roman"
+   },
+   {
+    "word": "Ex",
+    "weight": "roman"
+   },
+   {
+    "word": "30^{34}",
+    "weight": "roman"
+   }
+  ],
+  "confidence": "high",
+  "notes": "The first 12 items are counted by printed word spacing. In the chapter-and-verse item, 30 is roman and 34 is superscript."
+ }
+}

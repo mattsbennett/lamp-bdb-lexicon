@@ -1,0 +1,83 @@
+{
+ "read": "BDB-8013.2",
+ "entry": "BDB-8013",
+ "page": 841,
+ "leaf": 864,
+ "image": "cdccd4c0e546326761673dbcc5e1ec7e69ef8032f1c2139fb946b2dafb5c8467",
+ "prompt": "6da0fedd55c529a53755686cfb75fcb4df91e53ce555cda3867350f3360e242b",
+ "promptText": "You are transcribing the opening of one entry in a scanned 1906 dictionary (Brown-Driver-Briggs, *A Hebrew and English Lexicon of the Old Testament*) from the printed page. Work only in this folder. Do not use the network. Do not read any file outside this folder.\n\nEntry: headword צְבָתִים, beginning on printed page 841. The page image is attached and is also at ./pages/p841.jpg. The page has two columns. The entry's digitised text begins «†צְבָתִים» and continues with its part-of-speech mark (such as n.m., vb., adj.). In dictionary order it comes after the entry headed חבת and before the entry headed חדד. Several entries can share a headword (numbered I., II., …): use the opening and the neighbours to find the right one.\n\nTask: report how the print sets the words of the entry's opening.\n1. Transcribe the opening from its first character through the 15th word after the part-of-speech mark (or to the end of the entry if sooner), as printed. Mark heavy bold type **like this**, italic *like this*, superscript ^{like this}. Give the headword as printed; later Hebrew may be given as [Hebrew]. The words after the mark are used to check that you read the right entry: transcribe all 15.\n2. Give the part-of-speech mark exactly as printed, all of it: where the print joins two (such as n.f. et m., or n.m. and f.), give both with the word joining them, leaving out a frequency note or citation printed between them.\n3. For each word (or sign, superscript run or citation) after the whole mark, through the 15th (the same words as in your transcription), give its type weight compared with the type around it: \"heavy\" (as heavy as the part-of-speech mark; stem names such as Qal or Niph. and sense numbers are usually this heavy), \"medium\" (visibly heavier than the running text but lighter than the mark), \"roman\" (the same as the running text, e.g. \"cf.\", \"Ar.\", book names in citations), \"italic\", \"hebrew\", \"superscript\", or \"unsure\".\n4. List every stretch of bold English words among the words you weighed in step 3 (bold: \"heavy\" or \"medium\"), in order. A stretch is bold words in unbroken succession; a word in the running weight or in italic ends it. Copy each stretch from your transcription exactly, with the punctuation printed between its words and any bracket, quotation mark, \"(s)\" or \"?\" printed against them. This reports the type, not the meaning: do not shorten, complete or correct; \"a\", \"the\", \"of\", \"or\", \"and\" belong to a stretch only if they are themselves bold. Leave out stem names (Qal, Niph., Pi. …), sense numbers and letters, the part-of-speech mark, and Hebrew or other non-English words. If no English word after the mark is bold, give an empty list.\n\nZoom: crop and enlarge the image with `sips` or Python into ./work/ and view the crops; compare stroke thickness word by word with nearby running text and with the mark. Small differences matter: judge each word on its own, including short words such as \"of\", \"or\", \"and\", \"the\".\n\nWrite ONLY a JSON object to ./out/BDB-8013.json and also print it as your final message:\n{\"key\": \"BDB-8013\", \"found\": true | false, \"page\": 841, \"column\": \"left\" | \"right\", \"opening\": \"...\", \"mark\": \"...\", \"after\": [{\"word\": \"...\", \"weight\": \"...\"}], \"bold\": [\"...\", ...], \"confidence\": \"high\" | \"medium\" | \"low\", \"notes\": \"...\"}\n",
+ "promptFile": "prompt_v3.md",
+ "reader": "codex gpt-6.2-sol high",
+ "date": "2026-12-08",
+ "result": {
+  "key": "BDB-8013",
+  "found": true,
+  "page": 841,
+  "column": "left",
+  "opening": "†**צְבָתִים** **n.[m.]pl.** **bundles** of grain Ru 2^{16} (Vogelst^{Landwirthschaft 61} *swaths* [grasped and] lifted for binding).",
+  "mark": "n.[m.]pl.",
+  "after": [
+   {
+    "word": "bundles",
+    "weight": "medium"
+   },
+   {
+    "word": "of",
+    "weight": "roman"
+   },
+   {
+    "word": "grain",
+    "weight": "roman"
+   },
+   {
+    "word": "Ru",
+    "weight": "roman"
+   },
+   {
+    "word": "2",
+    "weight": "roman"
+   },
+   {
+    "word": "^{16}",
+    "weight": "superscript"
+   },
+   {
+    "word": "(Vogelst",
+    "weight": "roman"
+   },
+   {
+    "word": "^{Landwirthschaft 61}",
+    "weight": "superscript"
+   },
+   {
+    "word": "swaths",
+    "weight": "italic"
+   },
+   {
+    "word": "[grasped",
+    "weight": "roman"
+   },
+   {
+    "word": "and]",
+    "weight": "roman"
+   },
+   {
+    "word": "lifted",
+    "weight": "roman"
+   },
+   {
+    "word": "for",
+    "weight": "roman"
+   },
+   {
+    "word": "binding).",
+    "weight": "roman"
+   }
+  ],
+  "bold": [
+   "bundles"
+  ],
+  "confidence": "high",
+  "notes": "The entry ends after “binding).” Each superscript run is listed separately."
+ }
+}

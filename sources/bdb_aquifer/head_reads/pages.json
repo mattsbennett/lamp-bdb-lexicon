@@ -1,0 +1,56 @@
+{
+ "description": "Pages of heads the source model places wrongly: each with the kept read that found the head missing on the old page (evidence) and the one that found it on the new page (found); reads made on the old page are listed.",
+ "overrides": {
+  "BDB-1159": {
+   "page": 108,
+   "was": 109,
+   "evidence": "BDB-1159.1",
+   "why": "Page 109 opens mid-entry (“various purposes:—(1)”) with בית as the running head over both columns; all four reads on it report the entry already in progress, so the head is on the page before.",
+   "readsOnOldPage": [
+    "BDB-1159.1",
+    "BDB-1159.2",
+    "BDB-1159.3",
+    "BDB-1159.4"
+   ],
+   "found": "BDB-1159.5"
+  },
+  "BDB-5312": {
+   "page": 570,
+   "was": 571,
+   "evidence": "BDB-5312.1",
+   "why": "Page 571 opens mid-entry with the forms of מָלֵא; the read on it reports the head on the page before. A second read on 571 found the next entry's head (מְלֹא n.m.) instead.",
+   "readsOnOldPage": [
+    "BDB-5312.1",
+    "BDB-5312.2"
+   ],
+   "found": "BDB-5312.3"
+  },
+  "BDB-4087": {
+   "page": 426,
+   "was": 427,
+   "evidence": "BDB-4087.1",
+   "why": "Page 427's left column opens mid-entry (“of wedlock or concubinage”), then starts † [יָצִיעַ]: two reads on it report the entry already in progress, and two more read יָצִיעַ's head, so the head is on the page before.",
+   "readsOnOldPage": [
+    "BDB-4087.1",
+    "BDB-4087.2",
+    "BDB-4087.3",
+    "BDB-4087.4"
+   ],
+   "found": "BDB-4087.5"
+  },
+  "BDB-7974": {
+   "page": 837,
+   "was": 838,
+   "evidence": "BDB-7974.2",
+   "why": "Page 838 opens the צ section (צֹאן, צָבָא): five reads on it find no פָּתוֺת, so the head ends page 837, after פַּת, whose entry runs over onto 838.",
+   "readsOnOldPage": [
+    "BDB-7974.1",
+    "BDB-7974.2",
+    "BDB-7974.3",
+    "BDB-7974.4",
+    "BDB-7974.5"
+   ],
+   "found": "BDB-7974.6"
+  }
+ }
+}
