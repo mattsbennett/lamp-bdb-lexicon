@@ -104,9 +104,10 @@ def export_core(core: Path, commit: str) -> Path:
         if not (tree / "Package.swift").exists():
             staging = Path(tempfile.mkdtemp(prefix=f"{commit}.partial-", dir=CORE_BUILDS))
             try:
-                archive = subprocess.Popen(["git", "-C", str(core), "archive", commit], stdout=subprocess.PIPE)
-                subprocess.run(["tar", "-x", "-C", str(staging)], stdin=archive.stdout, check=True)
-                if archive.wait() != 0:
+                # The context closes the pipe and waits, so no open file is left to the collector.
+                with subprocess.Popen(["git", "-C", str(core), "archive", commit], stdout=subprocess.PIPE) as archive:
+                    subprocess.run(["tar", "-x", "-C", str(staging)], stdin=archive.stdout, check=True)
+                if archive.returncode != 0:
                     raise RuntimeError(f"git archive {commit} failed in {core}")
                 shutil.rmtree(tree, ignore_errors=True)
                 staging.rename(tree)
