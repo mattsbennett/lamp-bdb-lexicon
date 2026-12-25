@@ -93,9 +93,9 @@ class NamesTests(unittest.TestCase):
         items = annotated(text, "n.m.", "coll.")
         items.append({"type": "scripture", "start": text.index("Lv"), "end": text.index("Lv") + 7, "text": "Lv 2:14",
                       "data": {"sv": 1}})
-        started = time.perf_counter()
+        started = time.process_time()
         head.read(text, items)
-        self.assertLess(time.perf_counter() - started, 1.0)                    # the hedge check backtracks not
+        self.assertLess(time.process_time() - started, 1.0)                    # the hedge check backtracks not
         self.assertEqual(reason("† אָב vb. Pi. denom. Pi. denom. x", "vb. Pi. denom. Pi. denom."),
                          "the mark may go on: 'denom.'")                        # one stem is read past, no more
         self.assertEqual(reason("† [אָבַס] vb. Pi. denom. fatten", "vb."), "the mark may go on: 'denom.'")   # roman
@@ -453,9 +453,9 @@ class ReviewCasesTests(unittest.TestCase):
         once hung the converter."""
         import time
         text = "† אָב n.m. (" + "craftmadeofreedslightandswift " * 3 + "Heliod.:Aethiop) loc. x"
-        started = time.perf_counter()
+        started = time.process_time()
         found = head.read(text, annotated(text, "n.m."))
-        self.assertLess(time.perf_counter() - started, 1.0)
+        self.assertLess(time.process_time() - started, 1.0)
         self.assertEqual(found.reason, "the mark may go on: '(" + "craftmadeofreedslightandswift " * 3
                          + "Heliod.:Aethiop) loc.'")                  # the parenthesis was read, then passed
 
@@ -467,9 +467,9 @@ class ReviewCasesTests(unittest.TestCase):
         items = annotated(text)
         items.append({"type": "emphasis", "start": text.index("n.m."), "end": len(text), "text": text[text.index("n.m."):],
                       "data": {"style": "bold"}})
-        started = time.perf_counter()
+        started = time.process_time()
         found = head.read(text, items)
-        self.assertLess(time.perf_counter() - started, 0.5)
+        self.assertLess(time.process_time() - started, 0.5)
         self.assertEqual(found.reason, "the bold goes on: '!'")              # the run was read to its end
 
     def test_note_review_round_4(self):
@@ -600,9 +600,9 @@ class ReviewCasesTests(unittest.TestCase):
     def test_a_long_semicolon_chain_reads_in_linear_time(self):
         import time
         text = "† אָב n.m." + " ;" * 160000 + " loc. x"                # linear 0.07 s; copying per step 7 s
-        started = time.perf_counter()
+        started = time.process_time()
         found = head.read(text, annotated(text, "n.m."))
-        self.assertLess(time.perf_counter() - started, 1.0)
+        self.assertLess(time.process_time() - started, 1.0)
         self.assertEqual(found.reason, "the mark may go on: 'loc.'")
 
     def test_a_long_count_chain_reads_in_linear_time(self):
@@ -610,9 +610,9 @@ class ReviewCasesTests(unittest.TestCase):
         quadratic (review round 5: 32,000 "+ 7 t." took 4.4 s)."""
         import time
         text = "† אָב n.m." + " + 7 t." * 40000 + " loc. x"
-        started = time.perf_counter()
+        started = time.process_time()
         found = head.read(text, annotated(text, "n.m."))
-        self.assertLess(time.perf_counter() - started, 1.0)
+        self.assertLess(time.process_time() - started, 1.0)
         self.assertEqual(found.reason, "the mark may go on: 'loc.'")          # the chain was read through
 
     def test_grammar_the_table_does_not_name(self):
@@ -625,9 +625,9 @@ class ReviewCasesTests(unittest.TestCase):
         items = [{"type": "hebrew", "start": 2 + 4 * i, "end": 5 + 4 * i, "text": "אָב"} for i in range(30)]
         items += [{"type": "emphasis", "start": text.index("n.f."), "end": text.index("n.f.") + 4, "text": "n.f.",
                    "data": {"style": "bold"}}]
-        started = time.perf_counter()
+        started = time.process_time()
         self.assertEqual(head.read(text, items).reason, "not after the headword")   # each form its own span
-        self.assertLess(time.perf_counter() - started, 0.5)
+        self.assertLess(time.process_time() - started, 0.5)
 
     def test_a_join_across_bold_spans(self):
         """The second side in a bold span of its own, after only the mark's
@@ -749,9 +749,9 @@ class ReviewCasesTests(unittest.TestCase):
                          "the joined side is qualified: '(Lag. also pl.)'")
         import time
         text = "† אָב n.m. and" + " " * 20000 + "f. x"
-        started = time.perf_counter()
+        started = time.process_time()
         head.read(text, annotated(text, "n.m.", "f."))
-        self.assertLess(time.perf_counter() - started, 1.0)                    # the join lookahead backtracks not
+        self.assertLess(time.process_time() - started, 1.0)                    # the join lookahead backtracks not
         self.assertTrue(joins_near("n.m. and (seld.) (Is 7:20) f. x", 0))      # the census past two notes
         self.assertEqual(reason("† אָב adj. and (prob.), (Lag.) subst. x", "adj.", "subst."), "the mark may go on: and … 'subst.'")
         self.assertEqual(read("† אָב n.m.:1 K 10:11 & f.:v 22 coll. (Lag. vel pl.) x", "n.m.", "f.", "coll.",

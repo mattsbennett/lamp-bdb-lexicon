@@ -768,13 +768,18 @@ class EvidenceTests(unittest.TestCase):
             pages = reads.pages_for(model)
             found = {record["read"]: reads.identity(record, texts, pages)
                      for _, record in self.records if record["result"]["found"]}
+            near = type(self)._near = {}                                        # the entries on or beside each page
+            for key in texts:
+                if key.startswith("BDB-"):
+                    for page in range(pages[key][1] - 1, pages[key][2] + 2):
+                        near.setdefault(page, []).append(key)
             type(self)._identities = (found, texts, pages)
         return type(self)._identities
 
     def usable(self):
         """Found, of its own entry, and not rejected: the only reads any use takes."""
-        found = self.identities()[0]
-        return {read for read, status in found.items() if status == "own" and read not in reads.rejected()}
+        found, rejected = self.identities()[0], reads.rejected()
+        return {read for read, status in found.items() if status == "own" and read not in rejected}
 
     def test_a_found_read_of_another_entry_or_of_none_for_sure_is_rejected(self):
         """The threat: a reader that read another entry. These checks do not
@@ -826,16 +831,21 @@ class EvidenceTests(unittest.TestCase):
             self.skipTest("no source model built")
         found, texts, pages = self.identities()
         kept = {record["read"]: record for _, record in self.records}
-        usable = self.usable()
+        usable, on_page = self.usable(), {}
+        for read in usable:
+            on_page.setdefault(kept[read]["page"], []).append(kept[read])
         for read in sorted(usable):
             record = kept[read]
-            near = [key for key in texts if key.startswith("BDB-") and key != record["entry"]
-                    and pages[key][1] - 1 <= record["page"] <= pages[key][2] + 1]
-            others = [kept[other]["result"]["opening"] for other in usable
-                      if kept[other]["entry"] != record["entry"] and kept[other]["page"] == record["page"]]
-            for opening in [texts[key][:400] for key in near] + others:
+            swaps = [(key, texts[key][:400]) for key in self._near.get(record["page"], []) if key != record["entry"]]
+            swaps += [(other["entry"], other["result"]["opening"]) for other in on_page[record["page"]]
+                      if other["entry"] != record["entry"]]
+            for owner, opening in swaps:
                 swapped = dict(record, result=dict(record["result"], opening=opening))
-                self.assertNotEqual(reads.identity(swapped, texts, pages), "own", read)
+                # more rivals can only take "own" away, so what isn't the entry's beside the text's owner alone
+                # isn't beside them all: scoring every rival for every answer took hours
+                pair = {key: texts[key] for key in (record["entry"], owner)}
+                if reads.identity(swapped, pair, pages) == "own":
+                    self.assertNotEqual(reads.identity(swapped, texts, pages), "own", read)
 
     def test_rejected_reads_are_kept_reads_with_a_reason(self):
         kept = {record["read"] for _, record in self.records}
